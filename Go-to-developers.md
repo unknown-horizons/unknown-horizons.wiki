@@ -34,11 +34,7 @@ helios actually belongs to another client of FIFE, [Zero Projekt](http://www.zer
 ;UTC+2
 Kilian (stubb) has done a lot of work on the game design part of the game as well as taking care of various other tasks like gui design, updating graphics, licenses, the list goes on. He knows quite a bit about every part of UH, so feel free to ask him anything. In the unlikely event he doesn't know the answer, he will know who to ask.
 
-### kozmo
-;UTC+2
-kozmo successfully participated in the Summer of Code 2011. His proposal was to improve the FIFE renderer performance through implementing a lot of new features. kozmo thus worked on and knows about many parts of the FIFE code, but also kept a branch of UH compatible with his changes, so you might as well have your questions about the graphics machine room of UH answered by him.
-
-### @nihathrael
+### nihathrael
 ;UTC+2
 nihathrael once, several years ago, gave the development of UH a new spin and has been a valuable member of the coding department since then.
 Without his various commits, UH would by no means look like it does today.
