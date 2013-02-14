@@ -7,7 +7,7 @@
 - Programmer's Guide
 - Go-To Developers
 
-# Documentation
+# [[Documentation]]
 - Tests
 - What to do: Segfaults
 - System administration
