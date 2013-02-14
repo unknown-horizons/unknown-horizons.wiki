@@ -1,3 +1,5 @@
+This page gives an overview of our testing system.
+
 # CI servers 
 What runs where, how often
 
