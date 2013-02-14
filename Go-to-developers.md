@@ -18,7 +18,7 @@ _UTC+2_
 * GUI coder
 
 ### christoph_debian 
-_UTC+2_
+_UTC-8_
 * Also christop` at times
 * debian and ubuntu package maintainer
 * hosted our server for years. Check [[Environment Informations]] to find out which parts of the big picture belong to christoph.
