@@ -24,7 +24,7 @@ gui.trigger('overview_trade_ship', 'found_settlement')        # select the 'buil
 gui.cursor_click(59, 4, 'left')                          # place a warehouse at (59, 4)
 ```
 
-## Use generated code in a test case
+# 3. Use generated code in a test case
 
 Testcode template:
 ```python
