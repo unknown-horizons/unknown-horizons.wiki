@@ -1,6 +1,6 @@
 This page gives a quick overview of how to write gui tests in Unknown Horizons
 
-# Start the game with GUI logger enabled
+# 1. Start the game with GUI logger enabled
 
 ```bash
 python run_uh.py --sp-seed=42 --gui-log --start-dev-map
@@ -12,7 +12,8 @@ Enable the logger '''--gui-log'''
 Use '''--start-dev-map''' or '''--load-map''' to jump directly into the game, this way you can avoid to log menu interactions.
 
 
-# When interacting with the game, code will be printed on stdout
+# 2. Use the output
+When interacting with the game, code will be printed on stdout
 
 Example:
 ```python
