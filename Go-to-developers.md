@@ -1,4 +1,4 @@
-When on our [IRC channel](https://github.com/unknown-horizons/unknown-horizons/wiki/Getting-started#ircchannel) with a question, you might wonder whom to bug now and be afraid to pick the wrong person. Below we list our core team members together with
+When on our [IRC channel](https://github.com/unknown-horizons/unknown-horizons/wiki/Getting-started#wiki-ircchannel) with a question, you might wonder whom to bug now and be afraid to pick the wrong person. Below we list our core team members together with
 * their general tasks and field of work as well as
 * their role in this year's SoC.
 
