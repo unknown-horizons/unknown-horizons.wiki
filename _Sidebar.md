@@ -1,4 +1,4 @@
 **[[Home]]** >
-- **[[Getting Involved]]**
+- **[[Get Involved!]]**
 - **[[Documentation]]**
 - **[[GSoC]]**
