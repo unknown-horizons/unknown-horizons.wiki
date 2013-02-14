@@ -8,7 +8,7 @@
 - Go-To Developers
 
 # [[Documentation]]
-- Tests
+- [[Tests]]
 - What to do: Segfaults
 - System administration
 
