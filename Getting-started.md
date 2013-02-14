@@ -21,7 +21,7 @@ You can find our rough project roadmap [here on Github](https://github.com/unkno
 ## Epydoc Code API
 We provide an [Epydoc Code API](http://epydoc.unknown-horizons.org/) of the Unknown Horizons code.
 
-## IRC channel
+## <a name="ircchannel"/> IRC channel
 You might often like to know what the other developers think about a certain idea and in this case "live communication" is often easier and faster than e.g. posting in the forums. We operate a [public IRC channel](http://www.unknown-horizons.org/irc/) (#unknown-horizons @ freenode) where the developers meet. 
 
 You're quite likely to meet one or even a whole bunch of the developers in the channel in the evening hours (GMT). So if you're interested in _Unknown Horizons_ and have questions about the project, it's a good idea to visit our channel to have a chat with us! :-)
@@ -65,4 +65,4 @@ Of course you can just continue to work on anything you like and patch the occas
 Check out our [[Information_for_Artists|Information for artists]] page!
 
 ## Sound Artists, Design Document Writers etc.
-Please join our [[Getting started#IRC channel]] to discuss any further work. In case you already have a piece of music finished for Unknown Horizons feel free to post it on our forums.
+Please join our [IRC channel](#ircchannel) to discuss any further work. In case you already have a piece of music finished for Unknown Horizons feel free to post it on our forums.
