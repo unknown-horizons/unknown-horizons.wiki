@@ -48,7 +48,7 @@ Should leave you only with relevant unit test output.
 # Test types
 
 ## Unit tests
-how to write
+_**TODO: Add explanation how to write one**_
 
 ## AI tests
 
@@ -56,7 +56,7 @@ AI tests take longer to run, therefore by default they will not run. They are ta
 
     python run_tests.py -a long
 
-how to write
+_**TODO: Add explanation how to write one**_
 
 ## GUI tests
 
@@ -65,4 +65,3 @@ GUI tests work differently than unit/ai tests. For each test, a new game will be
     python run_tests.py -a gui
 
 How to write: [[Writing GUI tests]]
-
