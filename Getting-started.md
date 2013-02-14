@@ -65,4 +65,4 @@ Of course you can just continue to work on anything you like and patch the occas
 Check out our [[Information_for_Artists|Information for artists]] page!
 
 ## Sound Artists, Design Document Writers etc.
-Please join our [[#IRC channel]] to discuss any further work. In case you already have a piece of music finished for Unknown Horizons feel free to post it on our forums.
+Please join our [[Getting started#IRC channel]] to discuss any further work. In case you already have a piece of music finished for Unknown Horizons feel free to post it on our forums.
