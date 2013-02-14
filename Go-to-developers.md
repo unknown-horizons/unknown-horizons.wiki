@@ -16,7 +16,6 @@ _UTC+2_
 * Formerly known as eoc
 * Translation maintainer
 * GUI coder
-* Game designer
 
 ### christoph_debian 
 _UTC+2_
