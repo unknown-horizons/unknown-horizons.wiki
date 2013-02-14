@@ -8,7 +8,7 @@ Unknown Horizons is based upon the [FIFE](http://www.fifengine.net/) game engine
 # Project design & planning
 
 ## Design Document 
-It's important to know that a design document is not just a description of the current project status but also a vision of what the game should become in the future. So it serves as a kind of roadmap for the Unknown Horizons team and gives us general orientation on what concepts need to be integrated and what features are already implemented as planned. You can find the Design Document on our [[Home]].
+It's important to know that a design document is not just a description of the current project status but also a vision of what the game should become in the future. So it serves as a kind of roadmap for the Unknown Horizons team and gives us general orientation on what concepts need to be integrated and what features are already implemented as planned. You can find the Design Document here: [[Home]].
 
 ## Roadmap
 After the feature list tells us what features we want to have in Unknown Horizons and the design document gives us an idea on how to implement them, it's time for a roadmap.
