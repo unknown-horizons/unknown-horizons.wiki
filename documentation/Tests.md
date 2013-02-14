@@ -1,7 +1,7 @@
 This page gives an overview of our testing system.
 
-# CI servers 
-What runs where, how often
+# Continuous Integration servers 
+Our continuous integration server can be found at: http://ci.unknown-horizons.org
 
 # Manually running tests
 Before you can run the tests, the following python modules have to be installed:
