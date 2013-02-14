@@ -6,7 +6,7 @@ A few tips in general:
 # If mentors are not sure about an answer, they'll do the same as you can and should do: ask a person that is more apt to answering your question.
 # This especially means that even if your mentor is not around or nobody of the below listed devs seems to react, you can '''always''' throw your question in the chan and we will try to tell you whom to ask best concerning this question!
 
-'''''Do not be afraid to ask!''''' You can easily lose hours of highly worthwhile time if stuck somehow or heading in an odd direction. Asking questions is no sign of ignorance but of great integration into our team and acuteness of mind!
+_**Do not be afraid to ask!**_ You can easily lose hours of highly worthwhile time if stuck somehow or heading in an odd direction. Asking questions is no sign of ignorance but of great integration into our team and acuteness of mind!
 
 
 ### ChrisOelmueller UTC+2
