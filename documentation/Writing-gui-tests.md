@@ -50,6 +50,8 @@ def test_example(gui):
     gui.cursor_click(59, 4, 'left')                          # place a warehouse at (59, 4)
 ```
 
+***
+
 # Examples
 
 Documented example: https://github.com/unknown-horizons/unknown-horizons/blob/master/tests/gui/test_example.py
