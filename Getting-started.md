@@ -43,7 +43,7 @@ That might not sound important but if you intend to spend a lot of your time on 
 Being around at the channel will give you a good impression of the team atmosphere and should help you to decide if getting involved would be not only work but at least also a bit of fun.
 
 ## Getting Unknown Horizons from the git repository
-If you're an interested developer, the best way to get into Unknown Horizons is to take a look at our current source code. We offer public access to our [http://github.com/unknown-horizons/unknown-horizons git repository] on github so you can always get the most recent code.
+If you're an interested developer, the best way to get into Unknown Horizons is to take a look at our current source code. We offer public access to our [git repository](http://github.com/unknown-horizons/unknown-horizons) on github so you can always get the most recent code.
 
 To get familiar with git, we recommend our [[git cheatsheet]]. You will only need clone right now.
 
