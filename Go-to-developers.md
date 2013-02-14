@@ -1,10 +1,11 @@
 When on our [IRC channel](#ircchannel) with a question, you might wonder whom to bug now and be afraid to pick the wrong person. Below we list our core team members together with
 * their general tasks and field of work as well as
 * their role in this year's SoC.
+
 A few tips in general: 
-# You can always ask your mentor.
-# If mentors are not sure about an answer, they'll do the same as you can and should do: ask a person that is more apt to answering your question.
-# This especially means that even if your mentor is not around or nobody of the below listed devs seems to react, you can '''always''' throw your question in the chan and we will try to tell you whom to ask best concerning this question!
+ 1. You can always ask your mentor.
+ 1. If mentors are not sure about an answer, they'll do the same as you can and should do: ask a person that is more apt to answering your question.
+ 1. This especially means that even if your mentor is not around or nobody of the below listed devs seems to react, you can '''always''' throw your question in the chan and we will try to tell you whom to ask best concerning this question!
 
 _**Do not be afraid to ask!**_ You can easily lose hours of highly worthwhile time if stuck somehow or heading in an odd direction. Asking questions is no sign of ignorance but of great integration into our team and acuteness of mind!
 
@@ -34,24 +35,23 @@ _UTC+2_
 helios actually belongs to another client of FIFE, [Zero Projekt](http://www.zero-projekt.net/), but nonetheless has implemented many FIFE feature requests which Zero had (just giving the lighting support as example). He is knowledgeable about huge parts of the FIFE code and will help you with any questions concerning its codebase.
 
 ### Kilian]
-_UTC+2_
+_UTC+2_  
 Kilian (stubb) has done a lot of work on the game design part of the game as well as taking care of various other tasks like gui design, updating graphics, licenses, the list goes on. He knows quite a bit about every part of UH, so feel free to ask him anything. In the unlikely event he doesn't know the answer, he will know who to ask.
 
 ### nihathrael
-_UTC+2_
-nihathrael once, several years ago, gave the development of UH a new spin and has been a valuable member of the coding department since then.
-Without his various commits, UH would by no means look like it does today.
-He also shoulders the Project Manager duty together with Nightraven.
-Nihathrael was a mentor in the Summer of Code 2011 and has proven that he can help out with information about our codebase even if short on time. He also maintains of our Archlinux packages.
+_UTC+2_  
+- Project Manager
+- GSoC Mentor 2011/2012
+- Knows large parts of the code-base
+- nihathrael once, several years ago, gave the development of UH a new spin and has been a valuable member of the coding department since then. Without his various commits, UH would by no means look like it does today.
 
 ### Nightraven
-_UTC+2_
+_UTC+2_  
 The other part of our project management team. And it has to be said that he thoroughly is a sysadmin.
-If you need anything done concerning UH's website, our public relations, the pootle server or other project infrastructure, Nightraven is all you ever wanted.
-He is also, amongst a vast number of machines, running a mac if you need help there.
+If you need anything done concerning UH's website, our public relations or other project infrastructure, Nightraven is all you ever wanted.
 
 ### prock, vtchill
-_UTC-5, UTC-6_
+_UTC-5, UTC-6_  
 These two are the current lead developers of our engine FIFE which is written in C++.
 Since our projects are related, we try to help the FIFE team as much as possible, be it only finding bugs/addressing possible issues or fixing them even if no SoC takes place ;-) 
 
@@ -60,7 +60,7 @@ You hopefully won't '''need''' the particular experience of prock and vtchill if
 When working on a FIFE idea, these two are most probably the best help you can ever get. Try catching them at #fife or #unknown-horizons or any other way of communication you arrange with your mentor!
 
 ### squiddy
-_UTC+2_
+_UTC+2_  
 squiddy is clearly the one to blame whenever a unit tests annoys you about a crash you just commited to the repo :) ; he is responsible for making the game testable as well as the game test and gui test framework. Starting from that, he has been extending the scope of the work to basically all of the different modules, where quality assurance and proper coding standards are among his main focuses.
 
 ### totycro
