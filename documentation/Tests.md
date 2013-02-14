@@ -1,6 +1,6 @@
 This page gives an overview of our testing system.
 
-# Continuous Integration servers 
+# Continuous Integration
 Our continuous integration server can be found at: http://ci.unknown-horizons.org
 
 # Manually running tests
