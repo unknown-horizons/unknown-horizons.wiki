@@ -9,7 +9,7 @@ Before you can run the tests, the following python modules have to be installed:
 * nose (http://readthedocs.org/docs/nose/en/latest/)
 * mock (http://www.voidspace.org.uk/python/mock/)
 
-We're using '''nose''' as test runner, but you have to use the '''run_tests.py''' script instead of '''nosetests''' that comes with nose. However run_tests.py exposes the same commandline interface as nosetests, therefore both commands should behave the same.
+We're using `nose` as test runner, but you have to use the `run_tests.py` script instead of `nosetests` that comes with nose. However run_tests.py exposes the same commandline interface as nosetests, therefore both commands should behave the same.
 
     python run_tests.py
 
@@ -24,7 +24,7 @@ To run only specific tests, you may either pass a directory path or a python pac
     python run_tests.py tests.unittests.world.test_storage:TestGenericStorage                 # run a specific test case
     python run_tests.py tests/unittests/world/test_storage.py:TestGenericStorage.test_alter   # run a specific test in the test case
 
-For more information, check out the documentation on '''nose'''.
+For more information, check out the documentation on `nose`.
 
 ## Hide unnecessary logging output
 
@@ -39,7 +39,7 @@ Disable printing:
 
     python run_tests.py -s > /dev/null
 
-Running both, eg.
+Running both, e.g.
 
     python run_tests.py --nologcapture -s > /dev/null
 
@@ -52,7 +52,7 @@ _**TODO: Add explanation how to write one**_
 
 ## AI tests
 
-AI tests take longer to run, therefore by default they will not run. They are tagged with the attribute 'long', using '''-a long''' will include them in the test discovery:
+AI tests take longer to run, therefore by default they will not run. They are tagged with the attribute 'long', using `-a long` will include them in the test discovery:
 
     python run_tests.py -a long
 
