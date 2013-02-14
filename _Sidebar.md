@@ -1,5 +1,5 @@
 **[[Home]]** >
 * **[[Get Involved!]]**
 * **[[Documentation]]**
-** [[Tests]]
+* * [[Tests]]
 * **[[GSoC]]**
