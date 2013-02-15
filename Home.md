@@ -5,7 +5,7 @@
 - Translator's Guide
 - Artist's Central Information Page
 - Programmer's Guide
-- [[Go-To Developers]]
+- [[Who is who]]?  
 
 # [[Documentation]]
 - [[Tests]]
