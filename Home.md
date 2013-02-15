@@ -1,4 +1,4 @@
-**QUESTIONS? Read the _FAQ_!**
+**QUESTIONS? Read the [[FAQ]]!**
 
 # Getting Involved
 - [[Getting Started]]
