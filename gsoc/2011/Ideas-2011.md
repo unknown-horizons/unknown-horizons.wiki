@@ -42,7 +42,7 @@ There also are tips on how to handle questions in general, so make sure you chec
 
  * All coding happens in our git repository.
    You thus need to be able to clone this repo and to compile FIFE trunk.
-   Both is explained [http://www.unknown-horizons.org/download/sources on our homepage].
+   Both is explained [on our homepage] (http://www.unknown-horizons.org/download/sources).
    If you are stuck or have any questions, please join our [IRC](IRC) channel!
  * You can further outline your idea on your personal [user page](Special:MyPage) in this wiki,
    including proposals for milestones and project scope. Make arrangements with your possible mentor!
