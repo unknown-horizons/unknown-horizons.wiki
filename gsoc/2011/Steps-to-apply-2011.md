@@ -10,7 +10,7 @@
     there is no need to showcase everything else to everybody reading your user page!
  4. Fill out our **private** application template.
     This is best done by copying the **[template](Template:Student_application_template_private)** from its page
-    and **adding the required information to your [http://www.google-melange.com/gsoc/org/google/gsoc2011/unknown_horizons application at Google (melange)]**.
+    and **adding the required information to your [http://www.google-melange.com/gsoc/org/google/gsoc2011/unknown_horizons] (application in Google Melange)**.
     Only the organization admin and the possible mentors will see this data.  
     You can still edit it after submitting until the deadline!
  5. Hang out in our IRC channel, ask questions, submit patches, show us that you are suited well.
