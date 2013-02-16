@@ -44,14 +44,12 @@ there is a lot to do before you can work on pirates ;-)
   * previous implementation of pirate by RainCT that just followed player ship:
     checkout branch master at revision 97569d.
     Related commits in our trac:
-    (newest)
-    http://trac.unknown-horizons.org/t/changeset/97569df91aa78ef5ea584c9fad1ed37122b2fbf8
-    http://trac.unknown-horizons.org/t/changeset/61e4c223364efc2472236fc01556127625dfdeb5
-    http://trac.unknown-horizons.org/t/changeset/7cb434412b0cc65a368de53cdffb0773abbb07d3
-    http://trac.unknown-horizons.org/t/changeset/8385547fbabed90bb23ae9823ebfcdc0db397707
-    http://trac.unknown-horizons.org/t/changeset/0646283e653c0d4e9def3fac44ff9557ff797efa
-    http://trac.unknown-horizons.org/t/changeset/bd2118db1ffaf3a69eccc0fa9e8291e9a53647ed
-    (oldest)
+    * http://trac.unknown-horizons.org/t/changeset/97569df91aa78ef5ea584c9fad1ed37122b2fbf8  (newest)
+    * http://trac.unknown-horizons.org/t/changeset/61e4c223364efc2472236fc01556127625dfdeb5
+    * http://trac.unknown-horizons.org/t/changeset/7cb434412b0cc65a368de53cdffb0773abbb07d3
+    * http://trac.unknown-horizons.org/t/changeset/8385547fbabed90bb23ae9823ebfcdc0db397707
+    * http://trac.unknown-horizons.org/t/changeset/0646283e653c0d4e9def3fac44ff9557ff797efa
+    * http://trac.unknown-horizons.org/t/changeset/bd2118db1ffaf3a69eccc0fa9e8291e9a53647ed  (oldest)
     
 As a pre-GSoC task you could try to implement a basic tab interface for combat (description linked above).
 This way, you can focus on your actual combat system development later on.
