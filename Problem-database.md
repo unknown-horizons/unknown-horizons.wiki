@@ -140,28 +140,20 @@ If you saved the game during the tutorial, quit and then loaded it again the tut
 * Play the tutorial in one try. We're sorry for not noticing this bug earlier :(
 
 
-== FIFE ==
-===  Required lib SDL_ttf not found! ===
-* Check out {{ticket|865}} including comments for the latest information
+## Problems with FIFE
+#### Required lib SDL_ttf not found!
+* Check out [#865](../issues/865) including comments for the latest information
 
-=== sh: o: command not found ===
+#### sh: o: command not found
 * (This line can appear during the build process, resulting in an error shortly thereafter.)
 * This usually means swig is missing, installing it should fix the issue.
 
-= Developer Questions =
-== YAML cache crash ==
-This is the last part of a crash caused by our YAML cache being in a messed up state. Delete {{file|yamldata.cache}} in the same folder as your [[#Settings|settings]] to fix it.
-<source lang="text">
- File "horizons/savegamemanager.py", line 409, in get_campaigns
-    campaign = YamlCache.get_file(f)
- File "horizons/savegamemanager.py", line 51, in get_file
-    cls._read_bin_file()
- File "horizons/savegamemanager.py", line 92, in _read_bin_file
-    s = shelve.open(cls.yaml_cache)
- File "/usr/lib/python2.7/shelve.py", line 239, in open
-    return DbfilenameShelf(filename, flag, protocol, writeback)
- File "/usr/lib/python2.7/shelve.py", line 223, in __init__
-    Shelf.__init__(self, anydbm.open(filename, flag), protocol, writeback)
- File "/usr/lib/python2.7/anydbm.py", line 85, in open
-    return mod.open(file, flag, mode)
- error: (22, 'Invalid argument')</source>
+#### YAML cache crash
+This is the last part of a crash caused by our YAML cache being in a messed up state.
+```pytb
+   Shelf.__init__(self, anydbm.open(filename, flag), protocol, writeback)
+File "/usr/lib/python2.7/anydbm.py", line 85, in open
+   return mod.open(file, flag, mode)
+error: (22, 'Invalid argument')
+```
+Delete `yamldata.cache` in the same folder as your [[#Settings|settings]] to fix it.
