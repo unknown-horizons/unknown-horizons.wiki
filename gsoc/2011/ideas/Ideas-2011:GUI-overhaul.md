@@ -24,7 +24,7 @@ Besides this, we want a **documented** rewrite of gui.py and ingamegui.py with *
 ### What you need
 
   * Python skills, basic xml knowledge
-  * delight in [http://fifedocs.boxbox.org/epydoc/fife.extensions.pychan-module.html pychan]
+  * delight in [pychan] (http://fifedocs.boxbox.org/epydoc/fife.extensions.pychan-module.html)
   * A lot of communication with everybody when implementing new or altering current UI elements
   * motivation to tackle several smaller parts instead of one large task
   * Estimated difficulties: Pychan interaction, very clear documentation
@@ -42,9 +42,9 @@ You might want to find your way through them first.
 Additionally, we assembled a list of tickets and wiki articles covering most of your tasks:
 
   * specifications of the widgets that you will (re-)write:
-    Configurable [HUD](HUD),
-    Modular [Build menu](Build menu),
-    [http://trac.unknown-horizons.org/t/ticket/714 Tooltips],
+    Configurable [[HUD]],
+    Modular [[Build menu]],
+    [Tooltips] (http://trac.unknown-horizons.org/t/ticket/714),
     [Chat widget](Message_System#Ingame_Chat_Widget)
   * the most urgent parts are HUD, chat widget and build menu
   * examples of implementations: 
