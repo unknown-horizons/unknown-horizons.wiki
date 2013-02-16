@@ -1,5 +1,8 @@
 ## Improve the overall performance of FIFE
-
+**[Tile-set](Ideas 2011:FIFE)**  
+**[[Ideas 2011:FIFE]]**  
+**[[Tile-set|Ideas 2011:FIFE]]**  
+[[Tile-set|Ideas 2011:FIFE]]
 ### Our problem
 
 There are certain areas in the FIFE code base which are not very well optimized for performance. Some of these parts are frequently used by Unknown
