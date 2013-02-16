@@ -8,8 +8,20 @@ The log files for Unknown Horizons are located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\log`
 * Linux/Mac:  `~/.unknown-horizons/log`
 
+### Savegames
+The savegame files for Unknown Horizons are located here:
+* Windows: `%HomePath%\Documents\My Games\unknown-horizons\save`
+* Linux/Mac: `~/.unknown-horizons/save`
+
+On Mac, by default you will not be able to see this directory as it is hidden (due to the '.' before unknown-horizons).
+* If you need to change this you can use `defaults write com.apple.Finder AppleShowAllFiles TRUE`
+  followed by `killall Finder` so that the changes take effect.
+  You should then be able to find the folder and files in your Finder view.
+* To reverse the changes, use `defaults write com.apple.Finder AppleShowAllFiles FALSE`
+  again, followed by `killall Finder`.
+
 ## My game crashes!
-Check our [[crash database]] for whether you find something similar.
+Check our [[Problem database]] for whether you find something similar.
 If not, ask us on IRC and provide the traceback: http://bpaste.net/+pytb
 
 ## Game issues
