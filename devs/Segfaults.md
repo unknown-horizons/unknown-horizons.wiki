@@ -3,8 +3,9 @@ This is a small howto for debugging segfaults in UH. Join via [[IRC]] if you hav
 
 ### Linux
 1. You will need gdb, your distribution provides a package for that.
-2. You need a debug build for fife, you can get that by compiling fife with
+2. You need a debug build for **fife**, you can get that by compiling fife with
    `~/fife/trunk $  scons  --enable-debug`
+   in the FIFE directory
 3. Run this in your UH directory to start UH:
    `~/unknown-horizons $  gdb --args python ./unknown-horizons`
 4. Enter `r` followed by the enter key in the prompt that will appear
