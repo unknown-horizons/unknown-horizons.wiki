@@ -21,7 +21,7 @@ Edit the `drivers=` line in the config file (usually found in `/etc/openal`) and
 `./server.py -h <your-ip> -p <any-port>` - now start UH as `unknown-horizons --mp-master=<server-ip:server-port>`
 
 ## 2013.1a
-Clicking on the Singleplayer button crashes:
+#### Clicking on the Singleplayer button crashes
 ```pytb
 Traceback (most recent call last):
 ...
