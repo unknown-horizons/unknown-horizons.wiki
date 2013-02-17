@@ -57,8 +57,8 @@ Please replace your file `Unknown Horizons/horizons/util/yamlcache.py` with the 
 ```pytb
 Traceback (most recent call last):
 ...
-File "/Library/Frameworks/Python.framework/Versions/2.x/lib/python2.x/locale.py", line 435, in _parse_localename
- raise ValueError, 'unknown locale: %s' % localename
+  File "/Library/Frameworks/Python.framework/Versions/2.x/lib/python2.x/locale.py", line 435, in _parse_localename
+   raise ValueError, 'unknown locale: %s' % localename
 ValueError: unknown locale: UTF-8
 ```
 In the "advanced" tab in Terminal's preferences,
@@ -178,6 +178,7 @@ This is the last part of a crash caused by our YAML cache being in a messed up s
 ```pytb
 Traceback (most recent call last):
 ...
+File "/usr/lib/python2.7/shelve.py", line 223, in __init__
    Shelf.__init__(self, anydbm.open(filename, flag), protocol, writeback)
 File "/usr/lib/python2.7/anydbm.py", line 85, in open
    return mod.open(file, flag, mode)
