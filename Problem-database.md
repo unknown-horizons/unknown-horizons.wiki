@@ -4,9 +4,6 @@ On this page, we try to collect several problems players or devs came across whi
 * Remove your settings file ([[#Settings|Where is it?]])
 * Command line users can alternatively do: `unknown-horizons --restore-settings`
 
-#### The editor crashes when I try to launch it: Libertine file not existing
-Remove your **FIFedit** settings file ([[#Settings_FIFE|Where is it?]])
-
 #### I keep getting "No handlers could be found for logger ..."
 This is a warning that you get when logging is turned off, just disregard it.
 
