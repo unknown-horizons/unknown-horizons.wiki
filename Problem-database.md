@@ -23,7 +23,23 @@ Edit the `drivers=` line in the config file (usually found in `/etc/openal`) and
   (a more convenient GUI-only version of this is planned but not implemented yet):
 `./server.py -h <your-ip> -p <any-port>` - now start UH as `unknown-horizons --mp-master=<server-ip:server-port>`
 
-## 2013
+## 2013.1a
+Clicking on the Singleplayer button crashes:
+```pytb
+Traceback (most recent call last):
+...
+  File "C:\Program Files\Unknown Horizons\horizons\gui\modules\playerdataselection.py", line 79, in set_color
+    self.gui.findChild(name='selectedcolor').background_color = Color[color_id]
+  File "C:\Program Files\Unknown Horizons\python\lib\site-packages\fife\extensions\pychan\properties.py", line 65, in __set__
+    color = fife.Color(color.r,color.g,color.b,color.a)
+AttributeError: 'NoneType' object has no attribute 'r'
+```
+We have no idea how this happened, but your settings file contains a weird `ColorID`. Replace the **0** in this line with a **1**:
+```xml
+<Setting name="ColorID" type="int"> 0 </Setting>
+```
+
+## 2013.1
 ```pytb
 NameError: global name 'InitializationError' is not defined
 ```
