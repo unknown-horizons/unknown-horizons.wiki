@@ -23,12 +23,16 @@ Would-be participants discuss [ideas](Ideas 2012) with us and get in contact wit
 
   * accepted student proposals are announced
 
-### actual coding session MAY 21 - AUG 20
+### MAY 21 - AUG 20: actual coding session
 
 ##### JUL 9-13
 
-  * mid-term [http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/faqs#evals evaluations];AUG 20-24
-  * final evaluations;AUG 27
+  * [mid-term evaluations] (http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/faqs#evals)
+
+##### AUG 20-24
+  * [final evaluations] (http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/faqs#evals)
+
+##### AUG 27
   * final results are announced
 
 [official timeline] (http://www.google-melange.com/document/show/gsoc_program/google/gsoc2012/faqs#timeline)
