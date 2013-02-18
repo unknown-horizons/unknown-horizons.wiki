@@ -29,7 +29,7 @@ Please send e-mails to report problems if we show no reaction on IRC!
 ### [Google+] (https://plus.google.com/105947912016808272158/posts)
 * nihathrael, ChrisOelmueller, Nightraven
 
-### IRC
+### [IRC] (http://www.unknown-horizons.org/support/irc/)
 * channel: #unknown-horizons
 * nihathrael (founder), Nightraven, spq, yonibear, LinuxDonald,
   GreyGhost, ChrisOelmueller
