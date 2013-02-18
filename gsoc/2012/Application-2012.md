@@ -224,7 +224,7 @@ Should students ever toy with the idea of aborting all work on their idea,
 we will hold a private IRC meeting[3] as soon as possible where student,
 mentor and organization admin try to find out what happened and how we can still continue.
 
-[1]: http://wiki.unknown-horizons.org/w/Ideas_2012#What_we_expect_from_studen ts_working_on_UH_ideas
+[1]: http://wiki.unknown-horizons.org/w/Ideas_2012#What_we_expect_from_students_working_on_UH_ideas
 
 [2]: http://wiki.unknown-horizons.org/w/Template:Student_application_template_private#C:_Contact
 
