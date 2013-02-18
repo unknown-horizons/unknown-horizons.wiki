@@ -49,13 +49,13 @@ The FIFE ideas thus include refactoring, but never as the main task:
 
 Instead, students will work together with engine clients and also implement new features which were not possible before the code polishing.
 
-[1] http://fifengine.net/
+[1]: http://fifengine.net/
 
-[2] http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/AUTHORS
+[2]: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/AUTHORS
 
-[3] http://wiki.unknown-horizons.org/w/Environment_Informations
+[3]: http://wiki.unknown-horizons.org/w/Environment_Informations
 
-[4] http://planet.fifengine.net/
+[4]: http://planet.fifengine.net/
 
 
 ### Why is your organization applying to participate in Google Summer of Code 2012? What do you hope to gain by participating?
