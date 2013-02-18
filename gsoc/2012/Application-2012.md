@@ -6,6 +6,7 @@ For information on how to apply as a student, please visit [[Ideas 2012#Your ste
 
 Google would like to know our answers to the following questions:
 
+
 ### Describe your organization.
 
 Our mission statement sounds as follows:
@@ -88,6 +89,7 @@ We believe that Unknown Horizons will benefit from these efforts as well as all 
 
 By proposing projects at the heart of the game engine we are able to supply interested developers with very challenging tasks in game development.
 
+
 ### Did your organization participate in past Google Summer of Codes? If so, please summarize your involvement and the successes and challenges of your participation.
 
 Yes, we have participated in 2011, where two students were working on Unknown
@@ -119,26 +121,29 @@ The students would send brief scrum-style mails several times a week with a summ
 
 Attending the mentor summit was another huge success for two of our mentors (of course), but also for the remaining team since we got a lot of highly useful experience, knowledge and ideas which we applied and plan to apply should we be accepted again this year.
 
+
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
 We were accepted in 2011 and did not apply for an earlier instance.
 
 not applicable.
 
+
 ### What license(s) does your project use?
 
 In short:
 
-**Code: GPL  
-**audiovisual content: CC-BY-SA 3.0  
-**special content: different other free licenses  
-In detail:
+* Code: GPL  
+* audiovisual content: CC-BY-SA 3.0  
+* special content: different other free licenses  
 
-**http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/LICENSE
+In detail: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/LICENSE
+
 
 ### What is the URL for your Ideas page?
 
 `http://wiki.unknown-horizons.org/w/Ideas_2012`
+
 
 ### What is the main development mailing list for your organization?
 
@@ -150,17 +155,21 @@ Address to send to: uh-user@lists.unknown-horizons.org
 
 Be however aware that not all developers regularly answer posts to it verbosely, the reaction time between question and a useful answer may be unnecessarily long. Visiting our IRC channel is a better idea: Even if nobody seems to be online, many developers read the (non-public) channel logs and come back to you if you stay around for a while.
 
+
 ### What is the main IRC channel for your organization?
 
 #unknown-horizons on freenode
+
 
 ### Does your organization have an application template you would like to see students use? If so, please provide it now.
 
 http://wiki.unknown-horizons.org/w/Student_application_template
 
+
 ### Who will be your backup organization administrator?
 
 nihathrael
+
 
 ### What criteria did you use to select these individuals as mentors? Please be as specific as possible.
 
@@ -234,6 +243,7 @@ To ensure this supervision quality, we attached great importance to only selecti
 This allows us to handle the temporary disappearance of a single mentor without substantial losses.
 
 Our organization administrator himself is not directly mentoring a student. If he gets [hit by a bus](http://en.wikipedia.org/wiki/Bus_factor), we thus do not have to replace both a mentor and an admin. Of course, we still have our backup admin available who knows the ropes as well (both of us were org admins last year already).
+
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
