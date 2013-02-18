@@ -67,7 +67,7 @@ We love to work with passionate developers who actively suggest topics to tackle
 
   * All coding happens in our git repository.
     You thus need to be able to clone this repo and to compile FIFE trunk.
-    Both is explained [http://www.unknown-horizons.org/download/sources on our homepage].
+    Both is explained [on our homepage] (http://www.unknown-horizons.org/download/sources).
     If you are stuck or have any questions, please join our [[IRC]] channel!
   * You can further outline your idea on your personal [user page](Special:MyPage) in this wiki,
     including proposals for milestones and project scope. Make arrangements with your possible mentor!
@@ -76,7 +76,7 @@ We love to work with passionate developers who actively suggest topics to tackle
     we highly recommend the lecture: [[Getting started]].
   * To push your commits to github, you need an account there.
     Be sure to check [[GitHub How-to]] and [[Git cheatsheet]]
-    as well as the [http://help.github.com/ github help] -
+    as well as the [github help] (http://help.github.com/) -
     if you hesitate to work because you're not familiar enough with git,
     that is very bad and will slow down overall progress.
     Ask whenever something is unclear!
