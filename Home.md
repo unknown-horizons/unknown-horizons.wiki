@@ -1,9 +1,9 @@
 * Questions? Read the **[[FAQ]]**!  
 
 * Get Involved!  
-[[Translators]]  
 [[Artists]]  
 [[Coders]]  
+[[Translators]]  
 [[Who is who]]?  
 
 * [[Documentation]]

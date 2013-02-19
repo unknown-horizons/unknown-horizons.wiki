@@ -1,8 +1,8 @@
 **[[Home]]** >  
 * Get Involved!  
-[[Translators]]  
 [[Artists]]  
 [[Coders]]  
+[[Translators]]  
 [[Who is who]]?  
 * [[Documentation]]
 * **[GSoC] (GSoC 2013)**
