@@ -4,7 +4,7 @@ Values for tile size and object related messures:
 
  parameter             |reference size | height x width
  ----------------------|---------------|---------------
- Grid cell size        |               | **64x64px** 
+ Grid cell size        |               | **64x64px**
  Tile size             | 1x1 grid cell | **32x64px**
  Unit tile size        | 1/4 tile      | **16x32px**
  building floor height |               | **36px - 42px** - depending on building design.
@@ -58,10 +58,10 @@ tile size| pixels
    2x3   | 160x96
    2x4   | 192x96
    3x3   | 192x192
-   3x4   | 224x112 
-   4x4   | 256x256 
-   4x5   | 256x320 
-   5x5   | 320x320 
+   3x4   | 224x112
+   4x4   | 256x256
+   4x5   | 256x320
+   5x5   | 320x320
    6x6   | 384x384
 
 
