@@ -37,7 +37,7 @@ We are still very happy to implement it however because usually having more cont
 
 #### Selection of important tickets
 
-  * Upgraded Main square: [ticket #612]
+  * Upgraded warehouses: [ticket #2022], [ticket #2023], [ticket #2024]
   * Animate fire of Main square and tents: [ticket #523]
   * Render our sheep: [ticket #858]
   * Scout unit: [ticket #1084]
@@ -52,9 +52,11 @@ We are still very happy to implement it however because usually having more cont
 [Download Blender]: http://www.blender.org/download/get-blender/
 
 [ticket #523]:  ../issues/523
-[ticket #612]:  ../issues/612
 [ticket #630]:  ../issues/630
 [ticket #631]:  ../issues/631
 [ticket #858]:  ../issues/858
 [ticket #1084]: ../issues/1084
 [ticket #1733]: ../issues/1733
+[ticket #2022]: ../issues/2022
+[ticket #2023]: ../issues/2023
+[ticket #2024]: ../issues/2024
