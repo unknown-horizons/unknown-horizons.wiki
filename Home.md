@@ -8,4 +8,4 @@
 
 * [[Documentation]]
 
-* [GSoC] (GSoC 2013)
+* [[GSoC 2013|GSoC]]
