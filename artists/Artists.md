@@ -26,7 +26,8 @@ Specifications are listed in the tickets linked with the list items.
 
 #### Upcoming 2013.2
 
-Generally, please check at the issue tracker directly, the report is found here:
+Generally, please check at the issue tracker directly, the report is found here
+and in the sidebar of all artist-related pages:
 [Github Graphics Report] (../issues?labels=graphics&state=open)
 
 There, you'll find all information up to date.
