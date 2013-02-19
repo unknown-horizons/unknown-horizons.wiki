@@ -16,7 +16,7 @@ Unknown Horizons.
   * Setup your environment for Unknown Horizons:
     [Download Blender], [[Rendering Setup|Render]]
   * Tile sizes in Unknown Horizons: [[Tile size]]
-  * [[Building style proposal]]
+  * [[Building style]]
   * Building sizes in Unknown Horizons: [[Building dimensions]]
 
 ### Currently Needed Graphics
