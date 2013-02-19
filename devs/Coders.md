@@ -20,7 +20,7 @@ Unknown Horizons offers an Epydoc code API for developers. Browse it at http://e
 All patching you do should at some point get merged into our master branch, right?
 To achieve this, you best fork our repository at github, do your modifications in there and afterwards open a pull request.
 This procedure will require you to have an account set up at github, but that's necessary to grant you push access anyways ;)
-Check out our [[GitHub How-to]] if you are unsure about this account!
+Check out our [[Github]] How-to if you are unsure about this account!
 
 ### Tests 
 

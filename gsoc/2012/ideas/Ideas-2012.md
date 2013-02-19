@@ -75,7 +75,7 @@ We love to work with passionate developers who actively suggest topics to tackle
     Even if the following page is not only valid for GSoC students,
     we highly recommend the lecture: [[Getting started]].
   * To push your commits to github, you need an account there.
-    Be sure to check [[GitHub How-to]] and [[Git cheatsheet]]
+    Be sure to check the [[Git]] and [[Github]] cheatsheets
     as well as the [github help] (http://help.github.com/) -
     if you hesitate to work because you're not familiar enough with git,
     that is very bad and will slow down overall progress.

@@ -24,7 +24,7 @@ Our graphics git repository:
 
 `git clone git@github.com:unknown-horizons/gfx.git`
 
-You find information on how to use git in the [[Git cheatsheet]] and in our [[GitHub How-to]].
+You find information on how to use git in the [[Git]] cheatsheet and in our [[Github]] How-to.
 
 
 ## Getting Started with Modeling (Blender 2.5)

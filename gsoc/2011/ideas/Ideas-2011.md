@@ -50,7 +50,7 @@ There also are tips on how to handle questions in general, so make sure you chec
    Even if this article is not only valid for SoC students,
    we highly recommend the lecture of [Getting started](Getting started).
  * To push your commits to github, you need an account there.
-   Be sure to check [GitHub How-to](GitHub How-to) and [Git cheatsheet](Git cheatsheet) -
+   Be sure to check the [[Github]] and [[Git]] cheatsheets -
    if you hesitate to work because you're not familiar enough with git,
    that is very bad and will slow down overall progress.
    Ask whenever something is unclear!
