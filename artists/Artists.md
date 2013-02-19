@@ -8,7 +8,7 @@ Unknown Horizons.
     on *irc.freenode.net*. Get there by using [our web-applet]
     (http://www.unknown-horizons.org/irc/)
     (no installation required) or your IRC client of choice.
-  * Discuss your contributions in our forums: [*Contributions* section of our forums]
+  * Discuss your contributions in our forums: [**Contributions** section of our forums]
     (http://forum.unknown-horizons.org/viewforum.php?f=38)
 
 ### Basic Information
@@ -28,7 +28,7 @@ Specifications are listed in the tickets linked with the list items.
 #### Upcoming 2013.2
 
 Generally, please check at the issue tracker directly, the report is found here:
-[Github Graphics Report] (https://github.com/unknown-horizons/unknown-horizons/issues?labels=graphics&state=open)
+[Github Graphics Report] (../issues?labels=graphics&state=open)
 
 There, you'll find all information up to date.
 Something without assigned milestone is stuff we want, but don't urgently need at the moment.
