@@ -1,1 +1,1 @@
-[[Home]]
+[[uh-banner.png|align=center]]
