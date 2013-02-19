@@ -2,7 +2,7 @@ This page is meant to give you (the artist) a central place to find any
 information needed to get involved in the creation of graphics for
 Unknown Horizons.
 
-### Talk with other developers
+## Talk with other developers
 
   * Our main place of discussion is our IRC chat channel **#unknown-horizons**
     on *irc.freenode.net*. Get there by using [our web-applet]
@@ -11,20 +11,20 @@ Unknown Horizons.
   * Discuss your contributions in our forums: [**Contributions** section of our forums]
     (http://forum.unknown-horizons.org/viewforum.php?f=38)
 
-### Basic Information
+## Basic Information
 
   * Setup your environment for Unknown Horizons:
     [Download Blender], [[Rendering Setup|Render]]
   * Tile and building sizes in Unknown Horizons: [[Tile size]]
   * [[Building style]]
 
-### Currently Needed Graphics
+## Currently Needed Graphics
 
 This section lists all the currently needed graphics grouped by release.
 The upcoming release always has the highest priority.
 Specifications are listed in the tickets linked with the list items.
 
-#### Upcoming 2013.2
+### Upcoming 2013.2
 
 Generally, please check at the issue tracker directly, the report is found here
 and in the sidebar of all artist-related pages:
@@ -35,7 +35,7 @@ Something without assigned milestone is stuff we want, but don't urgently need a
 
 We are still very happy to implement it however because usually having more content is great!
 
-#### Selection of important tickets
+### Selection of important tickets
 
   * Upgraded warehouses: [ticket #2022], [ticket #2023], [ticket #2024]
   * Animate fire of Main square and tents: [ticket #523]
@@ -44,7 +44,7 @@ We are still very happy to implement it however because usually having more cont
   * Brick facade for our church: [ticket #630]
   * Create new ground tiles: [ticket #1733]
 
-#### Future
+### Future
 
   * Brick lighthouse: [ticket #631]
 
