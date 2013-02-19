@@ -1,11 +1,10 @@
-## Portuguese (Portugal) 
 This page aims to provide help to new translators by explaining the internationalization process, its difficulties and issues and offering a common ground for anyone that wishes to work on bringing [Unknown Horizons] (http://www.unknown-horizons) to the language of Camões. Everyone is encouraged to improve this page with new information, corrections and any and all change that could help future translators.
 
 Translations will be mainly worked at [Pootle] (http://pootle.unknown-horizons.org/pootle.fcgi) since any changes in there will update the source files hourly making it easy for new game releases to have updated translations and avoiding the need for manual updates. Pootle is a user-friendly web portal that eases the translation process allowing for online translation, work assignment and statistics, thus resulting in an easier volunteer collaborations and contribution.
 
-You are also encouraged to submit bug reports, suggestions or changes. Either using the Pootle server, the issue tracker for Unknown Horizons or coming to IRC to talk with other developers and translators. You can find all the tools in the Unknow Horizons website or you can use the following links:
+You are also encouraged to submit bug reports, suggestions or changes. Either using the Pootle server, the issue tracker for Unknown Horizons or coming to IRC to talk with other developers and translators. You can find all the tools in the Unknown Horizons website or you can use the following links:
 
-* For IRC, the channle [#unknown-horizons] (irc://irc.freenode.net) @ [FreeNode] (http://www.freenode.org) IRC Network;
+* For IRC, the channel [#unknown-horizons] (irc://irc.freenode.net) @ [FreeNode] (http://www.freenode.org) IRC Network;
 * The UH forums can be found at http://forums.unknown-horizons.org;
 * And the Pootle server is available at http://pootle.unknown-horizons.org;
 
