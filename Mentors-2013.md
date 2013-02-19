@@ -16,6 +16,8 @@ Google does not have specific eligibility requirements for mentors,
 as we know our mentoring organizations will be best able to determine
 the selection criteria for their mentors.
 
+**Note that in 2013, mentors have to be of age 18+ as opposed to earlier GSoC instances!**
+
 ## Mentor guide
 
 This whole book is very interesting. we especially recommend the following excerpts:
