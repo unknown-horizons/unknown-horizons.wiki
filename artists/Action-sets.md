@@ -20,45 +20,52 @@ E.g.: `as_lumberjack0/work/45/0.png` would be a valid path:
   * action set name: `as_lumberjack0`
   * action name: `work`
 
-It results from the following tree:
+It results from the following tree (base folder `as_lumberjack0/`):
+ * work/
 
- * as_lumberjack0/
-   * work/
-     * 45/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 135/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 225/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 315/
-       * 0.png
-       * 1.png
-       * 2.png
+   * 45/
+     * 0.png
+     * 1.png
+     * 2.png
 
-   * move/
-     * `tm_2000` (see *Changing the animation time* below)
-     * 45/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 135/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 225/
-       * 0.png
-       * 1.png
-       * 2.png
-     * 315/
-       * 0.png
-       * 1.png
-       * 2.png
+   * 135/
+     * 0.png
+     * 1.png
+     * 2.png
+
+   * 225/
+     * 0.png
+     * 1.png
+     * 2.png
+
+   * 315/
+     * 0.png
+     * 1.png
+     * 2.png
+
+ * move/
+
+   * `tm_2000` (see *Changing the animation time* below)
+
+   * 45/
+     * 0.png
+     * 1.png
+     * 2.png
+
+   * 135/
+     * 0.png
+     * 1.png
+     * 2.png
+
+   * 225/
+     * 0.png
+     * 1.png
+     * 2.png
+
+   * 315/
+     * 0.png
+     * 1.png
+     * 2.png
 
 ## Changing the animation time
 
