@@ -26,12 +26,9 @@ We review student applications
 
 ### JUN 17 - SEP 23: actual coding session
 
-##### JUL 29 - AUG 2
+##### JUL 29 - AUG 2: mid-term [evaluations]
 
-  * mid-term [evaluations]
-
-##### SEP 23-27
-  * final [evaluations]
+##### SEP 23-27: final [evaluations]
 
 ##### OCT 1: final results announced
 
