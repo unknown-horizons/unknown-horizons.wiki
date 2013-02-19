@@ -48,4 +48,4 @@ which might have been added by other contributors in the meantime.
 
 ### Documentation
 
-The [i18n README] (../tree/master/po/README) contains information useful for developers.
+The [i18n README] (../tree/master/po/README.md) contains information useful for developers.
