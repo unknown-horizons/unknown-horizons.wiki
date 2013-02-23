@@ -44,6 +44,8 @@ If so, run
 and $EDITOR opens up, asking you for a commit message.
 When you save this file (and it's not empty), the commit is executed.
 
+GitHub has a [blog post] (https://github.com/blog/926-shiny-new-commit-styles) about commit message guidelines, linking to [this very helpful resource] (http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html). Check them out!
+
 After that, you can push your changes to the remote repository with
   `git push origin foo`
 
