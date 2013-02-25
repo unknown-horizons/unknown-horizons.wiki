@@ -34,7 +34,7 @@ Please send e-mails to report problems if we show no reaction on IRC!
 * nihathrael (founder), Nightraven, spq, yonibear, LinuxDonald,
   GreyGhost, ChrisOelmueller
 
-### [IRC Channel Logs] (http://logs.unknown-horizons.org/%23unknown-horizons/)
+### [IRC Channel Logs] (http://logs.unknown-horizons.org/%23unknown-horizons/?C=M;O=D)
 * Access restricted, ask us for guest access!
 * **christoph_debian**
 
