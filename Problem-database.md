@@ -36,6 +36,18 @@ We have no idea how this happened, but your settings file contains a weird `Colo
 <Setting name="ColorID" type="int"> 0 </Setting>
 ```
 
+#### AL lib error upon start
+```pytb
+Traceback (most recent call last):
+...
+  File "/usr/lib64/python2.7/site-packages/fife/fife.py", line 55, in _swig_getattr
+    raise AttributeError(name)
+AttributeError: getSoundClipManager
+```
+You're using FIFE older than 0.3.4 which is incompatible with our release.
+Please uninstall any older FIFE versions in your system (package manager!)
+and install 0.3.4 either from source or as nightly build.
+
 ## 2013.1
 ```pytb
 Traceback (most recent call last):
