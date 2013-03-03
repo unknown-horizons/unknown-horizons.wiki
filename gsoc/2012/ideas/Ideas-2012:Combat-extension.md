@@ -33,7 +33,7 @@ you will have to decide the concrete steps in accordance with the community and 
 
 ##### As a pre-GSoC task you could try some of the following:
   * Any of the ideas
-  * [Cannons as ship modifiers at boatbuilder] (http://trac.unknown-horizons.org/t/ticket/1215)
+  * [Cannons as ship modifiers at boatbuilder] (https://github.com/unknown-horizons/unknown-horizons/issues/1215)
 
 ### What we expect
 
