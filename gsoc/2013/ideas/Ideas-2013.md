@@ -1,3 +1,3 @@
-[[Idea: GroundUnit Creation & AI]]
-
-[[Ideas 2013: SingleplayerUsingClientServerModel]]
+Ideas 2013
+  * [[Ideas 2013: GroundUnit Creation & AI]]
+  * [[Ideas 2013: SingleplayerUsingClientServerModel]]
