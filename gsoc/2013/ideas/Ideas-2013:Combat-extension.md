@@ -17,6 +17,7 @@ you will have to decide the concrete steps in accordance with the community and 
   * Extensive war tutorial, possibly combat scenarios
   * Features you know from other games and like
   * Features you always wanted to have in your own game
+  * Road & tile speed modifier, related issue #1108
 
 ### What you need
 
