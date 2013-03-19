@@ -25,8 +25,6 @@ In the main UH directory (where  setup.py is located) run
   `python2 ./setup.py build_i18n`
 On Debian: use `python` instead of `python2`
 
-Repeat this step whenever you edited a .po file to update the interface translations.
-
 ### Windows
 In the main UH directory (where  development/ is located) run 
   `python ./development/compile_translations_win.py`
