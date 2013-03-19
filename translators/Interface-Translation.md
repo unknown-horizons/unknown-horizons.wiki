@@ -5,11 +5,12 @@ All paths are, unless specified otherwise, relative to this clone's master direc
 ### Input 
 one or more `.po` files that contain translated strings 
 
-Download from pootle: 
-1. click on the speech in the overview 
-2. click on the project (Unknown Horizons: Interface for example) 
-3. click on Translate tab 
-4. There is the download button 
+Download from pootle:
+
+1. click on the speech in the overview
+2. click on the project (Unknown Horizons: Interface for example)
+3. click on Translate tab
+4. There is the download button
 
 ### Output 
 bytecode .mo files in `content/lang/` which can be selected in our settings as language 
