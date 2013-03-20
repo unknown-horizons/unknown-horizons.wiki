@@ -27,6 +27,6 @@ This whole book is very interesting. we especially recommend the following excer
   * http://www.booki.cc/gsoc-mentoring/warning-signs/
 
 ## Possible Mentors
- * gscai
- * nihathrael
- ** Kilian] as co-mentor for one other mentor
+  * gscai
+  * nihathrael
+    * Kilian] as co-mentor for one other mentor
