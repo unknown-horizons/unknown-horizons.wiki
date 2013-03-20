@@ -27,5 +27,6 @@ This whole book is very interesting. we especially recommend the following excer
   * http://www.booki.cc/gsoc-mentoring/warning-signs/
 
 ## Possible Mentors
-
- None so far. Volunteer as mentor and help students code awesome stuff this summer!
+* gscai
+* nihathrael
+** Kilian] as co-mentor for one other mentor
