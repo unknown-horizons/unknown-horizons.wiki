@@ -11,7 +11,9 @@ Google would like to know our answers to the following questions:
 
 Our mission statement sounds as follows:
 
-The Unknown Horizons project aims at creating a free and open source realtime economy simulation with strategy elements in an isometric 2D engine loosely oriented towards Sunflowers' Anno / A.D. series. It is written in Python.
+_**The Unknown Horizons project aims at creating a free and open source realtime economy simulation with strategy elements in an isometric 2D engine loosely oriented towards Sunflowers' Anno / A.D. series. What criteria did you use to select your mentors for this year's program? Please be as specific as possible.**_
+
+It is written in Python.
 
 We apply together with our engine FIFE[1].
 
