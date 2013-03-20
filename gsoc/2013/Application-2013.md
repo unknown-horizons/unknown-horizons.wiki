@@ -157,7 +157,7 @@ Be however aware that not all developers regularly answer posts to it verbosely,
 
 ### What is the main IRC channel for your organization?
 
-#unknown-horizons on freenode
+ `#unknown-horizons on freenode`
 
 
 ### Does your organization have an application template you would like to see students use? If so, please provide it now.
@@ -170,7 +170,9 @@ https://github.com/unknown-horizons/unknown-horizons/wiki/Student-application-te
 nihathrael
 
 
-### What criteria did you use to select these individuals as mentors? Please be as specific as possible.
+### What criteria did you use to select your mentors for this year's program? Please be as specific as possible.
+
+Mentors are found here: [[Mentors 2013]]
 
 From last year's experience, our mentors know they have to be ready to spend enough time with students to ensure they can work in a purposeful and effective way. When we discussed applying for GSoC again, one of the previous year's mentors and one of most successful students of 2011 stepped up. The entire team is also an un-official co-mentor, as in the previous years. After asking our core engine developers about joining our application as they did last year, they also volunteered to look after one or two students.
 
