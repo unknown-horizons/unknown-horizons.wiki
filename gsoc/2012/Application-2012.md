@@ -193,7 +193,7 @@ Since we are very active on IRC anyways, this has worked very well in the past.
 
 [1]: http://wiki.unknown-horizons.org/w/Go-to_developers
 
-[2]: https://github.com/unknown-horizons/unknown-horizons/wiki/Getting-started#IRC_channel
+[2]: http://wiki.unknown-horizons.org/w/Getting_started#IRC_channel
 
 
 ### What is your plan for dealing with disappearing students?
@@ -205,7 +205,7 @@ This will additionally lead to students receiving more helpful feedback because 
 review master more often than other branches -- and are known to word their comments in a friendly way.
 Seeing that we use the code our students gave them a lot of motivation to continue in the past, so we'd like to keep this.
 
-So far, we had no serious trouble with disappearing GSoC students, but life still happens
+So far, we had no serious trouble with GSoC students, but life still happens
 and we will actively try to counteract signs of disappearance. Our action plan:
 
 First of all, nobody disappears without a good reason,
@@ -224,7 +224,7 @@ Should students ever toy with the idea of aborting all work on their idea,
 we will hold a private IRC meeting[3] as soon as possible where student,
 mentor and organization admin try to find out what happened and how we can still continue.
 
-[1]: https://github.com/unknown-horizons/unknown-horizons/wiki/Ideas-2013#What_we_expect_from_students_working_on_UH_ideas
+[1]: http://wiki.unknown-horizons.org/w/Ideas_2012#What_we_expect_from_students_working_on_UH_ideas
 
 [2]: http://wiki.unknown-horizons.org/w/Template:Student_application_template_private#C:_Contact
 
@@ -242,7 +242,7 @@ Should there happen something unforeseeable, the project administrator is able t
 To ensure this supervision quality, we attached great importance to only selecting ideas that could be guided by at least two of our regular mentors.
 This allows us to handle the temporary disappearance of a single mentor without substantial losses.
 
-Our organization administrator himself is not directly mentoring a student. If he gets [hit by a bus](http://en.wikipedia.org/wiki/Bus_factor), we thus do not have to replace both a mentor and an admin. Of course, we still have our backup admin available who knows the ropes as well (both of us were org admins the last two years already).
+Our organization administrator himself is not directly mentoring a student. If he gets [hit by a bus](http://en.wikipedia.org/wiki/Bus_factor), we thus do not have to replace both a mentor and an admin. Of course, we still have our backup admin available who knows the ropes as well (both of us were org admins last year already).
 
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
@@ -266,15 +266,14 @@ These steps are not something new to us but already taken for years now and thus
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
-As this would mark our third attendance we are not entirely new to GSoC anymore.
-
-Previously Battle for Wesnoth has been of invaluable help to us in providing guidance on how to structure a SoC application and which parts of infrastructure need to be set up.
+Battle for Wesnoth has been of invaluable help to us in providing guidance on how to structure a SoC application and which parts of infrastructure need to be set up.
 
 They also gave us a lot of background information on the problems possibly arising and how Wesnoth dealt with these in the past.
 
 Wesnoth gained a lot of experience over the last years and most of that holds true for us as well since we approximately work in the same field (RTS game development) -- I'm not sure we had seriously considered applying without their support.
 
-But from what I can tell now, we have been prepared in an excellent way to undertake this exciting journey and as such look forward to be one of the new *and* small organizations which were attracted by this encouragement :)
+But from what I can tell now, we have been prepared in an excellent way to undertake this exciting journey and as such look forward to be one of the new
+*and* small organizations which were attracted by this encouragement :)
 
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
@@ -301,9 +300,15 @@ The reason for this *as long as* is that we from time to time ship new releases 
 
 So if students have a task like creating a new GUI, they most probably want to do the first steps in an own (remote) branch and collect opinions on their progress there ;-)
 
-### Github issues
+### trac
 
-We have moved to Github Issues from Trac a while back. Github Issues integrates nicely with the rest of Github, allowing us to close and reference tickets from commit messages. We expect our students to collect their issues here as well, as it is the central place to collect tasks for Unknown Horizons.
+Before our move to git, we used svn as source code management system. Because of this fact, trac was chosen as bugtracker years ago for its integration with svn.
+
+Times changed but we still run trac together with a git plugin to keep the old tickets.
+
+To be honest: trac improved over time, the git plugin works really well and some devs like its source code browser way better than the one github offers.
+
+Trac also has built-in support for important points in time (milestones) and for grouping tasks and bugs where they belong (components).
 
 All in all there are many useful features for project planning and management, so we will really make sure that students check out what we talk about here --
 they are likely to also work with bugtrackers when working for other organizations or companies.
@@ -312,7 +317,7 @@ they are likely to also work with bugtrackers when working for other organizatio
 
 The developer wiki serves as Design Document and provides several cheatsheets together with e.g. documentation about the database and YAML scenario structure. It is not meant to be an official source of information since some articles can be outdated or under construction due to a specification with many discussions going on.
 
-Because wiki platforms are well known and require little special skills to edit, we chose to manage our SoC applicants with a page in our Github Wiki this year.
+Because wiki platforms are well known and require little special skills to edit, we chose to manage our SoC applicants with a User Page in our dev wiki where possible.
 
 As a starting point and to ensure creation of accounts, students will answer the public part of our question template there, introducing themselves and their project.
 
@@ -342,7 +347,7 @@ Each mentoring organization is expected to provide:
   * A pool of project ideas for students to choose from, publicly published by the mentoring organization as an [Ideas list](Ideas 2011):[[Ideas 2011]] 
   * An organization administrator to act as the project's main point of contact for Google: **chrisoelmueller** 
   * A person or group responsible for review and ranking of student applications, both those proposals which tie into the org's [Ideas list](Ideas 2012) and "blue-sky" proposals: organization administrator, all mentors, members of our dev team 
-  * A person or group of people responsible for monitoring the progress of each accepted student and to mentor her/him as the project progresses: all [mentors](Mentors 2013) 
+  * A person or group of people responsible for monitoring the progress of each accepted student and to mentor her/him as the project progresses: all [mentors](Mentors 2012) 
   * A person or group responsible for taking over for a student's assigned mentor in the event they are unable to continue mentoring, e.g. take a vacation, have a family emergency: organization administrator, all mentors, members of our dev team 
   * A written evaluation of each student participant, including how s/he worked with the group, whether s/he should be invited back should we do another Google Summer of Code, etc.: organization administrator, all mentors 
 
