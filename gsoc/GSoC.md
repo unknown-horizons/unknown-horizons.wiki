@@ -1,5 +1,7 @@
 Check out the following pages for more information:
 
+## GSoC 2013
+
 [Timeline] (Timeline-2013)  
 [Application] (Application-2013)  
 [Ideas] (Ideas-2013)  
