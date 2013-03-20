@@ -1,7 +1,7 @@
 * Questions? Read the **[[FAQ]]**!  
 
 * Get Involved!  
-[[Getting-started]]
+[[Getting-started]]  
 [[Artists]]  
 [[Coders]]  
 [[Translators]]  
