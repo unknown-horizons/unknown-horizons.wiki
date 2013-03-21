@@ -1,6 +1,6 @@
 This article covers the **organization application**.
 
-For information on how to apply as a student, please visit [[How to apply]]
+For information on how to apply as a student, please visit [How to apply] (Steps-to-apply-2013)
 
 ## requirements
 
