@@ -1,4 +1,4 @@
-## Re-implementation of the FIFE SoundManager in C++
+# Re-implementation of the FIFE SoundManager in C++
 
 ### Our problem
 

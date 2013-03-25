@@ -1,8 +1,11 @@
-## fifechan, pychan, and tools improvements
+# Fifechan, pychan, and tools improvements
 
 ### Our problem
 
-FIFE recently forked the Guichan GUI library to fifechan because Guichan is no longer in active development.  We require additional features in fifechan to support our clients needs as well as our tools.  Pychan (the python implementation of fifechan) will also need to be updated to reflect any changes in fifechan.  As a result we would like to see the fife map editor improved.
+FIFE recently forked the Guichan GUI library to fifechan because Guichan is no longer in active development.
+We require additional features in fifechan to support our clients needs as well as our tools.
+Pychan (the python implementation of fifechan) will also need to be updated to reflect any changes in fifechan.
+As a result we would like to see the fife map editor improved.
 
 ### Our idea
 
@@ -13,7 +16,9 @@ Some features we would like to see implemented, but not limited to are:
     * Panel
     * ToolBar
     * StatusBar
-  * Many [bugs and feature requests](https://github.com/fifengine/fifengine/issues?labels=pychan&page=1&sort=updated&state=open) to work on
+  * Many [bugs and feature requests]
+    (https://github.com/fifengine/fifengine/issues?labels=pychan&page=1&sort=updated&state=open)
+    to work on
 
 ### What you need
 

@@ -1,4 +1,4 @@
-## Extension of our existing combat system
+# Extension of our existing combat system
 
 ### Our problem
 

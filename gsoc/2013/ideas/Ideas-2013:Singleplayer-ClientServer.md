@@ -1,4 +1,4 @@
-## Singleplayer Mode using the Client/Server Model
+# Singleplayer Mode using the Client/Server Model
 
 ### Our Problem
 Currently our singleplayer code internally communicates differently than it does when in a multiplayer game. This leads to two problems:

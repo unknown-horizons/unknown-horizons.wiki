@@ -1,4 +1,4 @@
-## Scenario System
+# Scenario System
 
 ### Our Problem
 Currently Unknown Horizons only provides a very basic scenario system without any editor integration and very few features. This results in no contributions being made on the scenario side of things, resulting in a lack of playable content.
