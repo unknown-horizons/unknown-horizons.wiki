@@ -5,11 +5,11 @@ _**The Unknown Horizons project aims at creating a free and open source realtime
 Everything we told Google is found here: [[Application 2013]].
 
 You can browse [this developer wiki](Main Page) for anything you'd like to know more about,
-but you can as well ask on our [[IRC]] channel and we will happily give you a short introduction.
+but you can as well ask on our [IRC](Getting-started#IRC-activity) channel and we will happily give you a short introduction.
 
 ## Get to know the team
 
-Our [[IRC]] channel is the place where everybody steps by very regularly
+Our [IRC](Getting-started#IRC-activity) channel is the place where everybody steps by very regularly
 and where nearly all discussion and general chatter happens ;-)
 
 Since there are many people in our channel (players and devs alike),
@@ -32,7 +32,7 @@ That page also contains tips on how to handle questions in general, so make sure
 Of course those ideas are just proposals and you are encouraged to play around
 with FIFE and UH to find something you would like to implement or improve.
 
-Just talk to us on IRC, perhaps prepare a small concept on your user page, and we will give feedback.
+Just talk to us on [IRC](Getting-started#IRC-activity), perhaps prepare a small concept on your user page, and we will give feedback.
 
 Once a particular project proposed by you is attracting the attention of at least two mentors from our team,
 there's no reason to reject it because it was not listed on our ideas page.
@@ -67,7 +67,7 @@ This especially includes the scheduling of our regular meetings.
 
 We will then try to find a solution together with you.
 
-  * You spend your time on our [[IRC]] channel within your means when working on Unknown Horizons.
+  * You spend your time on our [IRC](Getting-started#IRC-activity) channel within your means when working on Unknown Horizons.
     This eases communication, makes brainstorming possible and boosts our overall productivity.
     Cf. [[Getting started#IRC activity]]
   * You attend each of our weekly meetings (**sunday, 17:00 UTC, #unknown-horizons**)
