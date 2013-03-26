@@ -1,5 +1,5 @@
 # Public application template
-This part is answered in public wiki on a separate page for you. Please copy its source (**edit**) and then fill. Delete any examples and annotations (_this markup_) afterwards. Same for questions that do not apply to your situation.
+This part is answered in public wiki on a separate page for you. Please copy its source ( **edit** ) and then fill. Delete any examples and annotations ( _this markup_ ) afterwards. Same for questions that do not apply to your situation.
 
 ## A: An introduction
   * Please describe yourself in three sentences, one of them regarding your current studies. _Three sentences also means 'no cascading brackets or dashes' ;-)_
