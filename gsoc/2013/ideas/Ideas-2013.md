@@ -23,7 +23,7 @@ That page also contains tips on how to handle questions in general, so make sure
 
   * [[Ideas 2013:Scenario System]]
   * [[Ideas 2013:Combat extension]]
-  * [[Ideas 2013:SingleplayerUsingClientServerModel]]
+  * [[Ideas 2013:Singleplayer-ClientServer]]
   * [[Ideas 2013:fifechan improvements]]
   * [[Ideas 2013:FIFE SoundManager]]
 
