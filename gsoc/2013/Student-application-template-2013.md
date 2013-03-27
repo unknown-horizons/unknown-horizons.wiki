@@ -23,7 +23,7 @@ This part is one of the more important ones in your application. You are allowed
 * Please describe your experience with other programming languages.
 * Please describe your experience with being member of a development team. _Do you have experience working with Open Source projects?_
 * Please describe the biggest project you have written code for and what you learned by doing so. Also describe your role in that project over time.
-* Please state the commits and patches you already contributed to Unknown Horizons. _This very question is the only part of your application our wiki admins will edit for you even after the application deadline (one of the most important parts by the way). Code sometimes speaks louder than many words do._
+* Please state the commits and patches you already contributed to Unknown Horizons. _One of the most important parts of your application. Code sometimes speaks louder than many words do._
 
 ## F: Feeling fine
   * Please (in short) describe your experience with the following tools: _We only use this question to determine where you need guidance, not for rating!  (optional) == we by no means expect these and you'll probably never cross their way while working with us._
