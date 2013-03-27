@@ -13,7 +13,7 @@ Delete any examples and annotations ( _this markup_ ) afterwards. Same for quest
     * Please also describe your previous experience with the SoC, if any. _Includes any community-bonding, mentor experience or application, not necessarily accepted. We use this subquestion to identify which students are unfamiliar with how the program goes, providing further support. It has no negative impact on your rating!_
 
 ## C: Contact
-* Please state the (unique and identical where possible) nick you use on IRC and any other communication channel related to UH. _We really want unique nicks. You might want to bold it._
+* Please state the (unique and identical where possible) nick you use on IRC and any other communication channel related to Unknown Horizons. _We really want unique nicks. You might want to bold it._
 * Which time zone do you live in? Will that change over SoC duration? _Perhaps DST adjustment or a relocation. Note that both UTC and GMT are not aware of daylight saving time! Please state UTC+x or -x._
 * Please state the timeframe (in UTC+0) you feel most comfortable with working in over SoC duration. Where are your time buffers? _Example: I usually code around 9.00 to 18.00 and could also try to start earlier (~7.00) for few days ;-)_
 
