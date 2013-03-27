@@ -47,7 +47,7 @@ This part is one of the more important ones in your application. You are allowed
   * Did you ever hear about Unknown Horizons before? 
     * If so, when and where? How far have you been involved already?
     *If not, where would you expect or advise us to do advertising?
-  * What was the first question concerning UH you could not find an answer to in rather short time? _Of course more than one question can be stated. We try to improve based on this each year! Includes gameplay, code, website, SoC application, …_
+  * What was the first question concerning Unknown Horizons  you could not find an answer to in rather short time? _Of course more than one question can be stated. We try to improve based on this each year! Includes gameplay, code, website, SoC application, …_
 
 ## P: Prerequisites
   * Please state the operating system you work with.
