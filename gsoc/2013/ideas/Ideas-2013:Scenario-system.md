@@ -27,7 +27,7 @@ You work together with the entire team, this entails:
   * Weekly reports of your progress at our weekly dev meeting on IRC
   * Availability on IRC when you are working on Unknown Horizons
   * Active participation in the discussions on IRC/Mailing List/Forums
-  * Daily status reports to your mentor (by mail)
+  * Daily status reports to your mentor (by email)
 
 You can shift around release goals and target dates in the planning stage as you like.
 Once your mentor and you agreed on a rough timetable, only light modifications should
