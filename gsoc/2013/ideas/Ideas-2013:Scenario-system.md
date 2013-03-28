@@ -18,7 +18,7 @@ We would like to extend or rewrite the scenario system to have the following fea
   * Good Python skills (must)
   * Social skills to find out what writers actually need
   * Interest in GUI design
-  * Estimated difficulty: Medium
+  * Estimated difficulty: **Medium**
 
 ### What we expect
 
