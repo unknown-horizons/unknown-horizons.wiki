@@ -14,7 +14,7 @@ This requires a server to be run locally during a single player game and all com
 
   * (Very) Good Python skills (must)
   * Knowledge of networking (must), even better using libenet (bonus)
-  * Estimated difficulty: **Medium**
+  * Estimated difficulty: **hard**
 
 ### What we expect
 
