@@ -26,7 +26,7 @@ you will have to decide the concrete steps in accordance with the community and 
   * Ideas and features you want to implement (must)
   * Experience with GUI design (bonus)
   * Finding problems and solutions to them independently (generally important)
-  * Estimated difficulty: **Medium**
+  * Estimated difficulty: **medium**
 
 ### What we provide
 
