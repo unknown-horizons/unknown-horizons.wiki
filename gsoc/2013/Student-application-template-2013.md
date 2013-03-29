@@ -1,8 +1,8 @@
 # Public application template
-This part is answered in public wiki on a separate page for you. Please copy its source ( **edit** ) and then fill it into a new page. 
+This part is answered in public wiki on a separate page for you. Please copy its source (`Edit Page`) and then fill it into a new page. 
 
 _The new page shall be named: **GSOC2013Application-YOURNICKNAMEHERE**_   
-So if your nickname is nihathrael, your page should be named [[GSOC2013Application-nihathrael]].
+So if your nickname is nihathrael, your page should be named `GSOC2013Application-nihathrael`.
 
 Delete any examples and annotations ( _this markup_ ) afterwards. Same for questions that do not apply to your situation.
 
