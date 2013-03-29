@@ -2,7 +2,7 @@
 This part is only meant to be included in your application at Google Melange.
 Nobody needs to see your contact details in public!
 
-Please copy its source ( **edit** ) and then fill it into a new page.
+Please copy its source (`Edit Page`) and then fill it into **your application at melange**.
 Delete any examples and annotations ( _this markup_ ) afterwards. Same for questions that do not apply to your situation.
 
 ### A: An introduction
