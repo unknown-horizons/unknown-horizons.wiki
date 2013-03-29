@@ -8,12 +8,13 @@ Extend the range of gameplay with new features, ideas and buildings like:
 
   * New forms of plagues (like the fire)
   * New buildings like a doctor, barracks
-  * Extend the boatbuilder
+  * Extend the boat builder
   * Building upgrades (for more storage, collectors, etc)
   * Research system for new technologies (better lumberjacks, better boats, you name it)
   * Fertility of islands and climate zone support
 
-Note that this is a list of possible ideas, not all of them will/can/should be solved in one GSoC. We welcome any ideas of your own and await seeing your ideas!
+Note that this is a list of possible ideas, not all of them will/can/should be solved in one GSoC.
+We welcome any ideas of your own and await seeing your ideas!
 
 ### What you need
 
@@ -47,4 +48,5 @@ They are just meant to provide guidance if you are not sure where to start or wh
 
 Your mentors for this task will probably be one of:
 
+  * ChrisOelmueller
   * nihathrael
