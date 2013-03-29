@@ -7,7 +7,7 @@ For information on how to apply as a student, please visit [How to apply] (Steps
 Google would like to know our answers to the following questions:
 
 
-### Describe your organization.
+### Organization description
 
 Our mission statement sounds as follows:
 
@@ -18,9 +18,7 @@ It is written in Python.
 We apply together with our engine FIFE[1].
 
 FIFE stands for Flexible Isometric Free Engine and is a cross platform game creation framework written in C++.
-
 It provides you with the ability to create a game using Python interfaces.
-
 FIFE also comes as a DLL or static library so you can use C++ as well.
 
 The first commits to a repository of Unknown Horizons were made in October 2007, but the actual development started as a C++ project "OpenAnno" mid-2005 already.
@@ -31,114 +29,194 @@ Since then we have achieved a lot in terms of development and gameplay:
   * Releasing several highly playable releases of an open source real time strategy game
   * Using only high quality media under terms of a free, open license
   * Setting up an excellent infrastructure[3] that helps to focus on actual development
-  * successfully introducing three students to open source development during Summer of Code 2011
-  * successfully introducing two students to open source development during Summer of Code 2012
+  * successfully introducing five students to open source development during Summer of Code 2011 and 2012
   
-Students now have the opportunity to work with this infrastructure and a grown development team while they will add and refine some very important features of Unknown Horizons like the multiplayer mode, Artificial Intelligence or the combat system.
+Students now have the opportunity to work with this infrastructure and a grown development team
+while they will add and refine some very important features of Unknown Horizons.
+This includes our multiplayer mode, Artificial Intelligence, the combat system,
+and an idea about general gameplay improvements to be researched by students.
 
-Because these topics are very interesting, we hope that we can retain students after the Summer of Code and will put much effort into this.
+Because these topics are very interesting, we hope that we can retain students
+after the Summer of Code and will put much effort into this.
 
-FIFE on the other hand has several clients that base their games on it[4], contributing improvements and feature requests alike.
+FIFE on the other hand has several clients that base their games on it[4],
+contributing improvements and feature requests alike.
 
 Engine development thus helps many projects and not just one organization --
-all three FIFE mentors know their code by heart and could come up with many own, concrete suggestions what to work on.
+all three FIFE mentors know their code by heart and could come up with many own,
+concrete suggestions what to work on.
 
-Several of our proposed ideas allow students to assign priorities on their own where we suggest some possible fields, but are very open to modifications on the student side.
+Several of our proposed ideas allow students to assign priorities on their own where we
+suggest some possible fields, but are very open to modifications on the student side.
+We believe that practicing autonomous coding is more rewarding than working through a
+bunch of open tickets and feature requests in our tracker.
 
-We believe that practicing autonomous coding is more rewarding than working through a bunch of open tickets and feature requests in our tracker.
+Code refactoring and optimization also is an important field in programming, so we hope to
+help students prepare for this while still having fun and motivation to continue contributing.
+The FIFE ideas thus include refactoring, but never as the main task: We did notice last year
+that ideas mainly about refactoring can cause students to lose motivation because there are
+no exciting results to be observed.
 
-Code refactoring and optimization also is an important field in programming, so we hope to help students prepare for this while still having fun and motivation to continue contributing.
-
-The FIFE ideas thus include refactoring, but never as the main task:
-
-Instead, students will work together with engine clients and also implement new features which were not possible before the code polishing.
+Instead, students will work together with engine clients and also implement new features
+which were not possible before the code polishing.
 
 [1]: http://fifengine.net/
 
 [2]: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/AUTHORS
 
-[3]: http://wiki.unknown-horizons.org/w/Environment_Informations
+[3]: https://github.com/unknown-horizons/unknown-horizons/wiki/admins
 
-[4]: http://planet.fifengine.net/
+[4]: http://forums.fifengine.net/
+
+
+### Organization home page url
+
+`http://www.unknown-horizons.org/`
+
+
+### Main organization license
+
+* GPLv2
+
+
+### Veteran/New
+
+* Veteran
+
+
+### Backup Admin
+
+nihathrael
+
+
+### If you chose "veteran" in the dropdown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+
+Yes, we did participate in 2011 and 2012, both years with
+two students working on Unknown Horizons and one on FIFE.
+
+All projects, except for one in 2012, were successful both considering
+the actual work done and also the goal of gaining new long-term contributors.
+
+Of the six students we mentored:
+five successfully finished their project with us,
+three are still participating on IRC or the forums,
+two were actively delivering commits to our repository six months after their GSoC ended
+and one is delivering commits to our repository while we are writing this application (two years after).
+He also co-mentored in last year's GSoC and is planning on mentoring alone this year, if given the opportunity.
+
+Looking at the code progress, we now have a working AI (written from scratch
+in 2011, refined and improved in 2012) and a combat system in Unknown Horizons
+as well as major performance improvements, a new gui library, support for
+two other established ones and a new renderer in FIFE.
+
+The tasks in Unknown Horizons were mostly concerned with setting up a base system
+in 2011 which was thoroughly tested and shipped to our players in a release only
+a few weeks after the final Summer of Code evaluations.
+In 2012 these systems were extended and improved based on player feedback.
+This time a release with all changes had to wait two more months because we
+also wanted to include FIFE changes and their release took a bit longer.
+We believe shipping changes reasonably fast is a great motivation for students
+to stick around, so we will continue to push for this if accepted in 2013.
+
+Our ideas in 2013 include plans to improve even further on the AI level,
+as this is an ongoing place of construction and improvement: Whenever we
+add more content and mechanics to the game, the AI should know how to react.
+We would also like to focus on improving our content creation tools like
+an editor for our maps and for scenarios, allowing non-developers to easily
+supply content and contribute to our game without writing code.
+
+Regarding our main intention of attracting new team members and retaining them
+after the summer, we call the Summer of Code a huge success for the whole project.
+
+Not only are many of our students still active and contribute, but also did we find
+a lot of possible obstacles and challenges for everybody interested in joining our
+projects especially in our first year.
+
+We were able to improve our "Getting started" guides in a lot of ways
+due to the feedback we received from students (not only those we could
+accept in the end, but also several other applicants) and saw our
+contributor amount almost double since last summer thanks to this.
+
+On the scale of projects participating in the Summer of Code, we were
+a rather small and new organization in 2011, so figuring out the best
+approaches to mentoring was the major challenge we had to face during
+the coding period.
+In 2012 we were faced with the decision of failing one student for the
+first time, which was not an easy task for the entire team.
+In the end we had tried to reach out to the students with four different
+mentors, on IRC, email and Skype; we discussed the situation and possible
+consequences for more than a week before finally failing the student at midterms.
+
+Looking back, we still think it was the correct decision, as we were not
+receiving satisfying results even after rescheduling the project early on
+due to issues the student had, and our mentors started to burn out. 
+
+On account of this, we thoroughly reviewed our communication guidelines
+prior to this year's application.
+
+For the remaining projects,
+the whole team guided our students, so communication worked well and we
+could focus on mentoring the students instead of mentoring their work only.
+
+The students would send brief scrum-style mails several times a week with
+a summary of their current challenges and plans, based on which we would
+quickly notice something going off track, which fortunately didn't happen.
+
+Attending the mentor summit was another huge success in both years for the
+participants (of course), but also for everyone else on the team since we
+got a lot of highly useful experience, knowledge and ideas which we applied
+and plan to apply again, should we be accepted this year.
+It always is a great place to meet people from other projects and set plans
+for further projects that cover multiple gaming projects. As an example, we
+were participating in a `game development` room at FOSDEM 2012 and FOSDEM 2013. 
+
+
+### If you chose "new" in the dropdown above, have you applied in the past? If so, for what year(s)?
+
+* n/a
 
 
 ### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
 
-We participated in GSoC 2011 and 2012 and were very pleased with the results, which we hope to improve even further this year.
+We participated in GSoC 2011 and 2012 and were very pleased with the results,
+which we hope to improve even further this year.
 
-We were lucky enough to be accepted and to work with many bright, highly motivated students who mostly exceeded the expectations we had by far.
+We were lucky enough to be accepted and to work with many bright, highly motivated
+students who mostly exceeded the expectations we had by far.
 
-Furthermore, our mentor summit attendees returned from the awesome summits with a lot of ideas and suggestions as well as praise :-)
+Furthermore, our mentor summit attendees returned from the awesome summits
+with a lot of ideas and suggestions as well as praise :-)
 
-After discussing the ideas with the team and applying most of them, such as polishing and pruning of the important homepage and wiki parts, we saw the contributor amount to our project rise sharply.
+After discussing the ideas with the team and applying most of them,
+such as polishing and pruning of the important homepage and wiki parts,
+we saw the contributor amount to our project rise sharply.
 
-The success of our students also dramatically increased the general development speed (measured by the amount of fixed tickets, to about 400% of the previous level).
+The success of our students also dramatically increased the general development speed
+(measured by the amount of fixed tickets, to about 400% of the previous level)
+compared to our pre-GSoC level in 2011.
 
-From there on, it was clear that with our knowledge gained both through our own mentoring experience and those of all other mentors, we would love to again be part in another Summer of Code.
+From there on, it was clear that with our knowledge gained both through our own
+mentoring experience and those of all other mentors, we would love to again be
+part in another Summer of Code and continue this success story.
 
-We hope to attract a few fresh coders to realize ideas which have been tossed around some time ago but were never tackled.
+We hope to attract a few fresh coders to realize ideas which have been tossed
+around some time ago but were never tackled.
 
-With interested students around, not only will we add more features, gameplay and fun to Unknown Horizons, but also find what we ourselves need to further improve in order to help new contributors and ease their start with us.
+With interested students around, not only will we add more features, gameplay and
+fun to Unknown Horizons, but also find what we ourselves need to further improve
+in order to help new contributors and ease their start with us.
 
 Unknown Horizons is already played by many people throughout all operating systems.
-
 We hope to make open source gaming even more attractive by improving Unknown
 Horizons and taking it to a new level by participating in the Google Summer of
-Code -- just as the participation did last year.
+Code -- just as our participations in 2011 and last year did.
 
-Our interaction with the game engine project FIFE will also continue to improve since we offer ideas for interested students to look into the machine room, literally.
-
+Our interaction with the game engine project FIFE will also continue to improve since
+we offer ideas for interested students to look into the machine room of our game, literally.
 We believe that Unknown Horizons will benefit from these efforts as well as all other game clients of FIFE.
 
-By proposing projects at the heart of the game engine we are able to supply interested developers with very challenging tasks in game development.
-
-
-### Did your organization participate in past Google Summer of Codes? If so, please summarize your involvement and the successes and challenges of your participation.
-
-Yes, we have participated in 2011, where two students were working on Unknown
-Horizons and one on FIFE and participated in 2012 again with two students working on Unknown Horizons and one on FIFE• 
-
-All projects, except for one in 2012, were successful both considering the actual work done and also the goal of gaining new long-term contributors.
-
-Of the four students we mentored, two are still participating on IRC and one is actively still delivering commits to our repository. He also co-mentored in last year's GSoC and is planning on mentoring alone this year, if given the opportunity.
-
-Looking at the code progress, we now have a working AI as well as a combat system, as well as major performance improvements in FIFE.
-
-The students' tasks in Unknown Horizons were mostly concerned with setting up a base system in 2011 which has been thoroughly tested and shipped to our players in a release only a few weeks after the final evaluations. In 2012 these systems were extended and improved, to improve the player's joy while playing the game.
-
-In 2013 we are planning to improve even further on the AI level, as this is an ongoing place of construction and improvement. We would also like to focus on improving our content creation tools, to allow non-developers to easily supply content.
-
-Regarding our main intention of attracting new team members and retaining them after the summer, we call the Summer of Code a huge success for the whole project.
-
-Not only are our students still active and contribute, but also did we find a lot of possible obstacles and challenges for everybody interested in joining our project.
-
-We were able to improve our "Get started with UH" guides in a lot of ways due to the feedback we received from students (not only those we could accept in the end, but also several other applicants) and saw our contributor amount increase since last summer thanks to this.
-
-On the scale of projects participating in the Summer of Code, we were still a rather small and new organization in 2011 though, so figuring out the best approaches to mentoring was the major challenge we had to face during the coding period. In 2012 we were faced with the decision of failing one student, which was not an easy task for the entire team. We did fail the student at the midterm and still think it was the correct decision, as we were not receiving results and mentor's were being burnt out. 
-
-Since the whole team guided our students, communication worked well and we could focus on mentoring the students instead of mentoring their work only.
-
-The students would send brief scrum-style mails several times a week with a summary of their current challenges and plans, based on which we would quickly notice something going off track, which fortunately didn't happen.
-
-Attending the mentor summit was another huge success in both years for the participants (of course), but also for the remaining team since we got a lot of highly useful experience, knowledge and ideas which we applied and plan to apply should we be accepted again this year. It is always a great place to meat people from other projects and set plans for further projects that cover multiple gaming projects (Like a gamedev room at FOSDEM 2012 and FOSDEM 2013). 
-
-
-### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
-
-We were accepted in 2011 and 2012 and did not apply for an earlier instance.
-
-not applicable.
-
-
-### What license(s) does your project use?
-
-In short:
-
-* Code: GPL  
-* audiovisual content: CC-BY-SA 3.0  
-* special content: different other free licenses  
-
-In detail: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/LICENSE
+By proposing projects at the heart of the game engine we are able to supply
+interested developers with very challenging tasks in game development.
 
 
 ### What is the URL for your Ideas page?
@@ -148,44 +226,46 @@ In detail: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/L
 
 ### What is the main development mailing list for your organization?
 
-Our mailing list for users and devs alike is found here:
-
 `http://lists.unknown-horizons.org/cgi-bin/mailman/listinfo/uh-user`
-
-Address to send to: uh-user@lists.unknown-horizons.org
-
-Be however aware that not all developers regularly answer posts to it verbosely, the reaction time between question and a useful answer may be unnecessarily long. Visiting our IRC channel is a better idea: Even if nobody seems to be online, many developers read the (non-public) channel logs and come back to you if you stay around for a while.
 
 
 ### What is the main IRC channel for your organization?
 
- `#unknown-horizons on freenode`
-
-
-### Does your organization have an application template you would like to see students use? If so, please provide it now.
-
-https://github.com/unknown-horizons/unknown-horizons/wiki/Student-application-template-2013
-
-
-### Who will be your backup organization administrator?
-
-nihathrael
+`#unknown-horizons on freenode`
 
 
 ### What criteria did you use to select your mentors for this year's program? Please be as specific as possible.
 
 Mentors are found here: [[Mentors 2013]]
 
-From last year's experience, our mentors know they have to be ready to spend enough time with students to ensure they can work in a purposeful and effective way. When we discussed applying for GSoC again, one of the previous year's mentors and one of most successful students of 2011 stepped up. The entire team is also an un-official co-mentor, as in the previous years. After asking our core engine developers about joining our application as they did last year, they also volunteered to look after one or two students.
+From last years' experience, our mentors know they have to be ready to
+spend enough time with students to ensure they can work in a purposeful
+and effective way.
+When we discussed applying for GSoC again, two of our mentors in previous
+years and one of most successful students of 2011 stepped up. Additionally,
+one of our GCI mentors agreed on co-mentoring a GSoC student this year.
 
-As a short summary for both parts of our application: The Unknown Horizons mentors that we currently list as *possible* have worked on the game resp. the engine for years (and one of them excelled at their GSoC 2011 project). They added an overwhelming amount of features and fixed uncounted bugs. All of them also work together on several tasks or designs frequently, so they will continue to mutually exchange mentoring experience while the SoC projects go on.
+The entire team is also an un-official co-mentor, as in the previous years.
+After asking our core engine developers at FIFE about joining our application
+as they did in 2011 and last year, they again volunteered to look after one
+or two students.
 
-On the FIFE side, prock and vtchill together are nothing less but the core development team of the engine.
-Various client developers and last year's SoC student of course also contribute features,
-but prock and vtchill always know what's going on.
+As a short summary for both parts of our application:
 
-They both have excellent connections to all game communities that rely on
-FIFE, so knowledge is shared amongst everybody rather than buried somewhere.
+The Unknown Horizons mentors that we currently list as *possible*
+have worked on the game resp. the engine for years
+(and one of them excelled at their GSoC 2011 project).
+They added an overwhelming amount of features and fixed uncounted bugs.
+All of them also work together on several tasks or designs frequently,
+so they will continue to mutually exchange mentoring experience while the GSoC projects go on.
+
+On the FIFE side, prock, vtchill and helios together are nothing short
+of the core development team of the engine. Various client developers
+and past GSoC participants of course also contribute features, but
+these three always know what's going on.
+
+They have excellent connections to all game communities that rely on FIFE,
+so knowledge is shared amongst everybody rather than buried somewhere.
 Together they will be the most apt mentor team we could imagine for a FIFE project.
 
 In general, everybody involved in the project will serve as mentor to a certain degree, just as the past two years. 
@@ -194,19 +274,21 @@ We highly encourage our students to ask these on IRC ([1] is a short overview th
 and expect our developers to hang around there[2], providing helpful answers.
 Since we are very active on IRC anyways, this has worked very well in the past.
 
-[1]: http://wiki.unknown-horizons.org/w/Go-to_developers
+[1]: https://github.com/unknown-horizons/unknown-horizons/wiki/Who-is-who
 
-[2]: https://github.com/unknown-horizons/unknown-horizons/wiki/Getting-started#IRC_channel
+[2]: https://github.com/unknown-horizons/unknown-horizons/wiki/Getting-started#-irc-channel
 
 
 ### What is your plan for dealing with disappearing students?
 
 We want that our students feel accepted and identify themselves with our organization.
-To achieve this, all SoC work will be merged into our master branch on a regular basis
+To achieve this, all GSoC work will be merged into our master branch on a regular basis
 (at least once each two weeks).
-This will additionally lead to students receiving more helpful feedback because our developers
-review master more often than other branches -- and are known to word their comments in a friendly way.
-Seeing that we use the code our students gave them a lot of motivation to continue in the past, so we'd like to keep this.
+This will additionally lead to students receiving more helpful feedback
+because our developers review `master` more often than other branches --
+and are known to word their comments in a friendly way.
+Seeing that we use the code our students gave them a lot of motivation
+to continue in the past, so we'd like to keep this.
 
 So far, we had no serious trouble with disappearing GSoC students, but life still happens
 and we will actively try to counteract signs of disappearance. Our action plan:
@@ -351,3 +433,10 @@ Each mentoring organization is expected to provide:
 In addition to these responsibilities, a mentoring organization should actively encourage each student developer to participate in the project's community in whichever way makes the most sense for the project, be it development mailing lists, idling in the project's IRC channel, participating in the project's forum, etc. 
 
 A truly successful mentoring organization will work diligently to ensure that as many of their students as possible remain active project participants long after the conclusion of the program.
+
+
+### Does your organization have an application template you would like to see students use? If so, please provide it now.
+
+https://github.com/unknown-horizons/unknown-horizons/wiki/Student-application-template-2013
+
+
