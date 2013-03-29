@@ -28,18 +28,82 @@ That page also contains tips on how to handle questions in general, so make sure
 
 Hint: The sidebar (on all pages detailing GSoC ideas) contains quick links to all other ones!
 
-**UH ideas**  
+All of the following are short teasers describing an idea.
+**Click on the blue headings for more details if you are interested.**
+
+### UH ideas
+
 ##### **[[ Gameplay & Content |Ideas-2013:Extend-Gameplay-and-Content]]**  
+We have a number of open areas where we would like to see the current
+gameplay being extended.
+We have some buildings in store where we are lacking the proper code to
+simulate them and would like to extend some others. We also have a few
+features in mind that lack man-power to implement, but that we would
+absolutely love to see in-game.
+
+Can you extend the range of gameplay with new features, ideas and
+buildings in Unknown Horizons? Not the hardest task code-wise, but
+game design can be even harder to get right!
+
 ##### **[[ Smarter AI         |Ideas-2013:Smarter-AI                 ]]**  
+Our AI is not smart enough to appropriately respond to non-trivial
+unexpected events.
+The high level decision making part (what to build and higher levels)
+should be improved such that the AI would be able to keep its empire
+working well even if not many things are working out just the way it
+hopes they do.
+
+Teaching AI to be smart? Expect a **hard**, but very interesting task here!
+
 ##### **[[ Combat extension   |Ideas-2013:Combat-extension           ]]**  
+The basic system for fighting (units & buildings, stances, cannons) is
+implemented, but it still needs further development and extension to offer
+interesting choices to players.
+
+This idea can take many directions, you will have to decide the concrete
+steps in accordance with the community and your mentor. Also, don't
+forget to play Unknown Horizons on your own to find out what you think
+our combat system is lacking most!
+
 ##### **[[ Scenario system    |Ideas-2013:Scenario-system            ]]**  
+Currently Unknown Horizons only provides a very basic scenario system
+without any editor integration and very few features.
+This results in no significant contributions being made on the scenario
+side of things, resulting in a lack of playable content.
+
+Helping others contribute content is awesome, right?
+
 ##### **[[ SP Client/Server   |Ideas-2013:Singleplayer-ClientServer  ]]**  
+Currently our singleplayer mode communicates events in a different way
+than the multiplayer mode. This leads to two problems:
+* Multiplayer mode is quite untested during development and thus very unstable.
+* Both distinct parts have to be maintained.
 
-**FIFE ideas**  
+Do you feel like simulating a singleplayer session as a multiplayer game
+with a local server and a single human player? It won't be easy!
+
+
+### FIFE ideas
+
 ##### **[[ Fifechan      |Ideas-2013:Fifechan-improvements ]]**  
-##### **[[ Sound manager |Ideas-2013:Fife-soundmanager     ]]**  
+FIFE recently forked the Guichan GUI library to fifechan because Guichan
+is no longer under active development.
+We require additional features in fifechan to support our clients needs
+as well as our tools.
 
-### Your own idea!
+Pychan (the python implementation of fifechan) will also need to be updated
+to reflect any changes in fifechan.
+As a result we would like to see the fife map editor improved. You would, too!
+
+##### **[[ Sound manager |Ideas-2013:Fife-soundmanager     ]]**  
+Currently the FIFE sound manager is implemented mostly in python.
+The FIFE library provides some basic interfaces to OpenAL to play sounds
+but it lacks a lot of features you would expect.
+This is why the python sound manager exists in the first place.
+We would like the python sound manager to be replaced by a re-engineered
+C++ version within FIFE itself allowing more features and flexibility.
+
+#### Your own idea!
 
 Of course those ideas are just proposals and you are encouraged to play around
 with FIFE and UH to find something you would like to implement or improve.
