@@ -52,7 +52,7 @@ To get familiar with git, we recommend our [[git]] cheatsheet. You will only nee
 ### Starting to work on Unknown Horizons
 First, clone a local copy of the git repository and make it run. You should be able to do this using the instructions found on the download page. In case you cannot, feel free to pop into our irc channel or send an email where you explain the problem. The forums are also open to any question you have.
 
-After you have successfully run Unknown Horizons and played with it, you possibly want to contribute to Unknown Horizons. In this case, you should first take a look into the [[Programmers_Guide|Programmer's Guide]]. After you are familiar with the code you can pick an open ticket from an active milestone on our [[#Roadmap]].
+After you have successfully run Unknown Horizons and played with it, you possibly want to contribute to Unknown Horizons. In this case, you should first take a look into the guide for [[Coders]]. After you are familiar with the code you can pick an open ticket from an active milestone on our [Roadmap](Getting-started#roadmap).
 
 When you have solved the task, open a pull request on Github where you present your solution.
 We will review your patches and merge after some iterations.
@@ -62,7 +62,7 @@ If some pull requests were successfully merged, you will be asked whether you'd 
 Of course you can just continue to work on anything you like and patch the occasional thing, too!
 
 ## Graphic Artists
-Check out our [[Information_for_Artists|Information for artists]] page!
+Check out our page full of information for [[Artists]]!
 
 ## Sound Artists, Design Document Writers etc.
 Please join our [IRC channel](#ircchannel) to discuss any further work. In case you already have a piece of music finished for Unknown Horizons feel free to post it on our forums.
