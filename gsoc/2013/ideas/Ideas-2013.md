@@ -45,7 +45,7 @@ We love to work with passionate developers who actively suggest topics to tackle
   * All coding happens in our git repository.
     You thus need to be able to clone this repo and compile FIFE.
     Both are explained [on our homepage] (http://www.unknown-horizons.org/download/sources).
-    If you are stuck or have any questions, please join our [[IRC]] channel!
+    If you are stuck or have any questions, please join our  [IRC](Getting-started#irc-activity) channel!
   * You can further outline your idea on your personal page in this wiki,
     including proposals for milestones and project scope. Make arrangements with your possible mentor!
   * We offer help on getting started with the project for each interested developer.
