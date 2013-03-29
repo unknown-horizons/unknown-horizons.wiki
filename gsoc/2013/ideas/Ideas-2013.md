@@ -22,10 +22,11 @@ Since there are many people in our channel (players and devs alike),
 it's hard sometimes to find out who can help you with a question.
 
 To ease working with our channel, we have thus created a **[short list of devs you can go to](Who is who)**.
-
 That page also contains tips on how to handle questions in general, so make sure you check it out!
 
 ## What students could work on
+
+Hint: The sidebar (on all pages detailing GSoC ideas) contains quick links to all other ones!
 
   * [[Ideas 2013:Extend Gameplay and Content]]
   * [[Ideas 2013:Smarter AI]]
@@ -39,16 +40,15 @@ That page also contains tips on how to handle questions in general, so make sure
 
 Of course those ideas are just proposals and you are encouraged to play around
 with FIFE and UH to find something you would like to implement or improve.
-
 Just talk to us on [IRC](Getting-started#irc-activity), perhaps prepare a small concept on your user page, and we will give feedback.
 
-Once a particular project proposed by you is attracting the attention of at least two mentors from our team,
+Once a particular project proposed by you is attracting the attention of a mentor from our team,
 there's no reason to reject it because it was not listed on our ideas page.
-
 We love to work with passionate developers who actively suggest topics to tackle!
 
 ### How to apply?
-Read on! More at the bottom of the page! _(Yes, you need to read **everything** in between)_.
+Read on!
+More at the bottom of the page! _(Yes, you need to read **everything** in between.)_
 
 ## What students should know before starting work
 
@@ -71,11 +71,8 @@ Read on! More at the bottom of the page! _(Yes, you need to read **everything** 
 ## What we expect from students working on UH ideas
 
 This is a list of everything you should agree on when joining our team.
-
 If you have any concerns, be sure to mention these in your application.
-
 This especially includes the scheduling of our regular meetings.
-
 We will then try to find a solution together with you.
 
   * You spend your time on our [IRC](Getting-started#irc-activity) channel within your means when working on Unknown Horizons.
@@ -96,4 +93,7 @@ We will then try to find a solution together with you.
     a lot of possible improvements you never thought about before :)
 
 ## How to apply
-Read everything above? Still on board and ready to jump into action? Then read on: [How to appy](Steps-to-apply-2013)
+
+Read everything above?
+Still on board and ready to jump into action?
+Then read on: **[Steps to apply] (Steps-to-apply-2013)**
