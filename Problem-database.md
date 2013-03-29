@@ -1,7 +1,7 @@
 On this page, we try to collect several problems players or devs came across while trying to run UH in various environments and the solutions we found.
 
 #### The game won't start because there is something wrong with the settings
-* Remove your settings file ([[#Settings|Where is it?]])
+* Remove your settings file ([Where is it?](FAQ#settings))
 * Command line users can alternatively do: `unknown-horizons --restore-settings`
 
 #### I keep getting "No handlers could be found for logger ..."
@@ -96,7 +96,7 @@ To fix it, please install [cPython] (http://python.org/ftp/python/2.7.2/python-2
 and copy the contents of it to your unknown horizons installdir into the python folder `Python27/`
 
 #### Black screen and ATI card
-This is a known bug with some older ATI drivers and newest FIFE. To solve, locate `<Module name="FIFE">` in your settings file ([[#Settings|Where is it?]]) and add these two new entries:
+This is a known bug with some older ATI drivers and newest FIFE. To solve, locate `<Module name="FIFE">` in your settings file ([Where is it?](FAQ#settings)) and add these two new entries:
 ```xml
 <Module name="FIFE">
   <Setting name="GLUseFramebuffer" type="bool"> False </Setting>
@@ -124,12 +124,12 @@ To fix this, add 1024x600 to the list of valid resolutions;
 see [this commit] (http://fife.trac.cvsdude.com/engine/changeset/3800) for the details.
 No rebuild of FIFE is required!
 
-Alternatively, do not open the settings dialogue and directly edit [[#Settings|your settings file]] ;)
+Alternatively, do not open the settings dialogue and directly edit [your settings file](FAQ#settings) ;)
 
 #### Game Doesn't Start: ValueError: plural forms expression could be dangerous
 This is probably a bug in the translation you are using (we currently know of the danish translation that has this bug). To solve this, please play in english. You have to edit the settings.xml file manually to fix it.
 
-* Open your settings.xml (Where is it: [[#Settings]])
+* Open your settings file ([Where is it?](FAQ#settings))
 * Change the line
 ```xml
   <Setting name="Language" type="unicode">YOURLANGUAGE/System Default</Setting>
@@ -193,4 +193,4 @@ Traceback (most recent call last):
     return mod.open(file, flag, mode)
 error: (22, 'Invalid argument')
 ```
-Delete `yamldata.cache` in the same folder as your [[#Settings|settings]] to fix it.
+Delete `yamldata.cache` in the same folder as [your settings](FAQ#settings) to fix it.

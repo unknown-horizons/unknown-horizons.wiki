@@ -16,7 +16,7 @@ To upload changes to the repository, you have to register at
 after that your account needs to be added to the authorized users.
 
 That will be done by another team member, so just ask us in the [[IRC]] channel.
-Check this [list of admins](Admins#Github) for folks that can help you.
+Check this [list of admins](Admins#github) for folks that can help you.
 
 #### Our graphics repository
 
