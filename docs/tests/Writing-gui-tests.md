@@ -5,11 +5,11 @@ This page gives a quick overview of how to write gui tests in Unknown Horizons
 ```bash
 python run_uh.py --sp-seed=42 --gui-log --start-dev-map
 ```
-It is important (or at least a good idea) to use the same RNG seed as the tests '''--sp-seed=42'''
+It is important (or at least a good idea) to use the same RNG seed as the tests `--sp-seed=42`
 
-Enable the logger '''--gui-log'''
+Enable the logger `--gui-log`
 
-Use '''--start-dev-map''' or '''--load-map''' to jump directly into the game, this way you can avoid to log menu interactions.
+Use `--start-dev-map` or `--load-map` to jump directly into the game, this way you can avoid to log menu interactions.
 
 
 # 2. Use the output
@@ -60,6 +60,6 @@ Real tests: https://github.com/unknown-horizons/unknown-horizons/tree/master/tes
 
 # Notes
 
-* Selecting units with the mouse does not work, obtain a reference to the instance and use <tt>gui.select([instance])</tt>
+* Selecting units with the mouse does not work, obtain a reference to the instance and use `gui.select([instance])`
 * Code for handling dialogs is generated, but the generator will fail in some cases, e.g. credits window
-* once the test function returns, the game will quit. if you want to see the results of the test, insert a <tt>gui.run(2**10)</tt> for example
+* once the test function returns, the game will quit. if you want to see the results of the test, insert a `gui.run(2**10)` for example

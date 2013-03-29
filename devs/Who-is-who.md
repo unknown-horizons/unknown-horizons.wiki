@@ -5,7 +5,7 @@ When on our [IRC channel](https://github.com/unknown-horizons/unknown-horizons/w
 A few tips in general: 
  1. You can always ask your mentor.
  1. If mentors are not sure about an answer, they'll do the same as you can and should do: ask a person that is more apt to answering your question.
- 1. This especially means that even if your mentor is not around or nobody of the below listed devs seems to react, you can '''always''' throw your question in the chan and we will try to tell you whom to ask best concerning this question!
+ 1. This especially means that even if your mentor is not around or nobody of the below listed devs seems to react, you can **always** throw your question in the chan and we will try to tell you whom to ask best concerning this question!
 
 _**Do not be afraid to ask!**_ You can easily lose hours of highly worthwhile time if stuck somehow or heading in an odd direction. Asking questions is no sign of ignorance but of great integration into our team and acuteness of mind!
 
@@ -54,7 +54,9 @@ _UTC-5, UTC-6_
 These two are the current lead developers of our engine FIFE which is written in C++.
 Since our projects are related, we try to help the FIFE team as much as possible, be it only finding bugs/addressing possible issues or fixing them even if no SoC takes place ;-) 
 
-You hopefully won't '''need''' the particular experience of prock and vtchill if working on an UH idea, but … who knows: maybe you're also interested in their work? Both were mentors in 2011!
+You hopefully won't _need_ the particular experience of prock and vtchill if working on an UH idea,
+but … who knows: maybe you're also interested in their work?
+Both were mentors in 2011 and 2012!
 
 When working on a FIFE idea, these two are most probably the best help you can ever get. Try catching them at #fife or #unknown-horizons or any other way of communication you arrange with your mentor!
 
