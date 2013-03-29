@@ -354,6 +354,39 @@ Of course, we still have our backup admin available who knows the ropes as well
 (both of us were org admins the last two years already).
 
 
+### What steps will you take to encourage students to interact with your project's community before and during the program?
+Each student needs to work on at least one open ticket/feature before we consider
+their application. We also require them to join our IRC channel (which is the main
+communication channel for our organization) to talk through ideas they have for GSoC.
+
+By requiring these two things, we make sure the students get to know the central parts
+of our community and development process: The IRC Channel and our Github organization. 
+We have weekly meetings on IRC, for which during GSoC we require a weekly report
+from each student. This ensures regular interaction with the entire community and
+allows the student to gather frequent and early feedback on their work.
+
+Besides requiring them to participate in our meetings, we also ask for them to be
+available on IRC during their GSoC working time. We made the experience that this
+greatly helps involving students with the community, and often being able to ask
+a question on IRC prevents getting stuck for hours, if not days.
+
+We also provide our students with the opportunity to post development blog entries
+about their work on our official homepage. This allows them to gather feedback
+from a larger audience than the IRC channel or the forums. Encouraging those posts,
+we had students blog about news unrelated to their projects in the past as well.
+
+
+### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
+We hope to include all students in our community by applying the steps outlined above.
+That should serve as a great motivation to stick with the project.
+Additionally we try to merge and release the student's changes as early as possible.
+If something is usable during midterms, we will release it to the public at that point
+(or even earlier if possible). This makes sure the students see how we use their work
+in the "real product". Releasing their code also allows the student to collect feedback
+from real users, making the entire project a lot more exciting. And finally, being part
+of a release process as early as possible also grows the community bond - in the past
+we had students helping out with important tasks coming up during release preparation.
+
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
 n/a
