@@ -149,10 +149,19 @@ consequences for more than a week before finally failing the student at midterms
 
 Looking back, we still think it was the correct decision, as we were not
 receiving satisfying results even after rescheduling the project early on
-due to issues the student had, and our mentors started to burn out. 
+due to issues the student had, and our mentors started to burn out.
+It still felt awful to fail a student actually delivering work and
+participating in our community early on, but probably was for the better.
 
 On account of this, we thoroughly reviewed our communication guidelines
-prior to this year's application.
+prior to this year's application. We decided that we have to be even
+clearer about issues that we see and that we have to address them even
+earlier, possibly in public. This means giving students more guidance
+than in previous years, in the form of more control instead of a fairly
+relaxed mentoring style.
+We will stress the importance of our daily status mails and clearly tell
+the student that we expect to receive them every day and that failing to
+send them (with reasonable content) is going to be a reason to fail them.
 
 For the remaining projects,
 the whole team guided our students, so communication worked well and we
@@ -236,7 +245,7 @@ interested developers with very challenging tasks in game development.
 
 ### What criteria did you use to select your mentors for this year's program? Please be as specific as possible.
 
-Mentors are found here: [[Mentors 2013]]
+Mentors are found here: https://github.com/unknown-horizons/unknown-horizons/wiki/Mentors-2013
 
 From last years' experience, our mentors know they have to be ready to
 spend enough time with students to ensure they can work in a purposeful
