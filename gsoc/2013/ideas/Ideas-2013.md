@@ -28,13 +28,16 @@ That page also contains tips on how to handle questions in general, so make sure
 
 Hint: The sidebar (on all pages detailing GSoC ideas) contains quick links to all other ones!
 
-  * [[Ideas 2013:Extend Gameplay and Content]]
-  * [[Ideas 2013:Smarter AI]]
-  * [[Ideas 2013:Scenario System]]
-  * [[Ideas 2013:Combat extension]]
-  * [[Ideas 2013:Singleplayer ClientServer]]
-  * [[Ideas 2013:fifechan improvements]]
-  * [[Ideas 2013:FIFE SoundManager]]
+**UH ideas**  
+##### **[[ Gameplay & Content |Ideas-2013:Extend-Gameplay-and-Content]]**  
+##### **[[ Smarter AI         |Ideas-2013:Smarter-AI                 ]]**  
+##### **[[ Combat extension   |Ideas-2013:Combat-extension           ]]**  
+##### **[[ Scenario system    |Ideas-2013:Scenario-system            ]]**  
+##### **[[ SP Client/Server   |Ideas-2013:Singleplayer-ClientServer  ]]**  
+
+**FIFE ideas**  
+##### **[[ Fifechan      |Ideas-2013:Fifechan-improvements ]]**  
+##### **[[ Sound manager |Ideas-2013:Fife-soundmanager     ]]**  
 
 ### Your own idea!
 
