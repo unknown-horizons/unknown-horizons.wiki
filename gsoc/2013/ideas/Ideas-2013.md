@@ -1,4 +1,10 @@
 _**The Unknown Horizons project aims at creating a free and open source realtime economy simulation with strategy elements in an isometric 2D engine loosely oriented towards Sunflowers' Anno / A.D. series.**_
+It is written in Python.
+
+We apply together with our engine FIFE.
+
+_**FIFE is a free, open-source cross-platform game engine. It features hardware-accelerated 2D graphics, integrated GUI, audio support, lighting, map editor supporting top-down and isometric maps, pathfinding, virtual filesystem and more!**_
+It is written in C++ and provides Python bindings.
 
 ## Our organization info page
 
