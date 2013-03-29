@@ -268,9 +268,11 @@ They have excellent connections to all game communities that rely on FIFE,
 so knowledge is shared amongst everybody rather than buried somewhere.
 Together they will be the most apt mentor team we could imagine for a FIFE project.
 
-In general, everybody involved in the project will serve as mentor to a certain degree, just as the past two years. 
-Since our team is not too big, most developers know the basics of each field where students could ask questions in.
-We highly encourage our students to ask these on IRC ([1] is a short overview that gives directions on whom to ask)
+In general, everybody involved in the project will serve as mentor to a
+certain degree, just as the past two years. Since our team is not too big,
+most developers know the basics of each field where students could ask
+questions in. We highly encourage our students to ask these on IRC
+([1] is a short overview that gives directions on whom to ask)
 and expect our developers to hang around there[2], providing helpful answers.
 Since we are very active on IRC anyways, this has worked very well in the past.
 
@@ -314,54 +316,43 @@ mentor and organization admin try to find out what happened and how we can still
 [2]: http://wiki.unknown-horizons.org/w/Template:Student_application_template_private#C:_Contact
 
 [3]: There exists a secret, invite-only channel which is registered at freenode
-     for this purpose by our organization admin to ensure privacy of this meeting
+     for this purpose by our organization admin to ensure privacy of this meeting.
+     So far it was only used once in 2012.
 
 
 ### What is your plan for dealing with disappearing mentors?
 
-Our mentors are chosen from amongst the core development team that has worked on UH for years
-and always been within our reach. We trust their estimations in whether they have enough time to mentor participants or not.
+Our mentors are chosen from amongst the core development team that has worked
+on UH for years and always been within our reach.
+We trust their estimations in whether they have enough time to mentor participants or not.
 
-Should there happen something unforeseeable, the project administrator is able to temporarily look after the mentee and put efforts into finding a replacement closely matching the previous mentor's experience and field of work as soon as possible. Our mentors volunteered to temporarily care for more students than they were assigned to in case of emergency. Additionally, our mentors organized at least one co-mentor on their own, so we will pair all students with two mentors.
+Should there happen something unforeseeable, the project administrator is able to
+temporarily look after the mentee and put efforts into finding a replacement closely
+matching the previous mentor's experience and field of work as soon as possible.
+Our mentors volunteered to temporarily look after more than one student in case of
+emergency. Additionally, our mentors organized at least one co-mentor on their own,
+so we will pair all students with at least two mentors, possibly more for some projects.
 
-To ensure this supervision quality, we attached great importance to only selecting ideas that could be guided by at least two of our regular mentors.
-This allows us to handle the temporary disappearance of a single mentor without substantial losses.
+To ensure this supervision quality, we attached great importance to only selecting ideas
+that could be guided by at least two of our regular mentors.
+This allows us to handle the temporary disappearance of a single mentor without substantial
+losses, and in particular without damaging the student working on a project with us.
 
-Our organization administrator himself is not directly mentoring a student. If he gets [hit by a bus](http://en.wikipedia.org/wiki/Bus_factor), we thus do not have to replace both a mentor and an admin. Of course, we still have our backup admin available who knows the ropes as well (both of us were org admins the last two years already).
-
-
-### What steps will you take to encourage students to interact with your project's community before, during and after the program?
-
-The team ensures that our IRC channel on freenode stays as friendly to guests as it is now.
-
-We provide an IRC webchat applet on our homepage[1] and many developers have alerts configured that trigger if guest nicknames join -- there are however many players or users otherwise related to the project that also try to help everybody as much as they can.
-
-Further on, our public mailing list uh-user is open to anybody who wishes to discuss questions concerning game or code design.
-
-Most discussion happens on IRC though and is posted to the list and our wiki after something has been agreed on in consensus.
-
-During the project, our students will introduce the changes they made to our community in the meeting each week, answering questions and collecting opinions. The meeting summaries are posted on our dev blog on the main homepage[2] which serves as additional motivation to interact with our player community.
-
-These steps are not something new to us but already taken for years now and thus we can say that it worked pretty well in the past.
-
-[1]: http://www.unknown-horizons.org/irc/
-
-[2]: http://www.unknown-horizons.org/
+Our organization administrator himself is not directly mentoring a student.
+If he gets [hit by a bus](http://en.wikipedia.org/wiki/Bus_factor),
+we thus do not have to replace both a mentor and an admin.
+Of course, we still have our backup admin available who knows the ropes as well
+(both of us were org admins the last two years already).
 
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-As this would mark our third attendance we are not entirely new to GSoC anymore.
 
-Previously Battle for Wesnoth has been of invaluable help to us in providing guidance on how to structure a SoC application and which parts of infrastructure need to be set up.
-
-They also gave us a lot of background information on the problems possibly arising and how Wesnoth dealt with these in the past.
-
-Wesnoth gained a lot of experience over the last years and most of that holds true for us as well since we approximately work in the same field (RTS game development) -- I'm not sure we had seriously considered applying without their support.
-
-But from what I can tell now, we have been prepared in an excellent way to undertake this exciting journey and as such look forward to be one of the new *and* small organizations which were attracted by this encouragement :)
-
+n/a
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
+
+n/a
+
 
 
 ## additional information
@@ -394,23 +385,34 @@ they are likely to also work with bugtrackers when working for other organizatio
 
 ### wiki
 
-The developer wiki serves as Design Document and provides several cheatsheets together with e.g. documentation about the database and YAML scenario structure. It is not meant to be an official source of information since some articles can be outdated or under construction due to a specification with many discussions going on.
+The developer wiki serves as Design Document and provides several cheatsheets
+together with e.g. documentation about the database and YAML scenario structure.
+It is not meant to be an official source of information since some articles can be
+outdated or under construction due to a specification with many discussions going on.
 
-Because wiki platforms are well known and require little special skills to edit, we chose to manage our SoC applicants with a page in our Github Wiki this year.
+Because wiki platforms are well known and require little special skills to edit,
+we chose to manage our SoC applicants with a page in our Github Wiki this year.
 
-As a starting point and to ensure creation of accounts, students will answer the public part of our question template there, introducing themselves and their project.
+As a starting point and to ensure creation of developer accounts, students will
+answer the public part of our question template there, introducing themselves and their project.
+With this account they can also be granted commit privileges easily later on.
 
 ### forums
 
-If you're not a developer or want to discuss aspects that are not strictly development related, our [http://forum.unknown-horizons.org/ forums] are a good place to post.
+If you're not a developer or want to discuss aspects that are not strictly development
+related, our [forums](http://forum.unknown-horizons.org/) are a good place to post.
 
-Be however aware that not all developers regularly check the forums, the reaction time between question and a useful answer may be unneceesarily long.
+Be however aware that not all developers regularly check the forums, the
+turnaround between question and a useful answer may be unneceesarily long.
 
-Visiting our IRC channel is a better idea, even if nobody seems to be online, many developers read the (non-public) channel logs and come back to you if you idle a bit.
+Visiting our IRC channel is a better idea, even if nobody seems to be online,
+many developers read the (non-public) channel logs and come back to you if you idle a bit.
 
-We also allow forum posts without registration in our guest area there to help players who are not comfortable with IRC but still want to find solutions.
+We also allow forum posts without registration in our guest area there to help
+players who may not be comfortable with IRC but still want to find solutions.
 
-For the Summer of Code, students can also work with the forums to get to know other participants, their mentors and the team. Forums are especially helpful if there is a time zone difference which inevitably leads to certain phases of silence and reduces real-time communication.
+For the Summer of Code, students can also work with the forums to get to know other participants, their mentors and the team.
+Forums are especially helpful if there is a time zone difference which inevitably leads to certain phases of silence and reduces real-time communication.
 
 ## tags for our organization
 
@@ -439,4 +441,22 @@ A truly successful mentoring organization will work diligently to ensure that as
 
 https://github.com/unknown-horizons/unknown-horizons/wiki/Student-application-template-2013
 
+
+### What steps will you take to encourage students to interact with your project's community before, during and after the program?
+
+The team ensures that our IRC channel on freenode stays as friendly to guests as it is now.
+
+We provide an IRC webchat applet on our homepage[1] and many developers have alerts configured that trigger if guest nicknames join -- there are however many players or users otherwise related to the project that also try to help everybody as much as they can.
+
+Further on, our public mailing list uh-user is open to anybody who wishes to discuss questions concerning game or code design.
+
+Most discussion happens on IRC though and is posted to the list and our wiki after something has been agreed on in consensus.
+
+During the project, our students will introduce the changes they made to our community in the meeting each week, answering questions and collecting opinions. The meeting summaries are posted on our dev blog on the main homepage[2] which serves as additional motivation to interact with our player community.
+
+These steps are not something new to us but already taken for years now and thus we can say that it worked pretty well in the past.
+
+[1]: http://www.unknown-horizons.org/irc/
+
+[2]: http://www.unknown-horizons.org/
 
