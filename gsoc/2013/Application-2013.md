@@ -468,7 +468,7 @@ Forums are especially helpful if there is a time zone difference which inevitabl
 Each mentoring organization is expected to provide:
 
   * A pool of project ideas for students to choose from, publicly published by the mentoring organization as an [Ideas list](Ideas 2013):[[Ideas 2013]] 
-  * An organization administrator to act as the project's main point of contact for Google: **chrisoelmueller** 
+  * An organization administrator to act as the project's main point of contact for Google: **ChrisOelmueller**
   * A person or group responsible for review and ranking of student applications, both those proposals which tie into the org's [Ideas list](Ideas 2013) and "blue-sky" proposals: organization administrator, all mentors, members of our dev team 
   * A person or group of people responsible for monitoring the progress of each accepted student and to mentor her/him as the project progresses: all [mentors](Mentors 2012) 
   * A person or group responsible for taking over for a student's assigned mentor in the event they are unable to continue mentoring, e.g. take a vacation, have a family emergency: organization administrator, all mentors, members of our dev team 
