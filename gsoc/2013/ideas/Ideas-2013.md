@@ -21,6 +21,7 @@ That page also contains tips on how to handle questions in general, so make sure
 
 ## What students could work on
 
+  * [[Ideas 2013:Extend-Gameplay-and-Content]]
   * [[Ideas 2013:Smarter AI]]
   * [[Ideas 2013:Scenario System]]
   * [[Ideas 2013:Combat extension]]
