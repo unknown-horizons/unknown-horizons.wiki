@@ -29,13 +29,10 @@ This part is one of the more important ones in your application. You are allowed
   * Please (in short) describe your experience with the following tools: _We only use this question to determine where you need guidance, not for rating!  (optional) == we by no means expect these and you'll probably never cross their way while working with us._
     * IRC and mailing lists
     * git or other source code management systems
-    * github, gitorious, google code or other code hosting platforms
-    * trac or other bug/task tracker software
-    * wikimedia or other wiki software
+    * github, gitorious, google code, or other code hosting platforms
     * gdb or other debugging tools
-    * C++ and its python bindings (optional)
-    * pootle and gettext internationalization toolchain (optional)
-  * What will make you actively stay in our community after this SoC is over? _You can also tell us after applications close and we'll happily try to fulfill :-)_
+    * C++ and its python bindings (optional, for FIFE)
+  * What will make you actively stay in our community after this GSoC is over? _You can also tell us after applications close and we'll happily try to fulfill :-)_
 
 ## G: Game genre
   * Please describe the kind of games you play most regularly. _Includes computer games, board games, role-play and others._
@@ -47,7 +44,7 @@ This part is one of the more important ones in your application. You are allowed
   * Did you ever hear about Unknown Horizons before? 
     * If so, when and where? How far have you been involved already?
     *If not, where would you expect or advise us to do advertising?
-  * What was the first question concerning Unknown Horizons  you could not find an answer to in rather short time? _Of course more than one question can be stated. We try to improve based on this each year! Includes gameplay, code, website, SoC application, …_
+  * What was the first question concerning Unknown Horizons  you could not find an answer to in rather short time? _Of course more than one question can be stated. We try to improve based on this each year! Includes gameplay, code, website, GSoC application, …_
 
 ## P: Prerequisites
   * Please state the operating system you work with.
@@ -67,6 +64,6 @@ This part is one of the more important ones in your application. You are allowed
 
 ## Y: Your task
   * Did you select a task from our list of proposals and ideas?
-    * If yes, what task did you choose? Please describe what part of it you especially want to focus on if you can already provide this information. _Please also wiki-link the page for your elaborated proposal here._
+    * If yes, what task did you choose? Please describe what part of it you especially want to focus on if you can already provide this information. _Please also link to the wiki page for your elaborated proposal here._
     * If you apply for a task you have added yourself instead, please describe this task, its scope and people you already talked to concerning it. What field of tasks did you miss on the list?
   * Please provide a rough estimated timeline for your work on the task. _This should include the SoC midterms, personal commitments like exams or vacation ("non-coding time"). Optionally include two or three milestones you expect._
