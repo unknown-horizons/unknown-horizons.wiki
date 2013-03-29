@@ -60,6 +60,9 @@ exciting, visible results.
 Instead, students will work together with engine clients and also implement new features
 which were not possible before the code polishing.
 
+Since we did not see a question relating to application templates for students this year,
+we decided to just link it in this question instead: [5]
+
 [1]: http://fifengine.net/
 
 [2]: http://github.com/unknown-horizons/unknown-horizons/blob/master/doc/AUTHORS
@@ -67,6 +70,8 @@ which were not possible before the code polishing.
 [3]: https://github.com/unknown-horizons/unknown-horizons/wiki/admins
 
 [4]: http://forums.fifengine.net/
+
+[5]: https://github.com/unknown-horizons/unknown-horizons/wiki/Student-application-template-2013
 
 
 ### Organization home page url
@@ -360,7 +365,7 @@ their application. We also require them to join our IRC channel (which is the ma
 communication channel for our organization) to talk through ideas they have for GSoC.
 
 By requiring these two things, we make sure the students get to know the central parts
-of our community and development process: The IRC Channel and our Github organization. 
+of our community and development process: the IRC channel and our Github organization.
 We have weekly meetings on IRC, for which during GSoC we require a weekly report
 from each student. This ensures regular interaction with the entire community and
 allows the student to gather frequent and early feedback on their work.
@@ -386,6 +391,9 @@ in the "real product". Releasing their code also allows the student to collect f
 from real users, making the entire project a lot more exciting. And finally, being part
 of a release process as early as possible also grows the community bond - in the past
 we had students helping out with important tasks coming up during release preparation.
+
+These steps are not something new to us but already taken for years now and thus
+we can say that it worked pretty well in the past.
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
