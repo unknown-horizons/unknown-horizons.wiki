@@ -90,4 +90,4 @@ We will then try to find a solution together with you.
     a lot of possible improvements you never thought about before :)
 
 ## How to apply
-Read everythin above? Still on-board and ready to jump into action? Then read on: [How to appy](Steps-to-apply-2013)
+Read everything above? Still on board and ready to jump into action? Then read on: [How to appy](Steps-to-apply-2013)
