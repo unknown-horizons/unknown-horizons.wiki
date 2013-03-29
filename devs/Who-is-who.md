@@ -12,7 +12,8 @@ _**Do not be afraid to ask!**_ You can easily lose hours of highly worthwhile ti
 
 ### ChrisOelmueller 
 _UTC+2_
-* Summer of Code [[Environment_Informations#Summer_of_Code|org admin]]: your person of contact for any question concerning organization, application and schedule. If you have a problem with your mentor, you can be sure to have his ear and attention until everybody is happy again!
+* Summer of Code org admin: your person of contact for any question concerning organization, application and schedule.
+  If you have a problem with your mentor, you can be sure to have his ear and attention until everybody is happy again!
 * Formerly known as eoc
 * Translation maintainer
 * GUI coder
@@ -21,7 +22,7 @@ _UTC+2_
 _UTC-8_
 * Also christop` at times
 * debian and ubuntu package maintainer
-* hosted our server for years. Check [[Environment Informations]] to find out which parts of the big picture belong to christoph.
+* hosted our server for years. Check [[Admins]] to find out which parts of the big picture belong to christoph.
 
 ### gscai 
 _UTC+2_
@@ -73,7 +74,7 @@ totycro also volunteered as a mentor in 2011 and is open to any question concern
 
 ### UnknownScribe
 _UTC+1_
-* Graphics go-to guy.
+* Graphics go-to guy, shepherd of our [[Artists]]
 * Joined the project in November 2011
 * Can't code but continues to try ;)
 * Has comparable functionality to a machine that processes biscuits into art.
