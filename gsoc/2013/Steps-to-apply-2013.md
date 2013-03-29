@@ -4,7 +4,7 @@
  2. Tell us about that and work on your project proposal.
     Do this together with us! Best place is your wiki user page, see below.
  3. Fill the public application form here [[Student application template 2013]]
-_**TODO: How add private application**_
+ 4. Fill the private application form on melange [[Private application template 2013]]
  5. Hang out in our IRC channel, ask questions, submit patches, show us that you are suited well
     There sadly will be more applicants than we can mentor with high quality,
     so do ask for feedback on your public application to increase your odds!
