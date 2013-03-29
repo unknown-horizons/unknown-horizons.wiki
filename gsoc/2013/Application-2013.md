@@ -54,8 +54,8 @@ bunch of open tickets and feature requests in our tracker.
 Code refactoring and optimization also is an important field in programming, so we hope to
 help students prepare for this while still having fun and motivation to continue contributing.
 The FIFE ideas thus include refactoring, but never as the main task: We did notice last year
-that ideas mainly about refactoring can cause students to lose motivation because there are
-no exciting results to be observed.
+that ideas mainly about refactoring can cause students to lose motivation due to the lack of
+exciting, visible results.
 
 Instead, students will work together with engine clients and also implement new features
 which were not possible before the code polishing.
@@ -168,7 +168,7 @@ got a lot of highly useful experience, knowledge and ideas which we applied
 and plan to apply again, should we be accepted this year.
 It always is a great place to meet people from other projects and set plans
 for further projects that cover multiple gaming projects. As an example, we
-were participating in a `game development` room at FOSDEM 2012 and FOSDEM 2013. 
+were participating in a devroom on game development at FOSDEM 2012 and 2013.
 
 
 ### If you chose "new" in the dropdown above, have you applied in the past? If so, for what year(s)?
