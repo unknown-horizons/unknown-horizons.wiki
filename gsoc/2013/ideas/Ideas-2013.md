@@ -41,6 +41,9 @@ there's no reason to reject it because it was not listed on our ideas page.
 
 We love to work with passionate developers who actively suggest topics to tackle!
 
+### How to apply?
+Read on! More at the bottom of the page! _(Yes, you need to read **everything** in between)_.
+
 ## What students should know before starting work
 
   * All coding happens in our git repository.
@@ -85,3 +88,6 @@ We will then try to find a solution together with you.
     Post updates to the forums, the blog, your favorite social media network,
     tell your friends and family, just anybody, and you will suddenly find
     a lot of possible improvements you never thought about before :)
+
+## How to apply
+Read on: [How to appy](Steps-to-apply-2013)
