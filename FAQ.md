@@ -21,7 +21,7 @@ On Mac, by default you will not be able to see this directory as it is hidden (d
   again, followed by `killall Finder`.
 
 ## My game crashes!
-Check our [[Problem database]] for whether you find something similar.
+_**Check our [[Problem database]]**_ for whether you find something similar.
 If not, ask us on IRC and provide the traceback: http://bpaste.net/+pytb
 
 ## Game issues
