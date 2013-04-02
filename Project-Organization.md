@@ -1,4 +1,6 @@
-**_THIS PAGE IS A DRAFT_**
+  ```THIS PAGE IS A DRAFT```
+
+_**IT YOU DO NOT AGREE WITH SOMETHING ON THIS PAGE, CONTACT nihathrael ASAP!**_
 
 This page aims at describing Unknown Horizons project organization structure. Who is in charge of what and how  certain things are decided.
 
@@ -7,20 +9,20 @@ Unknown Horizons is meant to be as self-managing as possible. Nevertheless, ther
 
 The current project management team is:
   * nihathrael
-  * nightraven
+  * Kilian]
 
 ## Money
-Unknown Horizons manages some funds collected through donations, Google Summer of Code or possibly other activities. See also: [[Donation History]]
+Unknown Horizons manages some funds collected through donations, Google Summer of Code or possibly other activities. See also: [[Donation History]]. In the future this money will be managed by the Copyleft Games Group and the money management team will have access to it there.
 
 This money is managed by: 
-  * nihathrael
+  * Project Management Team
 
-Backup:
-  * _NEEDS TO BE VOTED ON_
+# Copyleft Games Group
+Unknown Horizons aims at being part of the **Copyleft Games Group(CGG)**. The CGG will provide the following benefits:
+  * _Manage our funds, accept donations and other money as GSoC Money for example._
+  * Hold the entire copyright to our code ((c) Copyleft Games Group instead of (c) Unknown Horizons Team). Allowing them to watch over our rights. In case of problems, other organizations such as the FSF can be contacted for legal advice. This also ensures no spin-offs with commercial licenses are made.
+  * Host domains
+  * Provide umbrella organization effects for things such as Google Code-In or potentially GSoC as well.
 
-## Project members
-Project members are able to (de-)elect people to work on project management or taking care of the money. 
-
-Decisions about project management and money caretakers have to be announced on the website and IRC channel and members will have two weeks to cast their votes. A decision has to have at least 50% of the voters backup to be decided on. Members who do not vote in the period of two weeks automatically do not participate in the vote and agree with the result found by the voting members.
-
-A list of official project members can be found here: <STILL TO DO>
+## CGG Organization Structure and contract
+**nihathrael and Kilian]** will be set as project managers for the contract with the CGG. _No means of voting for new managers will be included in this contract_, in order to avoid the organizational overhead of having to deal with issues such as "who is an official member of the team" or "how to vote for new project management". 
