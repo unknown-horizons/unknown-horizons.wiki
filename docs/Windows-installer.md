@@ -3,11 +3,10 @@ a Unknown Horizons distribution on windows.
 
 Obvious Requisites:
 * git
-* [svn] (http://sourceforge.net/projects/tortoisesvn)
 
 Needed Downloads
 ----------------
-1. Download [python 2.7] (http://www.python.org/download/)
+1. Download [python 2.7 32Bit] (http://www.python.org/download/)
    - Add python to your path
 2. Get [pyyaml for python 2.7] (http://pyyaml.org/wiki/PyYAML)
 3. Get [pil for python 2.7] (http://www.pythonware.com/products/pil/)
