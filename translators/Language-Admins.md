@@ -31,7 +31,7 @@ What translation admins might do
 * be active on the mailing list and help new pootle users 
 
 Translation admins should know about the two articles
-[[Interface translation]] and [[Scenario translation]]
+[[Interface translation]] and [[Scenario translation]] (once it exists)
 describing how to test translations in-game.
 
 Current admins per language
