@@ -1,21 +1,3 @@
-Current admins per language
-===========================
-
-### cs Czech 
-japhy 
-
-### fi Finnish 
-alluk. 
-
-### fr French 
-Antagonym 
-
-### gl Galician 
-Gallaecio 
-
-### zh_CN Chinese (China) 
-avalon3515
-
 Why we need translation admins 
 ------------------------------
 None of us can speak all the languages available at pootle,
@@ -48,3 +30,20 @@ What translation admins might do
 Translation admins should know about the two articles
 [[Interface translation]] and [[Scenario translation]]
 describing how to test translations in-game.
+
+Current admins per language
+---------------------------
+### cs Czech 
+japhy 
+
+### fi Finnish 
+alluk. 
+
+### fr French 
+Antagonym 
+
+### gl Galician 
+Gallaecio 
+
+### zh_CN Chinese (China) 
+avalon3515
