@@ -11,6 +11,9 @@ responsibilities.
 
 We will have **one go-to translator per language** which is our contact as
 well as the contact for all members of this language's translation team.
+If you are interested in administrating your language (and it's not listed below),
+contact us on IRC, the forums, or per mail. You can also file a new issue.
+Make sure to *mention your pootle username* in the request!
 
 What translation admins do 
 --------------------------
