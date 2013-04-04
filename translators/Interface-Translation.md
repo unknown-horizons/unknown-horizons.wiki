@@ -13,7 +13,7 @@ Download from pootle:
 4. There is the download button
 
 ### Output 
-bytecode .mo files in `content/lang/` which can be selected in our settings as language 
+bytecode `.mo` files in `content/lang/` which can be selected in our settings as language 
 
 1. Download all `.po` files you wish to test from our main UH project at pootle. 
 2. Move all `.po` files into the directory `po/uh/`.
