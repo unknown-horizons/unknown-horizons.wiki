@@ -2,5 +2,5 @@
 
 [[Language Admins]]  
 [[Interface Translation]]  
-[[Scenario Translation]]  
+[[Scenario Translation]] (tbd)  
 * [Pootle] (http://pootle.unknown-horizons.org/)
