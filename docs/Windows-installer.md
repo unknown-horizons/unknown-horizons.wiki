@@ -19,7 +19,7 @@ Needed Downloads
 
 Download/install fife
 ---------------------
-1. Install fife (using scons) [http://wiki.fifengine.net/Building:Win32:SCons]
+1. Install fife using scons: https://github.com/fifengine/fifengine/wiki/Building-on-windows
    - Remember you need to install fife properly to your system
      using `install_engine.bat`
 
@@ -33,7 +33,7 @@ Setup Unknown Horizons
 
 Create the installer
 --------------------
-1. go into the "development" folder (!)
+1. go into the `development/` folder **(!)**
 2. edit `create_windows_installer.sh` and adjust all paths
    and specifically RELEASE_VERSION to your liking
    (git bash, cygwin or similar required)
