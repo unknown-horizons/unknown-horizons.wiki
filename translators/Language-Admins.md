@@ -1,5 +1,11 @@
-Why we need translation admins 
-------------------------------
+Our current translation workflow:
+* Unregistered users suggest improvements to translations 
+* Registered users directly submit translations and also review suggestions 
+* The language admin reviews these changes periodically, assuring translation quality,
+  and commits the reviewed files to our repository from pootle
+
+Why we need language admins 
+---------------------------
 None of us can speak all the languages available at pootle,
 so reviewing and checking for appropriateness is hard.
 
@@ -15,8 +21,8 @@ If you are interested in administrating your language (and it's not listed below
 contact us on IRC, the forums, or per mail. You can also file a new issue.
 Make sure to *mention your pootle username* in the request!
 
-What translation admins do 
---------------------------
+What language admins do 
+-----------------------
 * Review translations submitted by their team 
 * Push reviewed translation files to our main repository 
 * Manage their language team and set the route in case of chaos 
@@ -24,13 +30,13 @@ What translation admins do
 * Review pending suggestions from time to time 
 * Unify language style throughout translations, maintain terminology
 
-What translation admins might do 
---------------------------------
+What language admins might do 
+-----------------------------
 * try to recruit new translators 
 * spread the word about Unknown Horizons 
 * be active on the mailing list and help new pootle users 
 
-Translation admins should know about the two articles
+Language admins should know about the two articles
 [[Interface translation]] and [[Scenario translation]] (once it exists)
 describing how to test translations in-game.
 
