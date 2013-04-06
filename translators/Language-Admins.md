@@ -24,9 +24,9 @@ Make sure to *mention your pootle username* in the request!
 What language admins do 
 -----------------------
 * Review translations submitted by their team 
-* Push reviewed translation files to our main repository 
+* Commit reviewed translation files to our main repository 
 * Manage their language team and set the route in case of chaos 
-* Fix obvious problems with the po files in pootle 
+* Fix obvious problems with the translation files in pootle 
 * Review pending suggestions from time to time 
 * Unify language style throughout translations, maintain terminology
 
@@ -36,14 +36,16 @@ What language admins might do
 * spread the word about Unknown Horizons 
 * be active on the mailing list and help new pootle users 
 
-Language admins should know about the two articles
-[[Interface translation]] and [[Scenario translation]] (once it exists)
+Language admins should know about the article [[Interface translation]]
 describing how to test translations in-game.
 
 Current admins per language
 ---------------------------
 ### cs Czech 
 japhy 
+
+### de German
+ChrisOelmueller 
 
 ### fi Finnish 
 alluk. 
