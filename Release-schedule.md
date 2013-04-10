@@ -23,7 +23,7 @@ For the best benefit of Unknown Horizons (and probably FIFE too),
 FIFE should also change their release cycle to something more regular and thereby becoming more reliable as an engine/library.
  
 ### Proposed Schedule
-Unknown Horizons ships one release *every three months*, starting with **March, 1st 2013**.
+Unknown Horizons ships one release *every three months*, starting with **April, 1st 2013**.
 
 Hopefully with a new FIFE release out by then, we can release all the changes accumulated in the past 4 month since we branched the release branch.
 We might need to brand that release as somewhat unstable.
