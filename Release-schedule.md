@@ -1,7 +1,5 @@
 This page is meant to outline the release schedule used in Unknown Horizons.
 
-# Suggestion only!
-
 ### Time Based Release
 Unknown Horizons uses a time based release schedule.
 That means every release will contain all changes made in a certain time frame (e.g. 3 months), after which a new version is released.
