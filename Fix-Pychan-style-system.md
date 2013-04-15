@@ -1,0 +1,1 @@
+Ideas for improving/redesigning the style system of pychan
