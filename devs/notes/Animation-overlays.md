@@ -4,6 +4,12 @@ Add small graphics to buildings depending on their inventory. Imagine lumberjack
 
 FIFE supports this now: [fifengine/fifengine#201](https://github.com/fifengine/fifengine/issues/201)
 
+How to test
+-----------
+* FIFE branch `overlays`
+* UH branch `overlays`
+* Check [`world.building.building`] (https://github.com/unknown-horizons/unknown-horizons/commit/03e51a9e73a29cc8203a1c46469f7cd5bc7d02ea) and [the images] (https://github.com/unknown-horizons/unknown-horizons/commit/2724a7a8141be5bcac5bcf76807367f68055317e)
+
 Design
 ------
 TBD
