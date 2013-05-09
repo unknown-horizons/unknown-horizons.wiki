@@ -10,6 +10,5 @@ All paths are, unless specified otherwise, relative to this clone's master direc
 4. click on the download button for "compiled file"
 5. save it as `unknown-horizons.mo` in `content/lang/{your language here}/LC_MESSAGES/`
 
-Problems?
----------
+### Problems?
 Please report any error or warning output to ChrisOelmueller on IRC or contact us on Weblate.
