@@ -1,2 +1,1 @@
-Weblate
--------
+[![Translation status](http://hosted.weblate.org/widgets/uh-287x66-white.png)](http://hosted.weblate.org/engage/uh/?utm_source=widget)
