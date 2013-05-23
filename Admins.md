@@ -51,7 +51,7 @@ Please send e-mails to report problems if we show no reaction on IRC!
 * http://unknown-horizons.org/admin/
 * **Nightraven**, nihathrael
   * *Calguys Blog Module*: Needed for writing, publishing and editing blog posts.
-  * All main page admins and: ChrisOelmueller, gscai, Kilian], totycro
+  * All main page admins and: ChrisOelmueller, gscai, Kilian], totycro, STEVIE006
 
 ### [Ohloh] (https://www.ohloh.net/p/unknown-horizons)
 * https://www.ohloh.net/p/unknown-horizons/edit
