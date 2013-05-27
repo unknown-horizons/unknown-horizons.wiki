@@ -6,6 +6,9 @@ Tabwidget Code
 --------------
 Todo.
 
+* Unified preparation interface (`init_widget`)
+* `widget`, `helptext` and `icon_path` defined in tab class (not `__init__`)
+
 XML Interface
 -------------
 Tabs no longer define a `<Container>` with own size, background images, headline positioning code, etc.
