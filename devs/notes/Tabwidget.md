@@ -25,6 +25,10 @@ Code for determining background image size/amount:
 self.tab_bg.amount = (self.content.parent.size[1] + 25) // 50
 ```
 
+Some minor changes:
+* warehouses and storages lost their almost-empty overview tab, functionality was added to Account tab
+* new properties settlement.name and tier.inhabitant_name for use with headline magic
+
 Headline Magic
 -------------
 Some examples of what is possible:
