@@ -7,6 +7,18 @@ Tabwidget Code
 --------------
 * Unified tab preparation interface (`init_widget`)
 * `widget`, `helptext` and `icon_path` defined in tab class (not `__init__`)
+```py
+ class AccountTab(MainSquareTab):
+# old:
+       def __init__(self, instance):
+               self.helptext = _("Account")
+               super(AccountTab, self).__init__(instance=instance, widget='tab_account.xml',
+                                                icon_path='icons/tabwidget/warehouse/account')
+# new:
+       widget = 'tab_account.xml'
+       icon_path = 'icons/tabwidget/warehouse/account'
+       helptext = _("Account")
+```
 
 XML Interface
 -------------
