@@ -17,7 +17,7 @@ Tabwidget Code
 # new:
        widget = 'tab_account.xml'
        icon_path = 'icons/tabwidget/warehouse/account'
-       helptext = _("Account")
+       helptext = _lazy("Account")
 ```
 
 XML Interface
