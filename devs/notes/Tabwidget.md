@@ -1,12 +1,11 @@
 Summary of changes in `tabwidget` branch
 ========================================
 The branch includes changes to the tabwidget code made by squiddy, and changes to the xml interface by me.
+It is tracked in [#2012] (https://github.com/unknown-horizons/unknown-horizons/pull/2012).
 
 Tabwidget Code
 --------------
-Todo.
-
-* Unified preparation interface (`init_widget`)
+* Unified tab preparation interface (`init_widget`)
 * `widget`, `helptext` and `icon_path` defined in tab class (not `__init__`)
 
 XML Interface
