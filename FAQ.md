@@ -1,5 +1,5 @@
 ### LAN games (Running your own server)
-Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, showing all available options.
+Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, with all available options.
 Example:
 ```
 user@computer:~/unknown-horizons$ python2 server.py -h 127.0.0.1
