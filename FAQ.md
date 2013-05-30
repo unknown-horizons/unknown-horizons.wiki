@@ -1,5 +1,6 @@
 ### LAN games (Running your own server)
 Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, with all available options.
+For the -h option the best case is to use the IP the computer has in your network, only use the loopback device if you want to connect multiple clients from the same computer as the server.
 Example:
 ```
 user@computer:~/unknown-horizons$ python2 server.py -h 192.168.178.23
