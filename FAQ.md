@@ -2,8 +2,8 @@
 Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, with all available options.
 Example:
 ```
-user@computer:~/unknown-horizons$ python2 server.py -h 127.0.0.1
-[2013-05-30 20:30:00,040] [INFO] Starting up server on 127.0.0.1:2002
+user@computer:~/unknown-horizons$ python2 server.py -h 192.168.178.23
+[2013-05-30 20:30:00,040] [INFO] Starting up server on 192.168.178.23:2002
 [2013-05-30 20:30:00,045] [DEBUG] Entering the main loop...
 ```
 #### Connect the clients
