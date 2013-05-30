@@ -1,3 +1,17 @@
+### LAN games (Running your own server)
+Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, showing all available options.
+Example:
+```
+user@computer:~/unknown-horizons$ python2 server.py -h 127.0.0.1
+[2013-05-30 20:30:00,040] [INFO] Starting up server on 127.0.0.1:2002
+[2013-05-30 20:30:00,045] [DEBUG] Entering the main loop...
+```
+#### Connect the clients
+Start the client with the option
+```
+--mp-master=<ip:port> Specify alternative multiplayer master server.
+```
+
 ### Settings
 The settings file for Unknown Horizons is located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\settings.xml`
