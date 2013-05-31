@@ -1,18 +1,32 @@
 ### LAN games (Running your own server)
 Simply run the file server.py with the required option -h to start a local running server or without any options to show a little help, with all available options.
 For the -h option the best case is to use the IP the computer has in your network, only use the loopback device if you want to connect multiple clients from the same computer as the server.
-Example:
+#### Example Linux
 ```
 user@computer:~/unknown-horizons$ python2 server.py -h 192.168.178.23
 [2013-05-30 20:30:00,040] [INFO] Starting up server on 192.168.178.23:2002
 [2013-05-30 20:30:00,045] [DEBUG] Entering the main loop...
 ```
-#### Connect the clients
+##### Connect the clients
 Start the client with the option
 ```
 --mp-master=<ip:port> Specify alternative multiplayer master server.
 ```
+#### Example Windows
+First make sure both ends of the network cable are plugged in and you have the correct server.py file.
+If you installed Unknown Horizons to "C:\Program Files\Unknown Horizons" and
+if your ip-address is 192.168.1.1 then you should use:
+```
+"C:\Program Files\Unknown Horizons\python\python" "C:\Program Files\Unknown Horizons\server.py" -h 192.168.1.1
+```
+to start the Unknnown Horizons server.
+##### Connect the clients
+To connect to the server the clients should use:
+```
+"C:\Program Files\Unknown Horizons\python\python.exe" "C:\Program Files\Unknown Horizons\run_uh.py" --mp-master=192.168.1.1:2002
 
+
+```
 ### Settings
 The settings file for Unknown Horizons is located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\settings.xml`
