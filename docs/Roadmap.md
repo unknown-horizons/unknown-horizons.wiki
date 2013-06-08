@@ -30,3 +30,24 @@ To be decided
 * blender #629, spice field #625
 * vineyard #1448, vintner #605
 * pastry shop, cocoa field #1448, alvearies #1450
+
+Game design
+-----------
+* Collectors
+  - currently, refiners such as weaver, distillery, smeltery, toolmaker and brickyard
+    use the BuildingCollector which requires no road connection to collect stuff in range of its home building
+  - question: how do you want to behave our refiners? ideas for a consistent approach?
+    when is a road connection required and when is 'being in range' sufficient?
+* Lock buildings and residential upgrade requirements
+  - Right now, having one residential building upgrade to a new tier unlocks all buildings of that tier forever
+  - We want to discuss whether to keep the current implementation or add a more fine-grained structure
+    * e.g. on first upgrading inhabitant, unlock all buildings
+      but not the service providers and perhaps one resource production chain
+    * then, unlock the service providers after a certain number of inhabitants in this tier exists
+    * unlocking new things is always a good feeling for players
+      (and this might also reduce the overwhelming amount of new buildings in new tiers,
+       where you can't really enjoy a single one because you got all of them)
+    * problem: communicating this barrier to players.
+      solution: deactivate and modify tooltip in build menu. sufficient?
+  - whether or not to add further requirements for advancing to next tier
+    * and how those could look like (settlement size / inhabitant amount in certain tier)
