@@ -18,7 +18,7 @@ without target milestone.
 * `fertility` (gui only)
 * `research` (gui mockup only)
 * `loaders` (squiddy)
-* `tabwidget` (squiddy+chris, no progress)
+* `tabwidget` (squiddy+chris, no progress) #2012
 * `cegui` (squiddy, sandbox, needs new fife)
 * `multiplayer_improvement` (mesutcan, needs wrap-up)
 
