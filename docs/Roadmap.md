@@ -14,12 +14,12 @@ without target milestone.
 * `settings` (squiddy)
 * `scenario_message` (ThePawnBreak)
 * `map-preview` (squiddy)
-* `overlays` (feel free to take)
+* `overlays` (feel free to take, needs new fife features to be merged)
 * `fertility` (gui only)
 * `research` (gui mockup only)
 * `loaders` (squiddy)
 * `tabwidget` (squiddy+chris, no progress)
-* `cegui` (squiddy, sandbox)
+* `cegui` (squiddy, sandbox, needs new fife)
 * `multiplayer_improvement` (mesutcan, needs wrap-up)
 
 To be decided
