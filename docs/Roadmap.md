@@ -24,7 +24,7 @@ without target milestone.
 
 To be decided
 -------------
-* Military ground units 
+* Military ground units (Kilian)
   - Production of weapons and units
   - Unit transportation
   - Related buildings: barrack, gunsmith
@@ -36,7 +36,6 @@ To be decided
 * extend first scenario, add second scenario
 * fisher assignments + fisher unit before boatbuilders are available
 * [Resource groups] (http://wiki.unknown-horizons.org/w/Resource_groups): [Group proposal] (https://docs.google.com/spreadsheet/pub?key=0AgG5ocrVYfURdF9faTAtMmExUUt1Z1h2VWs2emdLVEE&output=html)
-* military ground units (possibly unit transportation) (Kilian)
 * building radius highlight improvements (nihathrael)
 * [Climate zones] (http://wiki.unknown-horizons.org/w/Climate)
 * plague #1275
