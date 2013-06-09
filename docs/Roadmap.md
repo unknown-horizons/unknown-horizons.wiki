@@ -7,6 +7,20 @@
 2013.4 (October)
 ----------------
 
+In-progress branches
+--------------------
+without target milestone.
+* `Plague` (kilian)
+* `settings` (squiddy)
+* `scenario_message` (ThePawnBreak)
+* `map-preview` (squiddy)
+* `overlays` (feel free to take)
+* `fertility` (gui only)
+* `research` (gui mockup only)
+* `loaders` (squiddy)
+* `tabwidget` (squiddy+chris, no progress)
+* `cegui` (squiddy, sandbox)
+* `multiplayer_improvement` (mesutcan, needs wrap-up)
 
 To be decided
 -------------
