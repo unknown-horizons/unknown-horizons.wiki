@@ -6,22 +6,48 @@ FIFE supports this now: [fifengine/fifengine#201](https://github.com/fifengine/f
 
 How to test
 -----------
-* FIFE branch `overlays`
+* FIFE git
 * UH branch `overlays`
-* Check [`world.building.building`] (https://github.com/unknown-horizons/unknown-horizons/commit/03e51a9e73a29cc8203a1c46469f7cd5bc7d02ea) and [the images] (https://github.com/unknown-horizons/unknown-horizons/commit/2724a7a8141be5bcac5bcf76807367f68055317e)
+* Check [`InventoryOverlayComponent`] (https://github.com/unknown-horizons/unknown-horizons/blob/overlays/horizons/component/inventoryoverlaycomponent.py)
+   and [the images] (http://git.io/GByH2w)
 
 Design
 ------
-TBD
+Animation overlays are unique per action set (`as_...`) **and** per action (`idle`).
+Currently only adding overlays to `idle`.
+
+The component depends on `StorageComponent` for listening to messages whenever inventory updates happen.
+
+* Fallback mechanism: For `new_amount = 3` and defined overlays `0: None,  2: 'boards_2',  5: 'boards_12'` we use `'boards_2'` as overlay.
+* Use `null` in yaml for "no overlay at all" (translates to `None` in python)
+
+Example for lumberjack in tier Pioneers:
+```yaml
+- InventoryOverlayComponent:
+    overlays:
+      as_lumberjack_barrack0:
+       #idle:  <-- does not exist yet but will be necessary later
+        RES.BOARDS:
+          - [0, null]
+          - [1, planks_01] # ...
+          - [8, planks_08]
+          - [9, planks_10]
+          - [10, planks_12]
+        RES.TREES:
+          - [0, null]
+          - [1, logs_01]
+          - [3, logs_02] # ...
+          - [9, logs_05]
+```
 
 Additional
 ---------
 * Fields show their status using `idle_full` actions instead (last animation step), so they do not need overlays
 * Other buildings do not store physical resources, or uninteresting ones.
   Do not show overlays for those.
-  What about the farm with the huge amount of possible resources there?
-* Unit producers (which can store large amounts of multiple resources) could combine some of the levels to reduce visual clutter.
-  E.g. boat builder (12 tons of four resources) shows `nothing`/`medium`/`rather full`
+  What about the farm with the huge amount of possible resources there? Generic like with storages?
+* Unit producers (which can store large amounts of multiple resources) should combine some of the levels to reduce visual clutter.
+  E.g. boat builder (12 tons of four resources) shows `nothing`/`1-4`/`5-8`/`9-12` or even `1-6`/`7-12`
 * Storage buildings could display generic boxes, barrels, etc. to indicate collector utilization
 
 Test buildings
