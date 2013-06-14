@@ -63,5 +63,6 @@ boat builder         | boards, with extra code (ship progress as resource in BB 
 salt ponds           | salt barrels (needs new work animation without the barrels then)
 tobacconist          | tobaccos
 butchery             | meat
+tower                | cannons
 
 More ideas: brewery, bakery, clay pit, windmill, ...
