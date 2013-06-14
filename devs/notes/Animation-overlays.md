@@ -30,7 +30,12 @@ Buildings to test this feature with (by priority, most useful first)
 
 Building             | Resource
 ---------------------|----------------
-lumberjack           | boards
-brickyard            | bricks
+lumberjack           | boards and logs, [only logs in Sailors] (https://github.com/unknown-horizons/unknown-horizons/blob/master/content/gfx/buildings/sailors/lumberjack/as_lumberjack0/idle/135/0.png)
+brickyard            | bricks (needs new work animation then)
+smeltery             | iron and [other stuff on the left] (https://github.com/unknown-horizons/unknown-horizons/blob/master/content/gfx/buildings/settlers/smeltery/as_smeltery0/idle/315/0.png)
+boat builder         | boards, with extra code (ship progress as resource in BB inventory) also ship
+salt ponds           | salt barrels (needs new work animation without the barrels then)
 tobacconist          | tobaccos
 butchery             | meat
+
+More ideas: brewery, bakery, clay pit, windmill, ...
