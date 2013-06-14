@@ -1,0 +1,1 @@
+This pages handles the list of korean voice samples.
