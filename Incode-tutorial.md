@@ -4,4 +4,5 @@ Starting within the [run_uh.py](https://github.com/unknown-horizons/unknown-hori
 2. Handling of game session, GUI and engine reference: [horizons/main.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/main.py)
 3. The session: [horizons/session.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/session.py)
 4. The World class represents an Unknown Horizons map with all its units, grounds, buildings, etc.: [horizons/world/__init__.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/world/__init__.py)
-5.
+5. Add buildings and settlements to the map: [horizons/world/island.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/world/island.py)
+6.
