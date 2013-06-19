@@ -1,1 +1,6 @@
-Starting within the run_uh.py the source code of Unknown Horizons includes an incode tutorial. The main goal of this tutorial is to give easy access and an overview over the code. The turtorial routes you step by step trough the code.
+Starting within the [run_uh.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/run_uh.py) the source code of Unknown Horizons includes an incode tutorial. The main goal of this tutorial is to give easy access and an overview over the code. The turtorial routes you step by step trough the code:
+1. The Unknown Horizons launcher: [run_uh.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/run_uh.py)
+2. Handling of game session, GUI and engine reference: [horizons/main.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/main.py)
+3.
+4.
+5.
