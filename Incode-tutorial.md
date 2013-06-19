@@ -7,4 +7,4 @@ Starting within the [run_uh.py](https://github.com/unknown-horizons/unknown-hori
 5. Add buildings and settlements to the map: [horizons/world/island.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/world/island.py)
 6. Management of Compontents: [horizons/component/componentholder.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/component/componentholder.py)
 7. The component class: [horizons/component/__init__.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/component/__init__.py)
-8.
+8. Creation of ingame things: [horizons/world/ingametype.py](https://github.com/unknown-horizons/unknown-horizons/blob/master/horizons/world/ingametype.py)
