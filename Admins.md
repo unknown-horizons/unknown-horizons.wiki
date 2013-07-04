@@ -70,5 +70,8 @@ Please send e-mails to report problems if we show no reaction on IRC!
 * http://www.unknown-horizons.org/admin/moduleinterface.php?sp_=6d2080a2&module=Twitter
 * nihathrael, totycro, Nightraven
 
+### [Weblate (Translations)] (http://hosted.weblate.org/)
+* Hosted and administrated by [nijel] (https://github.com/nijel)
+
 ### [Youtube] (http://www.youtube.com/unknownhorizonsgame)
 * Nightraven, Andre_Re, nihathrael
