@@ -4,9 +4,8 @@ infrastructure parts we use.
 Admins for each service are listed below, the team members hosting a
 particular service are highlighted in **bold**.
 
-* Nightraven: `tschroefel@gmail.com`,
-  ICQ: 198746263 or
-  Jabber: `nightraven@unknown-horizons.org`
+* Nightraven: `tschroefel@gmail.com` or
+  ICQ: 198746263
 * christoph_debian: `christoph@unknown-horizons.org`
 * nihathrael: `nihathrael@unknown-horizons.org`
 * Summer of Code: `unknownhorizons.gsoc.head@gmail.com`
