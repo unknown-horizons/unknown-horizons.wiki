@@ -60,9 +60,6 @@ Please send e-mails to report problems if we show no reaction on IRC!
 ### [Piwik (Statistics)] (http://stats.unknown-horizons.org/)
 * **Nightraven**, nihathrael
 
-### [Pootle] (http://pootle.unknown-horizons.org/)
-* **nihathrael**, ChrisOelmueller, Kilian]
-
 ### [Sourceforge] (https://sourceforge.net/projects/unknownhorizons/)
 * https://sourceforge.net/project/admin/project_membership.php?group_id=255602
 * nihathrael, ChrisOelmueller
