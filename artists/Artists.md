@@ -36,12 +36,11 @@ We are still very happy to implement it however because usually having more cont
 
 ### Selection of important tickets
 
-  * Upgraded warehouses: [ticket #2022], [ticket #2023], [ticket #2024]
+  * Upgraded warehouses: [ticket #2022], [ticket #2024]
   * Animate fire of Main square and tents: [ticket #523]
   * Render our sheep: [ticket #858]
   * Scout unit: [ticket #1084]
   * Brick facade for our church: [ticket #630]
-  * Create new ground tiles: [ticket #1733]
 
 ### Future
 
