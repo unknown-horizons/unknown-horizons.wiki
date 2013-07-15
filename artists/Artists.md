@@ -24,8 +24,7 @@ This section lists all the currently needed graphics grouped by release.
 The upcoming release always has the highest priority.
 Specifications are listed in the tickets linked with the list items.
 
-### Upcoming 2013.2
-
+### Upcoming release
 Generally, please check at the issue tracker directly, the report is found here
 and in the sidebar of all artist-related pages:
 [Github Graphics Report] (../issues?labels=graphics&state=open)
