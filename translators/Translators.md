@@ -16,7 +16,7 @@ A web browser and an account at [the weblate server] (http://hosted.weblate.org/
 ### Start a new translation
 
 If you would like to contribute a new language that is not already set up,
-the [weblate admin] (Admins) needs to add it to the system.
+the [weblate admin] (Admins#weblate-translations) needs to add it to the system.
 Leave him a short message.
 
 ### Working on translations
