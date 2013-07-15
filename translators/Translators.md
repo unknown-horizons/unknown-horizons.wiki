@@ -1,10 +1,9 @@
-Our translations are created and updated through Pootle.
+Our translations are created and updated through [Weblate] (http://weblate.org).
 
-# Wow this is horribly outdated in parts, **please** take it with a grain of salt ~Chris
+### Using Weblate
 
-### Using Pootle
-
-If you have any problems with this tool, let us know, else we can't fix or improve it!
+If you have any problems with this tool, check the [documentation] (http://docs.weblate.org/en/latest/)!
+If your question isn't answered, check the [support page] (http://weblate.org/en/support/).
 
 Check [[Interface translation]] for a guide on how to see your translations in-game.
 
@@ -12,40 +11,26 @@ Also check [[Scenario translation]] for a guide on how to see your tutorial tran
 
 ##### Requirements
 
-A web browser and an account at [our pootle server] (http://pootle.unknown-horizons.org).
+A web browser and an account at [the weblate server] (http://hosted.weblate.org/).
 
 ### Start a new translation
 
 If you would like to contribute a new language that is not already set up,
-one of the [pootle admins] (Admins) needs to add it to the system.
-Leave us a short message (IRC, forums) and we'll hope to respond in time.
+the [weblate admin] (Admins) needs to add it to the system.
+Leave him a short message.
 
 ### Working on translations
 
-Click on the language and project you would like to work on.
-You can select some edit modes such as "Quick translate" which
-will only show untranslated and fuzzy strings or view all entries.
-The fuzzy ones might have changed meaning or simply not fit well into our GUI in-game.
-Please check whether this still is the case before removing the *fuzzy* attribute.
-
-If you cannot see a button `Submit` in the edit mode (and see `Suggest` instead),
-please create an account and log in before working on translations.
-You will be credited and your work will be directly available.
-
-Using the button `Suggest` however will put your translation into a
-review queue where only users with review rights for this language
-can see, approve or reject them.
-If you are the only translator for your language, this should not affect you.
+Open the [Project Unknown Horizons] (http://hosted.weblate.org/projects/uh/) page.
+Click on the subproject you would like to work on.
+Afterwards click on the language you want to translate into.
+Now choose the group of strings you want to work on, listed under the headline **Strings to check**.
 
 ### Using plain po files
 
-Instead of working with Pootle you can also edit the plain po files.
-However you must use an exported po file of pootle and **not** from the Git repository.
-When you are finished, use Pootle to upload the edited po file.
+Instead of working with weblate you can also edit the plain po files.
+Check the [documentation] (http://docs.weblate.org/en/latest/usage.html#export-and-import) again for an explanation.
 
-Please use the **merge** pootle offers to not overwrite changes
-which might have been added by other contributors in the meantime.
-
-### Documentation
+### additional documentation
 
 The [i18n README] (../tree/master/po/README.md) contains information useful for developers.
