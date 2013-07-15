@@ -1,5 +1,5 @@
 # Documentation
 - [[Incode tutorial]]
 - [[Tests]]
-- What to do: Segfaults
+- What to do: [[Segfaults]]
 - System administration
