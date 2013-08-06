@@ -67,6 +67,7 @@ Please send e-mails to report problems if we show no reaction on IRC!
   * All admins and: christoph_debian, totycro, Andre_Re
 
 ### [Twitter] (http://twitter.com/uhorizons)
+* additional tech channel https://twitter.com/uhorizonstech
 * http://www.unknown-horizons.org/admin/moduleinterface.php?sp_=6d2080a2&module=Twitter
 * nihathrael, totycro, Nightraven
 
