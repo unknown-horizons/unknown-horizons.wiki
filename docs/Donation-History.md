@@ -1,6 +1,3 @@
-Donation History
-----------------
-
 Donations we received and what we used the money for.
 Conversion fees are listed where applicable.
 
