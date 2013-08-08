@@ -1,3 +1,7 @@
+# My game crashes!
+_**Check our [[Problem database]]**_ for whether you find something similar.
+If not, ask us on IRC and provide the traceback: http://bpaste.net/+pytb
+
 ### LAN games (Running your own server)
 Simply run the file [server.py](https://raw.github.com/unknown-horizons/unknown-horizons/master/server.py) with the required option -h to start a local running server or without any options to show a little help, with all available options. Download the file if its not included in the package you downloaded.
 For the -h option the best case is to use the IP the computer has in your network, only use the loopback device if you want to connect multiple clients from the same computer as the server.
@@ -48,10 +52,6 @@ On Mac, by default you will not be able to see this directory as it is hidden (d
   You should then be able to find the folder and files in your Finder view.
 * To reverse the changes, use `defaults write com.apple.Finder AppleShowAllFiles FALSE`
   again, followed by `killall Finder`.
-
-## My game crashes!
-_**Check our [[Problem database]]**_ for whether you find something similar.
-If not, ask us on IRC and provide the traceback: http://bpaste.net/+pytb
 
 ## Game issues
 #### My inhabitants won't advance
