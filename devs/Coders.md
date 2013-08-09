@@ -13,6 +13,12 @@ Starting there, just follow the instruction comments.
 
 * Check out the [[Coding style]] article. It's not that huge :)
 
+### Starter tickets
+We tagged some of our issues with `starter`: https://github.com/unknown-horizons/unknown-horizons/issues?labels=starter
+Some of them might be rather self-contained, thus not requiring much knowledge of other UH code.
+Others might be small tweaks we intentionally don't do ourselves so that aspiring contributors can learn the ropes.
+And even others may turn out wolves in sheep's clothing where we mistakenly believed they're good for starters but actually there is some gotcha you will run into. If that happens, do ask us for help in the comments or on IRC!
+
 ### Epydoc 
 Unknown Horizons offers an Epydoc code API for developers. Browse it at http://epydoc.unknown-horizons.org/
 
