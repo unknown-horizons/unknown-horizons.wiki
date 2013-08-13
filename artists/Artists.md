@@ -42,8 +42,7 @@ We are still very happy to implement it however because usually having more cont
   * Brick facade for our lighthouse: [ticket #631]
 
 ### Future
-
-  * Brick lighthouse: [ticket #631]
+  * Scout unit: [ticket #1084]
 
 
 [Download Blender]: http://www.blender.org/download/get-blender/
