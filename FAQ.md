@@ -45,7 +45,7 @@ Simply run the file [run_server.py](https://raw.github.com/unknown-horizons/unkn
 For the -h option the best case is to use the IP the computer has in your network, only use the loopback device if you want to connect multiple clients from the same computer as the server.
 ## Example Linux
 ```
-user@computer:~/unknown-horizons$ python2 server.py -h 192.168.178.23
+user@computer:~/unknown-horizons$ python2 run_server.py -h 192.168.178.23
 [2013-05-30 20:30:00,040] [INFO] Starting up server on 192.168.178.23:2002
 [2013-05-30 20:30:00,045] [DEBUG] Entering the main loop...
 ```
@@ -55,11 +55,11 @@ Start the client with the option
 --mp-master=<ip:port> Specify alternative multiplayer master server.
 ```
 ## Example Windows
-First make sure both ends of the network cable are plugged in and you have the correct server.py file.
+First make sure both ends of the network cable are plugged in and you have the correct run_server.py file.
 If you installed Unknown Horizons to "C:\Program Files\Unknown Horizons" and
 if your ip-address is 192.168.1.1 then you should use:
 ```
-"C:\Program Files\Unknown Horizons\python\python" "C:\Program Files\Unknown Horizons\server.py" -h 192.168.1.1
+"C:\Program Files\Unknown Horizons\python\python" "C:\Program Files\Unknown Horizons\run_server.py" -h 192.168.1.1
 ```
 to start the Unknnown Horizons server.
 ##### Connect the clients
