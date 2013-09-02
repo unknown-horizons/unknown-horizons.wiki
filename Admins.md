@@ -23,7 +23,7 @@ Please send e-mails to report problems if we show no reaction on IRC!
 * **Nightraven**, Kilian], nihathrael
 
 ### Github
-* nihathrael, ChrisOelmueller, totycro, Nightraven
+* Kilian], nihathrael, totycro, Nightraven
 
 ### [Google+] (https://plus.google.com/105947912016808272158/posts)
 * nihathrael, ChrisOelmueller, Nightraven
