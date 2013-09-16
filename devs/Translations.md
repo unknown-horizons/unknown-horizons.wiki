@@ -8,6 +8,9 @@ If you edit any `.po` file, to see the changes ingame you need to run `setup.py 
 If you change or add translatable content in `py`, `xml`, `yaml` or `sql` files, run
 [`development/create_pot.sh`] (../tree/master/development/create_pot.sh) to also update the templates.
 
+There are different helper files for gathering all data from those sources in one place.
+If you are interested, check the `extract_strings_` files in `development/`.
+
 ### Update from templates
 To make the `.po` translation files aware of changes in the template, run
 [`development/update_translations.py`] (../tree/master/development/update_translations.py).
