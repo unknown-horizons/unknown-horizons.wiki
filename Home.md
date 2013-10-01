@@ -1,11 +1,12 @@
 * Questions? Read the **[[FAQ]]**!  
 
-Get Involved!        |
----------------------|----------------
-[[/images/code.png]] | [[Coders]]
-[[/images/gfx.png]]  | [[Artists]]
-[[/images/i18n.png]] | [[Translators]]
-                     | [[Getting started]]
+### Get Involved!
+[[Getting started]]
+
+Hacking the code     | Updating Graphics   | Improving Translations
+---------------------|---------------------|-----------------------
+**[[Coders]]**       | **[[Artists]]**     | **[[Translators]]**
+[[/images/code.png]] | [[/images/gfx.png]] | [[/images/i18n.png]]
 
 * [[Who is who]]?
 
