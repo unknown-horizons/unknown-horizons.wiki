@@ -20,12 +20,10 @@ Shipping preparation
 * Update changelog
 * Update AUTHORS, LICENSE.
   Generate credits from AUTHORS (script in `development/`)
-
-* Update `RELEASE_*` and `IS_DEV_VERSION` in `horizons/constants.py`
-  (enable static part, comment git part, update numbers if necessary) 
 * Tag the commit that is used for the release in git.
-  Use `git tag` ** -a ** to annotate this milestone with its features
-  (best check the changelog highlights for these) 
+  Use `git tag -a` to annotate this milestone with its features
+  (best check the changelog highlights for these)
+* Update version numbers in `development/create_release_tarball.sh` and `development/create_windows_installer.sh`
 * upload the exported tarball from above tag at github to sourceforge (compressed)
 
 Packaging state
