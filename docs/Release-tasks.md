@@ -21,7 +21,6 @@ Shipping preparation
 * Update changelog
 * Update AUTHORS, LICENSE.
   Generate credits from AUTHORS (script in `development/`)
-* Language admins commit their updates from pootle
 
 * Generate localized tutorials (`development/create_scenario_pot.sh`)
 * Update `RELEASE_*` and `IS_DEV_VERSION` in `horizons/constants.py`
