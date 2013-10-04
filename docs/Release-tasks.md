@@ -21,7 +21,6 @@ Shipping preparation
 * Update AUTHORS, LICENSE.
   Generate credits from AUTHORS (script in `development/`)
 
-* Generate localized tutorials (`development/create_scenario_pot.sh`)
 * Update `RELEASE_*` and `IS_DEV_VERSION` in `horizons/constants.py`
   (enable static part, comment git part, update numbers if necessary) 
 * Tag the commit that is used for the release in git.
