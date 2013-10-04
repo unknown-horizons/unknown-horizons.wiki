@@ -1,7 +1,6 @@
 Feature freeze
 --------------
 * All severe bugs are fixed, testing period starts 
-* Announce string freeze for translators 
 * Find volunteers who will help with playtesting and packaging 
 * Spread news about the upcoming release, post on blog
 
