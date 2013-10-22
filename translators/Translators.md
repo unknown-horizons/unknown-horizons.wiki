@@ -11,7 +11,7 @@ Also check [[Scenario translation]] for a guide on how to see your tutorial tran
 
 ##### Requirements
 
-A web browser and an account at [the weblate server] (http://hosted.weblate.org/).
+A web browser and an account at [the weblate server] (http://hosted.weblate.org/), login via Github or Google account is also possible.
 
 ### Start a new translation
 
