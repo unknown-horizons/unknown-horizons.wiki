@@ -20,6 +20,12 @@ Edit the `drivers=` line in the config file (usually found in `/etc/openal`) and
   (a more convenient GUI-only version of this is planned but not implemented yet):
 `./server.py -h <your-ip> -p <any-port>` - now start UH as `unknown-horizons --mp-master=<server-ip:server-port>`
 
+## 2013.3
+#### [Windows 8] Clicking on "random maps" crashes
+Replace `horizons\gui\widgets\minimap.py` with this file: **[minimap.py] (https://raw.github.com/unknown-horizons/unknown-horizons/6471ad0cf/horizons/gui/widgets/minimap.py)**
+
+See the [report in our forums] (http://forum.unknown-horizons.org/viewtopic.php?t=7218&p=9033#p9033) for details.
+
 ## 2013.1a
 #### Clicking on the Singleplayer button crashes
 ```pytb
