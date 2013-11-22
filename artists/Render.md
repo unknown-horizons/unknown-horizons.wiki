@@ -1,8 +1,3 @@
-<del>
-Example reference at http://wiki.parpg.net/Rendering_setup
-and http://wiki.parpg.net/Graphics:Workflow
-</del>
-
 ## Set up infrastructure
 
 The simplest way to start with blender is to browse in [our gfx repository]
@@ -58,7 +53,7 @@ especially if you have a lot of objects else go to the step
 ## Rendering
 
 A sample blender file with standard settings can be found here: [default_scene_259.blend]
-(https://github.com/unknown-horizons/gfx/raw/master/orakeldel/default_scene_259.blend)
+(https://github.com/unknown-horizons/gfx/blob/master/orakeldel/default_scene_259-BLENDER-v259.blend)
 at orakeldel's gfx.
 It contains all important settings (light, camera, shadow) and a script
 to export the properly rendered files in UH's directory structure.
