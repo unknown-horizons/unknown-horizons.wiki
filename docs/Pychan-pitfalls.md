@@ -95,3 +95,6 @@ For some reason this is impossible for all widgets built from xml.
 
 As a workaround, make your new attributes be python properties and move the actually interesting code into its setter.
 That way it is called even after `__init__` does not know about the correct value yet.
+
+### Dynamic widgets are expanded
+If it looks like the images here #2218, but you need a static size, dimply set the min and max_size for the widget.
