@@ -48,8 +48,8 @@ We are still very happy to implement it however because usually having more cont
 [Download Blender]: http://www.blender.org/download/get-blender/
 
 [ticket #523]:  ../issues/523
-[ticket #630]:  ../issues/630
-[ticket #631]:  ../issues/631
+[ticket #1448]:  ../issues/1448
+[ticket #605]:  ../issues/605
 [ticket #858]:  ../issues/858
 [ticket #1084]: ../issues/1084
 [ticket #1733]: ../issues/1733
