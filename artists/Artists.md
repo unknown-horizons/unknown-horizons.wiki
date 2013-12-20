@@ -38,8 +38,8 @@ We are still very happy to implement it however because usually having more cont
 
   * Upgraded warehouses: [ticket #2022], [ticket #2024]
   * Animate fire of Main square and tents: [ticket #523]
-  * Brick facade for our church: [ticket #630]
-  * Brick facade for our lighthouse: [ticket #631]
+  * Add to the available fields: [ticket #1448]
+  * Create a winery (where wine is made): [ticket #605]
 
 ### Future
   * Scout unit: [ticket #1084]
