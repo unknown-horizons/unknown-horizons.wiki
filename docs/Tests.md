@@ -8,6 +8,7 @@ Before you can run the tests, the following python modules have to be installed:
 
 * nose (http://readthedocs.org/docs/nose/en/latest/)
 * mock (http://www.voidspace.org.uk/python/mock/)
+* greenlet (https://pypi.python.org/pypi/greenlet)
 
 We're using `nose` as test runner, but you have to use the `run_tests.py` script instead of `nosetests` that comes with nose. However run_tests.py exposes the same command line interface as nosetests, therefore both commands should behave the same.
 
