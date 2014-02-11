@@ -32,6 +32,22 @@ All of the following are short teasers describing an idea.
 
 ### UH ideas
 
+##### **[[ Scenario system    |Ideas-2014:Scenario-system            ]]**  
+Currently Unknown Horizons only provides a very basic scenario system
+without any editor integration and very few features.
+This results in no significant contributions being made on the scenario
+side of things, resulting in a lack of playable content.
+
+##### **[[ Combat extension   |Ideas-2014:Combat-extension           ]]**  
+The basic system for fighting (units & buildings, stances, cannons) is
+implemented, but it still needs further development and extension to offer
+interesting choices to players.
+
+This idea can take many directions, you will have to decide the concrete
+steps in accordance with the community and your mentor. Also, don't
+forget to play Unknown Horizons on your own to find out what you think
+our combat system is lacking most!
+
 ##### **[[ SP Client/Server   |Ideas-2014:Singleplayer-ClientServer  ]]**  
 Currently our singleplayer mode communicates events in a different way
 than the multiplayer mode. This leads to two problems:
@@ -52,22 +68,6 @@ absolutely love to see in-game.
 Can you extend the range of gameplay with new features, ideas and
 buildings in Unknown Horizons? Not the hardest task code-wise, but
 game design can be even harder to get right!
-
-##### **[[ Combat extension   |Ideas-2014:Combat-extension           ]]**  
-The basic system for fighting (units & buildings, stances, cannons) is
-implemented, but it still needs further development and extension to offer
-interesting choices to players.
-
-This idea can take many directions, you will have to decide the concrete
-steps in accordance with the community and your mentor. Also, don't
-forget to play Unknown Horizons on your own to find out what you think
-our combat system is lacking most!
-
-##### **[[ Scenario system    |Ideas-2014:Scenario-system            ]]**  
-Currently Unknown Horizons only provides a very basic scenario system
-without any editor integration and very few features.
-This results in no significant contributions being made on the scenario
-side of things, resulting in a lack of playable content.
 
 ### Your own idea!
 
