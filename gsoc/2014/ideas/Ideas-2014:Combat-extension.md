@@ -55,6 +55,7 @@ You are especially free to alter the following parts:
 
 ### Who looks after you
 
-Your mentors for this task will probably be: totycro
+Your mentors for this task will probably be: 
+  * Kilian]
 
 These devs might also help out if your mentors are not around right now: gscai, nihathrael, Kilian]
