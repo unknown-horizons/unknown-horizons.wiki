@@ -77,11 +77,6 @@ without any editor integration and very few features.
 This results in no significant contributions being made on the scenario
 side of things, resulting in a lack of playable content.
 
-
-### FIFE ideas
-
-##### None so far
-
 ### Your own idea!
 
 Of course those ideas are just proposals and you are encouraged to play around
