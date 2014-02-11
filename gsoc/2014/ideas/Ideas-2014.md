@@ -120,7 +120,7 @@ We will then try to find a solution together with you.
   * You spend your time on our [IRC](Getting-started#irc-activity) channel within your means when working on Unknown Horizons.
     This eases communication, makes brainstorming possible and boosts our overall productivity.
     Cf. [[Getting started#irc activity]]
-  * You attend each of our weekly meetings (**sunday, 17:00 UTC** in #unknown-horizons)
+  * You attend each of our weekly meetings (**time will be set at the beginning of GSoC** in #unknown-horizons)
     and present your work to all members of the dev team and interested players there.
     They will review it and provide corrections or new ideas where necessary.
   * Commit early, commit often.
