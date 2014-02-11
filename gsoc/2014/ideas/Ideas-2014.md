@@ -48,14 +48,6 @@ steps in accordance with the community and your mentor. Also, don't
 forget to play Unknown Horizons on your own to find out what you think
 our combat system is lacking most!
 
-##### **[[ SP Client/Server   |Ideas-2014:Singleplayer-ClientServer  ]]**  
-Currently our singleplayer mode communicates events in a different way
-than the multiplayer mode. This leads to two problems:
-* Multiplayer mode is quite untested during development and thus very unstable.
-* Both distinct parts have to be maintained.
-
-Do you feel like simulating a singleplayer session as a multiplayer game
-with a local server and a single human player? It won't be easy!
 
 ##### **[[ Gameplay & Content |Ideas-2014:Extend-Gameplay-and-Content]]**  
 We have a number of open areas where we would like to see the current
@@ -68,6 +60,16 @@ absolutely love to see in-game.
 Can you extend the range of gameplay with new features, ideas and
 buildings in Unknown Horizons? Not the hardest task code-wise, but
 game design can be even harder to get right!
+
+
+##### **[[ SP Client/Server   |Ideas-2014:Singleplayer-ClientServer  ]]**  
+Currently our singleplayer mode communicates events in a different way
+than the multiplayer mode. This leads to two problems:
+* Multiplayer mode is quite untested during development and thus very unstable.
+* Both distinct parts have to be maintained.
+
+Do you feel like simulating a singleplayer session as a multiplayer game
+with a local server and a single human player? It won't be easy!
 
 ### Your own idea!
 
