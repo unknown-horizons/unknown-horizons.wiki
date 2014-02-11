@@ -48,5 +48,4 @@ They are just meant to provide guidance if you are not sure where to start or wh
 
 Your mentors for this task will probably be one of:
 
-  * ChrisOelmueller
   * nihathrael
