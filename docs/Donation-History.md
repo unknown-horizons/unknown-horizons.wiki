@@ -25,7 +25,8 @@ Out | 2013-01-20 | Domain Expiry Fax (2 pages)           | EUR | -   1.30
 In  | 2013-01-31 | Donation via PayPal    (Fee: -  1.44) | USD |    58.56
 In  | 2013-06-19 | Donation via PayPal    (Fee: -  1.28) | USD |    18,72
 In  | 2013-12-01 | Donation via PayPal    (Fee: -  1.28) | USD |    18,72
-    | 2013-03-18 | **Current Balance**                   | EUR | +1.722,74€
+In  | 2014-02-17 | Donation via PayPal    (Fee: -  0.55) | USD |     4,45
+    | 2013-03-18 | **Current Balance**                   | EUR | +1.725,90€
 
 GSoC Stipends
 -------------
