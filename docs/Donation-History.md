@@ -26,7 +26,7 @@ In  | 2013-01-31 | Donation via PayPal    (Fee: -  1.44) | USD |    58.56
 In  | 2013-06-19 | Donation via PayPal    (Fee: -  1.28) | USD |    18,72
 In  | 2013-12-01 | Donation via PayPal    (Fee: -  1.28) | USD |    18,72
 In  | 2014-02-17 | Donation via PayPal    (Fee: -  0.55) | USD |     4,45
-In  | 2014-02-17 | Donation via PayPal    (Fee: -  0.42) | USD |     1,82
+In  | 2014-03-22 | Donation via PayPal    (Fee: -  0.42) | USD |     1,82
     | 2013-03-18 | **Current Balance**                   | EUR | +1.727,72€
 
 GSoC Stipends
