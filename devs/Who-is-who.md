@@ -9,15 +9,6 @@ A few tips in general:
 
 _**Do not be afraid to ask!**_ You can easily lose hours of highly worthwhile time if stuck somehow or heading in an odd direction. Asking questions is no sign of ignorance but of great integration into our team and acuteness of mind!
 
-
-### ChrisOelmueller 
-_UTC+2_
-* Summer of Code org admin: your person of contact for any question concerning organization, application and schedule.
-  If you have a problem with your mentor, you can be sure to have his ear and attention until everybody is happy again!
-* Formerly known as eoc
-* Translation maintainer
-* GUI coder
-
 ### christoph_debian 
 _UTC-8_
 * Also christop` at times
