@@ -1,3 +1,5 @@
+### Thanks for your helpfulness, we don't need money right now to improve the game. Please donate it to one of your other favourite open source projects 
+
 Donations we received and what we used the money for.
 Conversion fees are listed where applicable.
 
