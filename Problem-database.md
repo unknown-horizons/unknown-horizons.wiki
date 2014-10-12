@@ -181,6 +181,13 @@ If you saved the game during the tutorial, quit and then loaded it again the tut
 
 
 ## Problems with FIFE
+#### libboost_system.so.* cannot open shared object file
+    Failed to use FIFE from <module 'fife' 
+    from '/home/kili/Repositories/fifengine/engine/python/fife/__init__.pyc'>
+    libboost_system.so.1.55.0: cannot open shared object file: No such file or directory
+    Failed to find and/or load FIFE.
+Seems like you updated the boost library on your system. Simply rebuild fife. Run scons -c to clean up the build directory and run scons to build fife again.
+
 #### Required lib SDL_ttf not found!
 * Check out [#865](../issues/865) including comments for the latest information
 
