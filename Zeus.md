@@ -79,6 +79,13 @@ Base happiness of -60 or worse for aristocrats means you'd have to provide the r
 90 happiness just to reach the current lower happiness limit of `30.0` for inhabitants to stop fleeing
 their homes in disgust. You could say base happiness progression models rising inhabitant expectations :)
 
+Still to address:
+- taxes (influence on happiness, tax interval)
+- notion of **requiring** certain resources (model by using numbers, what happens in higher tiers)
+- service providers (huge issue in testing e.g. lighthouse, migrate back to old passive model or extend community hack?)
+- number proportions for max storage/amount consumed/fetch cycle/player warning/being in want
+- meta resource idea (how to translate to new system, introduce new resource types?)
+
 Practical results
 ----
 Playtesting a prototype of the suggested system, a working translation table should probably convert one unit of resources to 900 micro-units (as opposed to the 1000 mentioned above). This is because most current production lines use a base duration of 90 seconds, and all others use multiples of that (complete list of values in use right now: 60, 75, 90, 180). A mapping of 900:1 can easily retain all current properties and rescale to a 1-second workflow with only some minor rounding trouble, and will be used in the following. If we were to implement the proposed system, I'd suggest using a table of 1800:1 to get rid of the rounding issues as well (would want to keep the happiness integer between 0 and 100), but for conversion clarity and because I started with that in my preliminary prototype, I'll use 900 and some `.5` in this document. Sorry :-)
