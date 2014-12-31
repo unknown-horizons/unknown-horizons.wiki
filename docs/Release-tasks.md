@@ -45,6 +45,7 @@ Packaging state
 * Upload the tested release packages at sourceforge 
 * Make sure that the releases at sourceforge are properly tagged as
   standard packages for the different supported platforms
+* Update the version number of the Update-Server (nihathrael)
 
 Spread the word
 ---------------
