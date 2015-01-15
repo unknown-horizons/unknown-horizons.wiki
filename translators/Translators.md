@@ -29,7 +29,7 @@ Now choose the group of strings you want to work on, listed under the headline *
 ### Using plain po files
 
 Instead of working with weblate you can also edit the plain po files.
-Check the [documentation] (http://docs.weblate.org/en/latest/usage.html#export-and-import) again for an explanation.
+Check the [documentation] (http://weblate.readthedocs.org/en/latest/user/translating.html#export-and-import) again for an explanation.
 
 ### additional documentation
 
