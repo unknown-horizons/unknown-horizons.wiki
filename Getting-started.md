@@ -34,6 +34,10 @@ This eases the communication, makes brainstorming possible and boosts our overal
 ## Forums
 If you're not a developer or want to discuss aspects that are not strictly development related, our [forums](http://forum.unknown-horizons.org/) are a good place to post. 
 
+## Mailing Lists
+http://lists.unknown-horizons.org/cgi-bin/mailman/listinfo
+Please use the uh-dev Mailing List
+
 # Getting involved
 You'd like to get involved by actively contributing to the development? Well, that's an awesome idea! :-)
 
