@@ -2,4 +2,4 @@
 - [[Tests]]
 - What to do: [[Segfaults]]
 - System administration
-- [[Design-Document]]
+- [[Design Document]]
