@@ -1,5 +1,5 @@
 **[[Home]]** > [[Documentation]] >
-* [Design Document] (TODO)
+* [Design Document]
 * [Read the Docs]
 * [[Scenarios]]
 * [[Packagers]]
