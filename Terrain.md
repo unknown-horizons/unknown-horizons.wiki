@@ -1,0 +1,4 @@
+Island Concept
+Climate
+Fertility
+Resource deposits
