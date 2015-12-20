@@ -1,0 +1,1 @@
+http://wiki.unknown-horizons.org/w/Climate
