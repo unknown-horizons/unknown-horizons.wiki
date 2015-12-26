@@ -43,4 +43,4 @@ but these are not hard rules.
   * real mansions with 3 floors, garden and applications
   * marble!
 
-## An overview of all UH buildings is available here: http://unknown-horizons.readthedocs.org/en/latest/buildings.html
+An overview of all UH buildings is available here: http://unknown-horizons.readthedocs.org/en/latest/buildings.html
