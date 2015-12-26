@@ -45,4 +45,4 @@ but these are not hard rules.
 
 
 ***
-An overview of all UH buildings is available here: http://unknown-horizons.readthedocs.org/en/latest/buildings.html
+An overview of all current UH buildings is available here: http://unknown-horizons.readthedocs.org/en/latest/buildings.html
