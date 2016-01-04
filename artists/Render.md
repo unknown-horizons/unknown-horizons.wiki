@@ -48,6 +48,8 @@ especially if you have a lot of objects else go to the step
  -----------|----------------------------
  `ctrl`+`J` | join objects
  `ctrl`+`L` | select an mesh in edit mode
+ `shift`+`D`| add duplicate
+ `alt`+`D`  | add linked duplicate
  ...        |
 
 ## Rendering
