@@ -38,7 +38,7 @@ We are still very happy to implement it however because usually having more cont
 
   * Animate fire of Main square and tents: [ticket #523]
   * Cannon foundry [ticket #2339](https://github.com/unknown-horizons/unknown-horizons/issues/2339)  
-  * Variations of inhabitants housings [ticket #1468]
+  * Variations of inhabitants housings [ticket #1468](https://github.com/unknown-horizons/unknown-horizons/issues/1468)
 
 ### Future
   * Scout unit: [ticket #1084]
