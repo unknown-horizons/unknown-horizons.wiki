@@ -11,3 +11,5 @@ Island is removed from worls by script.
 
 # Phasing
 The island concept is fundamental and has to appear in the first milestone.
+
+[[Category:Terrain]]
