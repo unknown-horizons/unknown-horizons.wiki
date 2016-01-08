@@ -32,3 +32,74 @@
 *[[Campaign overview|Overview]]
 *[[Tutorial]]
 </div>
+
+<div style="background-color: #efe; padding: 1em; border: 1px dotted #6b6; margin: 0.5em; float:left; width: 88%;">
+; Lists of available buildings
+* [[Building ideas]]
+; Details
+*[[Shops|Shops, Stores]]
+*[[Farms and plantations]]
+*[[Fisher|Fishermen/Fishing Port]]
+*[[Market_place|Market place]]
+*[[Storages]]
+*[[Lookout]]
+*[[Signal fire]]
+; Combat/Battle
+*[[Combat]]
+*[[Health System]]
+; [[Units]] 
+*[[Building units]]
+*[[Navigating units]]
+*[[Speed of units]]
+*[[Grouping of units]]
+*[[List of units]]
+*[[Fighting units]]
+; Details
+*[[Animals]]
+*[[Peoples]]
+*[[Buildings]]
+; [[Diplomacy]] 
+; [[Artificial intelligence]]
+*[[Ships]]
+**[[Trade ships]]
+**[[Free traders]]
+**[[Pirates]]
+; Development of buildings (and units)
+*[[Automatic building development]]
+*[[Manual building updates]]
+*[[List of building updates]]
+</div>
+
+<div style="background-color: #efe; padding: 1em; border: 1px dotted #6b6; margin: 0.5em; float:left; width: 88%;"> 
+; Buildings, Settlement
+*[[Founding settlements]]
+*[[Extending settlements]]
+; Buildsystem 
+*[[Building streets]]
+*[[Building walls]]
+*[[Building houses]]
+*[[Autotear rules]]
+;[[Tiers|Tiers]]
+*[[Tiers/1|First tier - Sailors]]
+*[[Tiers/2|Second tier - Pioneers]]
+*[[Tiers/3|Third tier - Settlers]]
+*[[Tiers/4|Fourth tier - Citizens]]
+*[[Tiers/5|Fifth tier - Merchants]]
+*[[Tiers/6|Sixth tier - Aristocrats]]
+; Economy
+*[[Running costs]]
+*[[Decommissioning]]
+*[[Working resources]]
+*[[Purifying resources]]
+; Fulfilling citizens' needs
+*[[Settler happiness]]
+*[[Settler taxing]]
+*[[Supply citizens with resources]]
+*[[Supply citizens with services]]
+*[[Supply buildings with goods]]
+;[[Balance]]
+; Animations 
+; Audio 
+*[[Voices|Voices]]
+*[[Sounds|Sounds]]
+</div>
