@@ -1,10 +1,10 @@
-{{Part of design document}}
 ==Proposal==
+
 ===Summary===
 Each climate should look different and offer different conditions for resources - especially different [[fertility]]. Here we can collect ideas about what to implement for each of those climates graphically (including specific ambient sound effects). For fertility proposals a complete list of possible cultivation would be needed.
 
 Climates might be: (''looked up the terms'')
-{| style="text-align:center {{prettytable}}
+{| {{prettytable open}}
 |- {{highlight header}}
 !climate 
 !vegetation
@@ -142,3 +142,5 @@ As far as ambience sounds are used they might differ from climate to climate.
 
 ==Phasing==
 One climate zone has to appear in the first milestone.
+
+[[Category:Terrain]]
