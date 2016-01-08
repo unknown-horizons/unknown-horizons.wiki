@@ -34,3 +34,5 @@ None.
 
 ==Phasing==
 *Fertility should be implemented in the first milestone.
+
+[[Category:Terrain]]
