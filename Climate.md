@@ -16,3 +16,6 @@ subpolar region        |small white conifers   |seals/artic foxes/polar bear|-  
 "-" denotes laziness or lack of ideas, not a missing implementation.
 
 ## Overview
+
+[A]               |Climate Peoples|Look&Feel|Resources
+------------------|---------------|---------|------------------
