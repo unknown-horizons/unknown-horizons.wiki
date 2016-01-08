@@ -1,0 +1,19 @@
+==Proposal==
+
+===Summary===
+Zooming the ingame map is a feature to provide a better overview for players in certain situations. There should be different degrees of zooming - how much exactly is hard to say for now. Maybe 100%, 75%, 50%, 25% or even some degrees in between.
+
+===Implementation related notes===
+Zoom is already part of FIFE. The feature provides the possibility to zoom in and out as much as you want. 
+
+Unknown Horizons will not need the full feature, because it is not expected to zoom in from default view, but only out and in back again to default view. The original size of the gfx should be the maximum zoom level.
+
+Obviously the level less zoom feature comes with the major flaw of required performance. It might be of help to limit zoom to certain degrees to avoid continous resizing of images.
+
+===Workings===
+Pressing the according button(s) on the ingame GUI, using a hotkey or the mouse scrolling wheel will activate this feature.
+
+==Phasing==
+This feature is already implemented.
+
+[[Category:Map navigation]]
