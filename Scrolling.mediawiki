@@ -1,4 +1,3 @@
-{{implemented}}
 ==Proposal==
 ===Summary===
 {{Note|This is one of the most common and well known features a game could have. That's why I forbear writing a detailed description of something everybody knows. Maybe "scrolling" the game map via mini map is also related to this scrolling feature but I personally can't see any relation there...|--dauerflucher 00:14, 22 October 2007 (CEST)}}
