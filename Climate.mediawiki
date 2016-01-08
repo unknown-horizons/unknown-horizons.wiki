@@ -1,0 +1,144 @@
+{{Part of design document}}
+==Proposal==
+===Summary===
+Each climate should look different and offer different conditions for resources - especially different [[fertility]]. Here we can collect ideas about what to implement for each of those climates graphically (including specific ambient sound effects). For fertility proposals a complete list of possible cultivation would be needed.
+
+Climates might be: (''looked up the terms'')
+{| style="text-align:center {{prettytable}}
+|- {{highlight header}}
+!climate 
+!vegetation
+!animals
+!ambient GFX
+!ambient SFX
+!fertility
+
+|-
+|temperate zone 
+|{{check}}
+|{{check}}
+|mushrooms
+|{{nocheck}}
+|-
+|subtropes /<br />mediterranean
+|pines, acacias, shrubs
+|giraffes, elephants <!-- uhm. -->
+|{{nocheck}}
+|{{nocheck}}
+|-
+|tropes 
+|{{nocheck}}
+|monkeys, snakes
+|ferns, orchids, butterflies
+|{{nocheck}}
+|-
+|desert
+|cactuses, briars
+|camels
+|{{nocheck}}
+|{{nocheck}}
+|-
+|tundra
+|conifers, berrie shrubs
+|mooses/reindeers, caribous
+|{{nocheck}}
+|{{nocheck}}
+|-
+|subpolar region
+|small white conifers
+|seals [http://upload.wikimedia.org/wikipedia/commons/d/de/Noaa-walrus30.jpg] <br>
+<s>penguins</s> they living only on the southern hemisphere <br>
+artic foxes <br>
+polar bear
+|{{nocheck}}
+|{{nocheck}}
+|}{{nocheck}} denotes laziness or lack of ideas, '''not''' a missing implementation.
+
+==Overview==
+
+{| {{prettytable open}}
+|- {{highlight header}}
+!{{ref|a|[A]}}
+!Climate <br /> ''Peoples''
+!Look&Feel
+!Resources
+
+|-
+|align="center"|
+===P===
+{{clim|P}}
+|subpolar region <br /> ''[[Peoples#Inuit|Inuit]]''
+|snowy and icy, some mountains, <br /> shingly ground, small scrubs, {{span:red|no trees}}, <br /> icebergs and floes in the water <br /> ''(treated as unpassable for units)''
+|stones, '''marble''' (?)<br /> coal <br /> fish, '''whales''' <br />{{span:red|no wood}}, {{span:red|no crops}}
+
+|-
+|align="center"|
+===N===
+{{clim|N}}
+|tundra <br /> ''[[Peoples#Nomads|Nomads]]'' [http://en.wikipedia.org/wiki/Evenks]
+|rugged ground and shore, snowy mountains, <br /> vast number of conifers, <br />  steppe grass of poor growth <br /> several lakes
+|wood<br /> clay, coal, ores<br />honey<br />fish
+
+|-
+|align="center"|
+===T===
+{{clim|T}}
+|temperate zone, mediterranean, subtropes <br /> ''[[Peoples#Gypsies|Gypsies]], [[Peoples#American_Indian|American Indian]]''
+|''done already''
+|nearly all crops, fish<br /> clay, iron ore, salt (?) 
+
+|-
+|align="center"|
+===J===
+{{clim|J}}
+|tropes <br /> ''[[Peoples#Aztecs|Aztecs]]''
+|Mostly Jungle,  <br /> lakes and hills here and there, <br /> 
+|wood <br /> gold ore <br /> tobacco, spices <br /> 
+
+|- 
+|align="center"|
+===D===
+{{clim|D}}
+|desert <br /> ''[[Peoples#Desert_Nomads|Desert Nomads]]''
+|Sandy soil, brownstone pillars, sand drifts, <br /> cliffs and canyons, {{span:red|no hills}}, <br /> water is scarce
+| <br /> gold ore (where?), raw diamonds (where?)<br /> 
+<br /> 
+|}
+Climates listed from North to South. Bold resources are unique to this particular region. {{span:red|Red highlighted}} resources or tiles are, in contrast to other regions, '''not''' found there.
+
+{{footnote|a| [A]}} Abbreviation which may be used in DD or comments/specifications (always with backlink).
+
+
+
+===Implementation related notes===
+*Resource deposits have to be spread over the island tiles depending on the availability within the climate
+*Fertility has to be set for each climate
+
+Basically all climates contain the same parameters, but with different values.
+
+Depending on the way the map editor generates a game map - respectively depending on how the map editor generates the islands - there are two ways climates can be set upon a map:
+
+:# The climates are set up for islands. Means every island has its own climate.
+:# The climates are set up in dynamically generated tile spaces. An island could have more than one climate zones with only graphical transitions from one zone to another.
+
+* Script places climate zones into world.
+* Depending on available climates other scripts have to consider quantity and typ of other things they place into world.
+
+===Mechanics===
+Before the map is generated the gamer might get the option to decide which climates are used for map generation and which are ignored.
+
+===Graphical content===
+Image sets for each climate containing images for:
+*ground tiles
+*vegetation
+*animals
+*resource deposits (?) (woods are covered by vegetation)
+*people
+*perhaps units (only partially)
+*perhaps buildings (only partially)
+
+===Audio content===
+As far as ambience sounds are used they might differ from climate to climate.
+
+==Phasing==
+One climate zone has to appear in the first milestone.
