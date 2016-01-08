@@ -18,9 +18,7 @@ Important '''resources are not necessarily the same on every island/settlement''
 **The selection widget should be consistent with other resource selections in the game (e.g. buysell tab and trade routes).
 
 
-<gallery widths="320" heights="240" perrow="3">
-Image:Resource bar.png
-</gallery>
+[[http://wiki.unknown-horizons.org/images/1/19/Resource_bar.png]]
 
 <!--== Old Proposal==
 
