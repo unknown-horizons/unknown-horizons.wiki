@@ -32,5 +32,3 @@
 *[[Campaign overview|Overview]]
 *[[Tutorial]]
 </div>
-__NOEDITSECTION__
-__NOTOC__
