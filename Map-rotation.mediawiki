@@ -18,5 +18,3 @@ Each image which can be rotated has to exist in all four directions except unit 
 
 ===General===
 This feature is already implemented.
-
-[[Category:Map navigation]]
