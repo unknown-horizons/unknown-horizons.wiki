@@ -1,0 +1,22 @@
+==Proposal==
+===Summary===
+The map can be rotated in four directions: North, east, south and west. The default rotation at the beginning of a game is north.
+
+===Implementation related notes===
+Map rotation is part of FIFE.
+
+===Workings===
+Press the according button with mouse click and the map rotates in a certain direction.
+
+===Graphical content===
+Each image which can be rotated has to exist in all four directions except unit animations which will have eight directions.
+
+===Use Cases===
+*The user cannot see a path behind a building
+
+===Phasing===
+
+===General===
+This feature is already implemented.
+
+[[Category:Map navigation]]
