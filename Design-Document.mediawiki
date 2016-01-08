@@ -1,0 +1,36 @@
+<div style="background-color: #efe; padding: 1em; border: 1px dotted #6b6; margin: 0.5em; float:left; width: 88%;">
+; Terrain 
+*[[Island Concept]]
+*[[Climate]]
+*[[Fertility]]
+*[[Resource deposits]]
+; Ingame GUI
+*[[HUD|Head-up-Display for Resources]]
+; Map navigation 
+*[[Map rotation|Rotating the view]]
+*[[Minimap]]
+*[[Zoom]]
+*[[Scrolling]]
+; Menus 
+*[[Start menu interface]]
+*[[Build menu]]
+*[[Tear menu]]
+*[[Buildings menu]]
+*[[Trade Tab]]
+; Onscreen features 
+*[[Fog of war]]
+*[[Settlement range]]
+*[[The Wheel|"The Wheel"]]
+*[[Message System]]
+*[[Player Statistics (for Multiplayer)]]
+; [[FeatureSpecs|Specification of new Features]] 
+; [[Saving and loading|Save/Load game]]
+; Multiplayer 
+*[[Multiplayer overview|Overview]]
+*[[Maps distribution|Sharing maps]]
+; Campaign 
+*[[Campaign overview|Overview]]
+*[[Tutorial]]
+</div>
+__NOEDITSECTION__
+__NOTOC__
