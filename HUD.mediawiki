@@ -52,3 +52,5 @@ The resource bar is already implemented but it misses some necessary functions:
 * Could be work like abstract data type with enum or we store the position of each resource in a database
 
 ===Mockup===-->
+
+[[Category:GUI]]
