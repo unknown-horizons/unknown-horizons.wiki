@@ -1,0 +1,44 @@
+{{Game design only}}
+=Second [[Tiers|Tier]] - Pioneers=
+== Motto ==
+The settlers can already survive - now make their life a bit more pleasant
+
+== Detailed Description ==
+Since the settlers have survived the first few weeks in their cotton tents, they now start to build homes and other buildings made from wood.
+Now textiles are available. This makes them payer higher taxes, which enables a bit more complex production changes, e.g. farms instead of fishermen/hunters or the clay pit.
+Out of this clay bricks will be produced which make buildings "better" in a lot of ways.
+The settlers will want to live in buildings made of bricks too, so this is required for leveling up to tier 3.
+
+== Requirements to level up ==
+*'''Buildings''': village school
+*'''Goods''': Cloth, alcohol, 2+ different kinds of food
+*'''Happiness''': ≥ 70
+*'''Inhabitants''': i
+*'''Upgrade Material''': 2 tons of wood, 1 ton each of: bricks, tools and clay
+*'''Settlement Size''': s inhabitants
+
+== List of buildings ==
+
+* '''Economy'''
+** Farm
+*** Potatoe field
+*** Pasture with sheep
+** Weaver 
+** Clay Pit
+** Brickyard
+** Boat Builder
+** Upgraded lumberjack
+
+* '''Residential'''
+** Upgraded housing
+
+* '''Infrastructure'''
+** Wooden Storage
+
+* '''Military'''
+** Wooden wall
+** Wooden tower
+
+Maybe collectors/carrier could use wheelbarrows -> quicker transportation
+
+[[Category:Tiers]]
