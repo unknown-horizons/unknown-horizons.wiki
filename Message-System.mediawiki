@@ -1,0 +1,27 @@
+==Captains Logbook Widget==
+
+<gallery widths="320" heights="240" perrow="3">
+File:Uh_msg_mockup.png | Current layout
+</gallery>
+
+===Currently Implemented===
+* The logbook opens on each new arriving message.
+* Each single page represents a single message. That could mean the right page is empty e.g on the first log entry.
+* With the pistol buttons on the lower left you can switch through old messages.
+* The X Symbol closes the book and the game continues.
+* On closing the book the first time each new content section is added, a notification message appears summarizing your next objective.
+* Displaying images (as new line)
+
+* (removed again after implementing) As long as the book is open, the game is paused.
+
+===Need to be Implemented===
+* Bold / italics font
+
+==Ingame Chat Widget==
+
+===Currently Implemented===
+* It's only possible to chat with players in the same game ''(what would we want to change about this?)''
+* All incoming messages are displayed for a specific time (some seconds) and disappear after that, if the widget isn't in focus.
+* answering via hotkey (c)
+
+[[Category:Onscreen Features]]
