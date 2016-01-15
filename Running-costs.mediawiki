@@ -1,0 +1,25 @@
+{{Part of design document}}
+
+== Proposal ==
+=== Summary ===
+Every building and unit has individual running costs in resources (gold). Those costs have to be paid in regular intervals (e.g. like every 10 minutes). As soon as the object is demolished or destroyed those costs are deleted.
+A company building lacking according resources for production or a unit standing around with no orders (what units will do most if the playing time) will still need the full runnning costs as an object in action.
+
+The only way to decrease running costs is to decomission the building or unit.
+
+=== Implementation related note ===
+None so far.
+
+=== Workings ===
+The costs are deducted automatically.
+
+<!--
+=== Graphical content ===
+=== Audio content ===
+-->
+
+=== Phasing ===
+==== General ====
+Running costs might be part of first milestone.
+
+[[Category:Economy]]
