@@ -1,0 +1,71 @@
+== brainstorm ==
+* its an own widget
+* only used in multiplayer games
+* displayed in the left upper corner
+* should show statistics of the players
+** gold
+** inhabitants
+** islands (shows on how much different isles the player have a branch office)
+** balance
+
+
+=== Mockup ===
+ ____________________________________________________________________________________
+ |Team:      Player:       Gold:      Inhabitants:      Islands:      Balance:      |
+ |                                                                                  | 
+ |  1         <span style="color:orange">max</span>            15678         80              1            <span style="color:green">+  15</span>       | 
+ |  1         <span style="color:red">hans wurst</span>     56889        150              2            <span style="color:red">-  12</span>       | 
+ |  1         <span style="color:green">fleischwolf</span>     5895         37              1            <span style="color:green">+   5</span>       |
+ |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - | 
+ |  2         <span style="color:grey">loser</span>         100874       1349              5            <span style="color:green">+ 134</span>       | 
+ |  2         <span style="color:blue">loser13</span>        30978        103              3            <span style="color:green">+  67</span>       |
+ |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - | 
+ |  3         <span style="color:yellow">buddy</span>          36479         56              1            <span style="color:green">+  32</span>       | 
+ |  3         <span style="color:black">paddy</span>          12445         42              1            <span style="color:green">+  34</span>       | 
+ |  3         <span style="color:brown">saddy</span>           2199         28              1            <span style="color:red">-  17</span>       | 
+ ____________________________________________________________________________________
+
+=== (internal) sort example ===
+
+* sort
+** maybe define some rules to position a player in a list of 1 too 8, like this:
+*** position smaller = better
+*** set position for every value
+*** summarize all positions of all values by a user
+*** sort the players smaller sum = smaller position
+** or only sort by every value, click on the value and it will be sorted from lowest to highest (top to bottom), by this value, a second click = highest too slowest
+
+internal idea:
+ _________________________________________________________________________________________
+ |Team:  Player:       Gold:     Inhabitants:    Islands:    Balance:    Sum:   Position:|
+ |                                                                                       | 
+ |  1     <span style="color:orange">max</span>            5           4              4            5         18       5    | 
+ |  1     <span style="color:red">hans wurst</span>     2           2              3            8         15       3    | 
+ |  1     <span style="color:green">fleischwolf</span>    7           7              4            6         24       7    |
+ |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -| 
+ |  2     <span style="color:grey">loser</span>          1           1              1            1         4        1    | 
+ |  2     <span style="color:blue">loser13</span>        4           3              2            2         11       2    |
+ |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -| 
+ |  3     <span style="color:yellow">buddy</span>          3           5              4            4         16       4    | 
+ |  3     <span style="color:black">paddy</span>          6           6              4            3         19       6    | 
+ |  3     <span style="color:brown">saddy</span>          8           8              4            7         27       8    | 
+ _________________________________________________________________________________________
+
+what the user should see:
+
+ _________________________________________________________________________________________
+ |Team:      Player:       Gold:      Inhabitants:    Islands:    Balance:     Position: |
+ |                                                                                       |       
+ |  2         <span style="color:grey">loser</span>         100874       1349            5         <span style="color:green">+ 134</span>          1      | 
+ |  2         <span style="color:blue">loser13</span>        30978        103            3         <span style="color:green">+  67</span>          2      |
+ |  1         <span style="color:red">hans wurst</span>     56889        150            2         <span style="color:red">-  12</span>          3      | 
+ |  3         <span style="color:yellow">buddy</span>          36479         56            1         <span style="color:green">+  32</span>          4      |
+ |  1         <span style="color:orange">max</span>            15678         80            1         <span style="color:green">+  15</span>          5      | 
+ |  3         <span style="color:black">paddy</span>          12445         42            1         <span style="color:green">+  34</span>          6      |
+ |  1         <span style="color:green">fleischwolf</span>     5895         37            1         <span style="color:green">+   5</span>          7      | 
+ |  3         <span style="color:brown">saddy</span>           2199         28            1         <span style="color:red">-  17</span>          8      | 
+ _________________________________________________________________________________________
+
+[[Category:Onscreen Features]]
+
+[[Category:where]]
