@@ -1,0 +1,24 @@
+{{implemented}}
+== Proposal ==
+=== Summary ===
+Jobs:
+#The signal fire increase the radius of what the player can see. The radius is bigger then this one of the lookout.
+#It will be allure the free trader, every time the free trader ships into the radius of the signal fire, it will be drive to the nearest branch office.
+
+=== Implementation related notes ===
+Increase the radius, means the black and the fog of war will be hidden.
+to 3. that means it changes the behaviour of the free trader. Normally he will ship randomly to the branch office, but now every time he gets randomly in the radius of the signal fire, he ships to the nearest branch office, but only if also the branch office is the radius of the signal fire. If the trader will sell or buy something that will be stay randomly, but the chance that the trader trades will be become bigger.
+
+<!-- === Workings === -->
+
+=== Graphics ===
+Are ready :)
+=== Sounds ===
+== Phasing ==
+=== Details ===
+The signal fire has no inhabitant.
+
+=== General ===
+Available in the first grade.
+
+[[Category:Buildings]]
