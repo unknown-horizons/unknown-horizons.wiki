@@ -1,0 +1,15 @@
+{{Part of design document}}
+=== List of data in production buildings, that can change on upgrade ===
+This list should contain anything, you'd like to buy as an upgrade. This also means negative effects of upgrades, such as an increase in a buildings running costs.
+==== concerning acctual production (line)====
+These values are specific to a production line:
+* production time
+* production amount
+
+==== concerning building ====
+* running costs
+* add a collector
+* more storage space
+* building costs
+
+[[Category:Buildings]]
