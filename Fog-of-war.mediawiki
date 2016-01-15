@@ -17,4 +17,3 @@ Fog of War:
 What you can see depends on the 'collector'-radius of your buildings and units.
 
 [[Category:Onscreen Features]]
-[[Category:Outdated]]
