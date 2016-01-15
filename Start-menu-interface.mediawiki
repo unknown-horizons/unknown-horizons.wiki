@@ -1,0 +1,60 @@
+==Proposal==
+===Summary===
+The start menu interface consists of several graphical elements:
+*screen background
+*menu background
+*button backgrounds
+*button icons
+*window decoration
+*window button icons
+*text
+
+The current concept of composition can be seen below (graphical content).
+
+Additionally, the interface uses windows to display content of the different menu items. Windows are moveable.
+
+On mouse.hover the menu icons should display differently to make clear they are interactive menu elements. 
+The menu item name is only displayed when the cursor touches the menu item. 
+
+Menu items (in braces are suggestions for later development):
+*Start game
+*Quit game
+*Settings
+*Credits
+*(License)
+*(Load game)
+*(Map editor)
+
+===Implementation related notes===
+''GUICHAN'' - shipped with FIFE - should provide all or at least most of the recommended functions to realise a pretty start menu.
+
+===Workings===
+The player can navigate the menu and widows via mouse control.
+
+===Graphical content===
+The current concept in preview:
+
+[[Image:Oa startmenu preview.png|200px]]
+
+
+The current visualisation:
+
+*screen background: ''plain black''
+*menu background: ''steering wheel'' [[Image:Oa startmenu wheel.png|48px]]
+*button background:'' black circle (alpha 50%) with plain black outline'' [[Image:Oa startmenu buttonbg.png|48px]]
+*button icons:
+**Start game: ''compass'' [[Image:Oa startmenu compass.png]]
+**Settings: ''gears'' [[Image:Oa startmenu gears.png]]
+**Credits: ''log'' [[Image:Oa startmenu log.png]]
+**Quit game: ''door'' [[Image:Oa startmenu door.png]]
+*text: ''plain white sans-serif''
+
+'''Currently there are grayscale icons for menu items for hover effects.'''
+
+===Audio content===
+There could be sounds for activating buttons and for ambient music.
+
+==Phasing==
+A basic main/start menu could be part of milestone 1.
+
+[[Category:Menus]]
