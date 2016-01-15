@@ -1,0 +1,67 @@
+{{Part of design document}}
+
+This page covers the general idea of units
+= basis unit overview tab =
+      _____________________
+     |     $UnitName  $grNr|
+     | _________________   |
+     | | I              |  |  
+     | |    M           |  | 
+     | |       A        |  | 
+     | |          G     |  |
+     | |             E  |  |
+     | |________________|  |
+     | Health: <span style="color:green">××××××</span><span style="color:red">××××</span>  |                 
+     |         60 / 100 hp |
+     | _________________   |
+     | |  Space for     |  |  
+     | |  unitrelated   |  | 
+     | |  buttons/infos |  |
+     | |________________|  | 
+     |_____________________|
+
+= fighting unit overview tab =
+      _____________________
+     |     $UnitName  $grNr|
+     | _________________   |
+     | | I              |  |  
+     | |    M           |  | 
+     | |       A        |  | 
+     | |          G     |  |
+     | |             E  |  |
+     | |________________|  |
+     | Health: <span style="color:green">××××××</span><span style="color:red">××××</span>  |                 
+     |         60 / 100 hp |
+     | _________________   |
+     | |Speed: 10 mil/h |  |  
+     | |Canons: 4 pieces|  | 
+     | |________________|  |
+     |                     |
+     | Stances:            |
+     | |X|  |X|  |X|  |X|  |
+     |_____________________|
+
+= fighting unit overview tab, another idea =
+      _____________________
+     |     $UnitName  $grNr|
+     | _________________   |
+     | | I              |  |  
+     | |    M           |  | 
+     | |       A        |  | 
+     | |          G     |  |
+     | |             E  |  |
+     | |________________|  |
+     | Health: <span style="color:green">××××××</span><span style="color:red">××××</span>  |                 
+     |         60 / 100 hp |
+     | Infos:              |
+     | _________________   |
+     | |Speed: 10 mil/h |  |  
+     | |Canons: 4 pieces|  | 
+     | |________________|  |
+     |                     |
+     | Stances:            | 
+     | |X|  |X|  |X|  |X|  |
+     |                     |
+     | Special actions:    |
+     | O    O     O    O   | <- Buttons e.g. routeconfig
+     |_____________________|
