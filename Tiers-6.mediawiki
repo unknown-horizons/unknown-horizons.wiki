@@ -1,0 +1,21 @@
+{{Game design only}}
+= Sixth [[Tiers|Tier]] - Aristocrats =
+== Motto ==
+You will fall into despair trying to keep us alive. Final tier.
+== Detailed Description ==
+Construction material theme is marble, finally. This does not mean that all buildings should look white and have no texture - it just adds bright elements and a representation factor. Try to have it look nice!
+
+Roads look like avenues now.
+
+There are only desired goods in the last tier obviously, but you still need to supply as many of them as you can. Your aristocrats are very selective about their way of living and will not dare to simply leave where they don't get served well.
+
+Upgrades:  
+*deep salt/gold/silver/gem mine, extended marble pit, 
+*custom tailor, printery, big charcoal burning, 
+*hotel, pharos, cathedral, university,
+*citadel 
+
+== That's it ==
+*'''Desired''' (overview): (apothecary/doctor)<sub>1</sub>, (candles/lamp oil)<sub>1</sub>, shoes, coffee, perfume, representation, garments, horses, almond milk, culture
+
+[[Category:Tiers]]
