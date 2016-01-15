@@ -1,0 +1,18 @@
+==Proposal==
+=== Summary===
+This menu exists for every building, it shows the play all important information about the building. There are 6 different tabs available, they are defined  
+
+*Overview (These tab has the function, to show the player very fast all important information)
+*Lager (This is the overview of all goods are stored in this building, at the moment)
+*Production (Build/repair/produce; At this place it possible to make assignment)
+*Variable
+*Variable
+*Variable
+
+The variable tabs should be identically by groups of buildings, which using these tabs.Like military buildings, the 4. tab could be named armery.
+
+===Implementation related notes===
+===Graphics===
+Every tab has his own small graphic.
+
+[[Category:Menus]]
