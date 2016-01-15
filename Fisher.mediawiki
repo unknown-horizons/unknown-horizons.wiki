@@ -1,0 +1,117 @@
+{{Part of design document}} <br>
+=== Proposal ===
+==== Summary ====
+Although this article is published under Buildings' Details it is linked to the Units category and the Resource Deposits article as well because in opposite to the known way of how Fishers are handled in the Anno series they are meant to be handled differently in Unknown Horizons. This is a special case.
+
+Instead of having one buildings for a fisherman through all the tier the kinds of buildings will be split into two types: The fishermen housings (in early tiers) and the fishing port (in later tiers). The behavior of both types will be the same. (A whaler station might get number three.)
+
+As the fishing port already explains in words the different types are not meant to be just companies with a certain reach but a mix from those and a harbors (like the branch office). Therefor they will not have fishing vessels as part of the company (like stock farms) but real units which need to be build in a dock.Those units can deliver their goods (food (fish and whale meat) and fish oil (from whales)) from the certain deposits (fishing grounds and whaling grounds) to a port while can be navigated like other sea vessels. The deposits will therefor be a mix of a common deposit and also a port. So the fishing vessels can select those deposits as destinations to set routes between the fishermen/fishing ports and the deposits itself to automatically deliver their goods. 
+Alternatively oder additionally, the units might get the functions to set fishing routes automatically by just activating the fishing behaviour and let them search for their nearest according deposit.
+
+==== Implementation related note ====
+*'''Fishermen/Fishing port''' - Handled like ports only certain vessels can dock and unload resources which are delivered to the next branch office, storage or marketplace normally. Depending on how the fishing vessels handle the harvested resources (see below) they can wether be just ports or additionally companies which will refine the fishing resources to common resources (like fish to food). The docking function is limited to a certain sizes of vessels depending on the tier the building belongs.
+*'''Fishing vessels''' - Sea vessels in OA are all meant  to be versatile units. They will have limited space (I like calling it "slots") depending on ship size and their primary pupose for certain extensions (like cargo/units load and cannons). This means fishing vessels need to be able to dock the branch office to unload common goods as well as the docks for repairs. So the fishing resources cannot be stored in the slot for common goods when being already refined on the ship itself - like resource(fish) == resource(food) because food could also be unloaded at branch offices. This would only make sense when totally deleting fishermen and fishing ports from the list of available buildings - not an option, I think. There might be an additional slot for the fishing resources then or the fishing resources are unrefined as fish and whale meat being refined in the ports to food and fish-oil. Optional there could be different behaviours for each type of unit like fishing vessels delivering unrefined resources and whalers being able to refine resources directly while not being bound to fishing ports at all.
+*'''Fishing grounds/Whaling grounds''' - Also depending on the way the resources for fishing and whaling units are handled (see above) there are different ways of how the deposits are handled themselves. Wether they provide unrefined resources or already refined resources to decrease complexitiy. Nevertheless they need an additional function as a port themselves to make them available as selection for ships. Moreover those deposits should move - like fish swarms do. Their resource hold should be quite limited to make them dissappear from the game relatively fast - like fish swarms do. Therefor there needs to randomly appear new deposits on the map's water tiles when others disappear.
+
+===== Idea for assigning fishing boats to fisher huts =====
+
+13:01 < chew-ie> just a thought: you could collect all boats in range x, dump them into a scrollable listbox and (here comes the actual idea ^^):
+
+13:02 < chew-ie> - use a small additional FIFE-camera next to the GUI, centered on the fisher hut (zoomed out a bit to let the player watch radius x around the fisher hut)
+
+13:03 < chew-ie> - outline boats in the new camera as soon as the user hovers the entries in the listbox
+
+==== Workings ====
+The player will have to build a dock first to make fishing and wahling vessels available to build. Then he/she needs an according port (fishermen, fishing port and eventually whaling station) where those ships can dock. The next step is to choose a destination deposit and the destination port - means, the player has to set a common route between two ports for cargo delivery. Optional the player might just click on the go-fishing-button to make the unit check for the nearest according deposit and after finishing harvest to check for the nearest according port. (Disadvantage, when the nearest according port is on a totally different island than where the resources are needed. So it might be a good idea to let the player choose a home port for all the fishing and whaling vessels.)
+
+==== Graphical content ====
+There needs to be graphical content for:
+*Fishermen and fishing ports for all tiers
+*When used, one set for a whaling station in a certain tier
+*Different fishing vessels (see List of Units)
+*Deposits: fishing and whaling grounds (appearing from the beginning of the game)
+
+==== Audio content ====
+There needs to audio content for:
+*According buildings ambient (when activating buildings' menues)
+*Fishing and wahling vessel affirmation
+*Eventually for fishing and whaling ground ambient (when activating deposits' menues)
+
+<!--{{Question||}}-->
+<!--{{Answer||}}-->
+<!--=== Use Cases ===-->
+
+=== Phasing ===
+==== Details ====
+#Docks
+#Fishing port
+#Fishing grounds
+#Fishing vessels
+
+==== General ====
+To a certain degree this might be part of earlier development.
+
+
+=== IRC logs ===
+{{Hidebox
+|name       = foo
+|navbar     = off
+|title      = three parts of logs, 2010/AUG/26+27
+|state      = collapsed
+|liststyle = text-align:left;
+|list1      = 
+(1)
+ 2010-08-26T00:00:45  <eoc> anybody up for a short brainstorm on fish swarms?
+ 2010-08-26T00:16:08  <Kilian]> should be like clay deposit, but for water, with different amount of fish
+ 2010-08-26T00:16:21  <eoc> yup, I thought – now that we have bigger sea tiles there should be an upcoming solution
+ 2010-08-26T00:16:39  <Kilian]> bigger fish tiles ^^
+ 2010-08-26T00:16:43  <eoc> swarms of size 10x10 are big :o
+ 2010-08-26T00:17:00  <Kilian]> u can place a small tile in a big one ?
+ 2010-08-26T00:17:08  <eoc> hope so. Nihathrael?
+ 2010-08-26T00:17:20  <eoc> we need smaller ones and a check to only place them near shallow water
+ 2010-08-26T00:17:28  <eoc> then fishermen can have them in range
+ 2010-08-26T00:17:49  <eoc> need to talk about the boats again then.
+ 2010-08-26T00:17:59  <eoc> and what they are supposed to do / change
+ 2010-08-26T00:18:06  <Kilian]> dauerflucher wanted to make them ^^
+ 2010-08-26T00:18:26  <eoc> maybe a fisher of tier 1 has small range, then you build a boat and assign it to a fisher → expanding the range
+ 2010-08-26T00:18:35  <Kilian]> yep
+ 2010-08-26T00:18:45  <Kilian]> there should be a solution in the DD, if not i can tell u:
+ 2010-08-26T00:19:09  <Kilian]> 1.tier fisher has only a rod
+ 2010-08-26T00:19:17  <Kilian]> can walk at the beach
+ 2010-08-26T00:19:39  <Kilian]> 2.tier u can build a boat, send it to the fisher
+ 2010-08-26T00:20:44  <eoc> but small range expandable by building a boat would suit that
+ 2010-08-26T00:20:45  <Kilian]> and now he can go fishing with his boat and the rod, he has only a bigger radius
+ 2010-08-26T00:20:50  <eoc> in my opinion, hehe
+ 2010-08-26T00:21:05  <eoc> later on we'll need some extra code for switching animations
+(2)
+ 2010-08-27T08:43:03  <totycro> concerning the new comment about fish in trac: if we really require a fisherboat, then we have to figure out how to supply the settlers in lvl 1 with food
+ 2010-08-27T08:43:27  <totycro> the hunter isn't that productive and stable
+ 2010-08-27T08:44:20  <totycro> however if we do this: http://trac.unknown-horizons.org/t/ticket/510
+ (note: hunter breed wild animals; is implemented)
+ 2010-08-27T08:44:37  <totycro> and have a basic fisher with a fishing rod, it could suffice
+ 2010-08-27T08:45:11  <totycro> the tab of the fisher could display a hint, that later, fishing boats can be added
+ 2010-08-27T08:45:32  <totycro> that might interest the user, so that he/she wants to work on that, and get that boat
+ 2010-08-27T08:45:42  <totycro> which might be good for gameplay..
+ 2010-08-27T10:39:44  <eoc_> totycro:  the fisher in incr. 1 has a smaller range, without a boat
+ 2010-08-27T10:40:12  <eoc_> he should still work, just get more effective later on
+ 2010-08-27T10:40:26  <eoc_> better boats assigned make production faster and increase range
+ 2010-08-27T10:42:43  <Nihathrael> I would propose the same for the fisher stuff
+(3)
+ 2010-08-27T10:52:16  <totycro> concerning fisher: i don't want to propose much, cause else we'd have to discuss for hours again..
+ 2010-08-27T10:52:36  <totycro> i just wanted to point out that our first tier is called sailors, and sailors live at least partly off of fish
+ 2010-08-27T10:53:24  <eoc_> when implementing the fish swarm resource, we should make sure that they are close enough to land .. to some degree
+ 2010-08-27T10:53:41  <eoc_> so that incr.1 fishers could nourish about 30 tents for quite a time, that's right
+ 2010-08-27T10:53:53  <totycro> 30 tents? how many fishers are you thinking of?
+ 2010-08-27T10:55:14  <eoc_> for a "big" island like in demo there should be at least three fish tiles reachable by incr.1 fishers
+ 2010-08-27T10:55:50  <eoc_> you can however place more than 1 fisher at the same field to have it faster (and also empty faster / no regeneration at some point)
+ 2010-08-27T10:56:42  <totycro> we could set the fish regeneration as high as 2 lvl 1 fisher can collect
+ 2010-08-27T11:24:04  <Kilian]> Nihathrael: is it possible to show a small tile on a big sea tile ?
+ 2010-08-27T11:24:50  <Nihathrael> yes
+ 2010-08-27T11:25:02  <Nihathrael> we might need an extra layer though
+(end)
+}}
+
+
+
+[[Category:Buildings]]
+[[Category:Ships]]
