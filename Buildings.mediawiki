@@ -1,0 +1,14 @@
+{{Part of design document}}
+Here the list of all buildings in UH will be developed. Currently [[user:eoc/DD/BL|eoc]] is working on the basic structure and sorting. After this is done, that list (mostly created out of [[Building ideas]]) will reside here for common discussion. I (eoc) have the dream that some day we will have all much time, meet and discuss each of them and the production lines. To ease this process as much as possible, please contribute your ideas and share your thoughts after there is something to do here! --[[User:Eoc|~eoc.]] 21:59, 27 May 2010 (UTC)
+
+;[[Shipyards]]
+
+;[[Automatic building development]]
+
+;[[Manual building updates]]
+
+;[[List of building updates]]
+
+;[[Building ideas|List of building ideas]]
+
+[[Category:Buildings]]
