@@ -1,0 +1,418 @@
+{{Part of design document}}
+{{TOClimit|3}}
+==List of possible buildings being of interest for Unknown Horizons==
+Unsorted by [[tiers]].
+
+===resource extraction===
+
+====resource working====
+
+=====mines=====
+
+*ore mine
+**ore mine  → deep ore mine
+
+*iron mine
+**iron ore mine → deep iron oremine
+
+*copper mine
+**copper ore mine → deep copper ore mine
+
+*tin mine
+**tin ore mine → deep tin ore mine
+
+*silver mine
+**silver ore mine → deep silver ore mine
+
+*gold mine
+**gold ore mine → deep gold ore mine
+
+*gem mine
+**gem mine → deep gem mine
+
+*coal mine
+**coal mine) → deep coal mine
+
+*salt mine
+**salt mine → deep salt mine
+
+*clay pit
+**clay pit → extended clay pit
+
+
+=====stone pit=====
+
+*stone pit
+**stone pit → extended stone pit
+
+*marble pit
+**marble pit → extended marble pit
+
+=====other=====
+
+*lumberjack
+**lumberjack's tent  → lumberjack's shack → lumberjack's log house
+
+*shooting box
+**shooting tent → shooting box
+
+*saltworks
+
+*salt ponds
+
+*ragman
+
+====resource cultivation====
+
+=====agriculture=====
+
+*corn/grain farm
+
+*potato farm
+
+*cotton plantation
+
+*tobacco plantation
+
+*indigo plantation
+
+*purple snail breeding (currently unsure about this one at all :S)
+
+*conchenille lice breeding
+
+*sugar cane plantation
+
+*hops planatation
+
+*winery
+
+*orchard
+
+*vegetable farm
+
+*spice plantation
+
+*medical herb garden
+
+*cacao plantation
+
+*coffee plantation
+
+*silkworm plantation
+
+*hemp plantation
+
+*green house
+
+*apiculture/beekeeping
+
+
+=====stock farming=====
+
+*sheep farm
+**herdsman tent → sheep farm
+
+*goat stable
+
+*cattle farm
+
+*hen coop
+
+*pigsty
+
+*horse stable
+
+=====others=====
+
+*forester
+**forester shack → forester's lodge
+
+=====oreworks=====
+
+*oreworks
+
+*ironworks
+
+*copperworks
+
+*tinworks
+
+=====smithies=====
+
+*toolmakers
+
+*boiler maker
+
+*gunsmiths
+
+*armory
+
+*silversmiths
+
+*goldsmiths
+
+=====foundries=====
+
+*cannon foundry
+
+*mortar foundry
+
+*bell foundry
+
+*tin foundry
+
+*mint
+
+=====other=====
+
+*carpenter
+**carpenter's tent → carpenter's shack → carpentry → small sawmill → big sawmill
+
+*charcoal burning
+**small charcoal burning → medium charcoal burning → big charcoal burning
+
+*stonemason
+**small stonemason → stonemason
+
+*marble stonemason
+**small marble stonemason → marble stonemason
+
+*brickyard
+**small brickyard → big brickyard
+
+*pottery
+
+*salt pans
+
+*windmill
+
+*water mill
+
+*bakery
+
+*brewery
+
+*distillery
+
+*weaving mill
+**weaver's tent → small weaving mill → medium weaving mill → big weaving mill
+
+*tailoring
+**tailoring → big tailoring
+
+*cobbler
+**cobbler → cobbler workshop
+
+*saddler
+
+*dyeworks
+
+*vintager
+
+*tobacconist's shop
+
+*confectionery
+
+*coffee roastery
+
+*ropeyard
+
+*perfumery
+
+*tannery
+
+*butchery
+
+*whale oil production
+
+*ambergris production
+
+*sawmill [wind-/animalmill]
+
+*sawmill [water mill]
+
+*paper mill
+
+====recruiting====
+
+*barracks
+**bulwark → fort → strong fort → castle → stronghold → citadel
+
+*boatyard/dockyard
+**boatbuilder tent → boatbuilder → small boatyard/dockyard → big boatyard/dockyard
+
+===agricultural areas===
+
+====fields====
+
+*cornfield
+
+*potato field
+
+*cotton field
+
+*tobacco field
+
+*indigo field
+
+*purple murex field
+
+*'''Cochenilleläusefeld''' (Translation needed!) (?)
+
+*sugarcane field
+
+*hop field
+
+*vineyard
+
+*orchards
+
+*vegetable field
+
+*seasoning field
+
+*medicinal herbs garden
+
+*cacao field
+
+*coffee field
+
+*silkworms field
+
+*hemp field
+
+*flower meadow
+
+*alvearies
+
+===services===
+
+====resourceless services====
+
+*educational institutions
+**village school → school → academy → university
+
+*religious institutions
+**sunsail → chapel → wooden church → stone church → big church → cathedral
+
+* abbey
+**small abbey → big abbey → noble abbey
+
+*fire brigade
+**volunteer fire brigade → professional fire brigade
+
+*drining water wells
+**village pond → well → deep well
+
+*pillory → gallows/gibbet → guillotine
+
+*stake (nicht unbedingt angebracht, weil von arg zweifelhaften Ruf --dauerflucher 23:53, 17 March 2008 (CET))
+
+*gendarmery
+
+*prison
+**jail → prison
+
+*townhall
+**citizen hall → town hall → city hall
+
+*Vogthaus '''Translation needed'''
+
+*court
+
+*consulate
+
+*rat catcher
+
+*library
+
+*abbey
+
+====resource based services====
+
+*public bath
+
+*doctor
+**doctor → hospital
+
+*apothecary
+
+*lighthouse
+**flare → wooden lighthouse → stone lighthouse → big lighthouse
+
+*inn
+**tavern → inn → hotel
+
+*writer
+**scribbler → orderly office → printery
+
+====others====
+
+*marketplace
+**miscellaneous configuration levels as special functions
+**sailors:main square → pioneers:main square → settlers:village square → citizens:town square → merchants:market square → aristocrats:city square
+*store
+**chandler → store
+
+===Warenumschlagplätze===
+
+====harbours====
+
+*habour
+**small branch office → moderate branch office → big branch office → grand branch office
+
+*fishing port
+**fishing tent → fishing lodge → small fishing port → big fishing port
+
+
+====commercial establishments====
+
+*store
+**waretent → warehouse → depot → market hall
+
+
+
+===residents===
+
+*residents
+**living tent → cottage → framehouse → half-timbered house → stone house → small estate → big estate
+
+===roads===
+
+====roads====
+
+*road
+**trail → lane → gravel path → cobbled street → prestige road
+
+*ascent
+**aggradation → wooden ascent → stoney ascent
+
+*bridge
+**bole → wooden bridge → stoney bridge → prestige bridge
+
+
+====piers====
+
+*pier
+**wooden pier → quay bulkhead
+
+===walls===
+
+====walls====
+
+*wall
+**dike → stockade → clayey composite wall → stoney wall
+
+====gates & portals====
+
+*portal building
+**wooden portal → clayey portal → stoney portal
+
+===towers===
+
+*sentry tower
+**lookout → wooden tower → clayey tower → stony tower
+*costal defence
+
+
+[[Category:Buildings]]
