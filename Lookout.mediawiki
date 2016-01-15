@@ -1,0 +1,24 @@
+{{Part of design document}}
+== Proposal ==
+=== Summary ===
+The lookout is a easy wooden building. It can detect units on land and water, in a special radius.
+
+=== Implementation related notes ===
+The lookout works as a detector, is a foreign object in his radius, it will be popup a message "Pirates are detect" something like this.
+It will be detect all foreign units. Means ships like trader and pirates and also units like soldier etc.
+The player must be have the option to enable/disable the notification, buts enabled by default.
+The lookout increase the radius of that what is the player seeing but not so much like the signal fire !
+<!-- === Workings === -->
+
+=== Graphics ===
+Are available.
+=== Sounds ===
+No sounds.
+== Phasing ==
+=== Details ===
+It has one inhabitant in this stage.
+=== General ===
+This building will be available till the second grade.
+It has one inhabitant in this stage.
+
+[[Category:Buildings]]
