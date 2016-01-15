@@ -1,0 +1,5 @@
+{{Part of design document}}
+
+This article will cover the mechanisms of attacking and defending.
+
+A description of how stressful we plan the combat to be.
