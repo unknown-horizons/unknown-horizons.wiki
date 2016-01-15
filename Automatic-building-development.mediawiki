@@ -1,0 +1,33 @@
+{{Part of design document}}
+
+{{span:red|'''THIS CONTENT IS, ALAS, OUTDATED AND NOT SUBJECT TO DISCUSSION ANY MORE'''}}
+
+== Proposal ==
+
+=== Summary ===
+With every tier there are new buildings available. They either are completely new building or advanced versions of already existing classes. All those buildings will have to be placed manually with two exceptions:
+
+*Marketplace
+*Resident
+
+Those two types will automatically update when a new tier is reached. While branch offices and marketplaces will just update to the new version residents will need resources. It's like the citizens of the settlement advancing their houses on their own. There should be the possibility to lock resources to prevent them being wasted for updating residents while required for something else.
+
+Besides the eye candy there are some features which will also be updated. Marketplaces might extend their reach and residents provide more space for population as well as pay more taxes.
+
+=== Implementation related note ===
+None so far.
+
+=== Workings ===
+The player won't have much exertion of influence. Those buildings will update as soon as a new tier is reached. There's only the option to lock the resources citizens would use to advance their houses.
+
+=== Graphical content ===
+Different images will be need for every tier.
+<!--
+=== Audio content ===
+-->
+
+=== Phasing ===
+==== General ====
+Tier won't be part of first milestone. Can be implemented in later development.
+
+[[Category:Buildsystem]]
