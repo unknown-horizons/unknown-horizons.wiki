@@ -15,7 +15,7 @@ Climates might be: (''looked up the terms'')
 
 |-
 |temperate zone 
-|{{check}}
+|https://raw.githubusercontent.com/wiki/unknown-horizons/unknown-horizons/images/Check.png
 |{{check}}
 |mushrooms
 |{{nocheck}}
