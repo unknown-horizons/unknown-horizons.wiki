@@ -14,5 +14,4 @@ Hacking the code     | Updating Graphics   | Improving Translations
 
 * [[GSoC]]
 
-German News about UH on my Blog (LinuxDonald)
-http://www.linuxdonald.de/blog/
+**[[Support/Infos]]**
