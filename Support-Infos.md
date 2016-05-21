@@ -1,9 +1,5 @@
 # **English Support and infos:**
 
-**Website:**
-
-http://www.unknown-horizons.org/
-
 **Forum:**
 
 http://forum.unknown-horizons.org/
