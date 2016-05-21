@@ -8,6 +8,10 @@ http://www.unknown-horizons.org/
 
 http://forum.unknown-horizons.org/
 
+**Mailing list:**
+
+http://lists.unknown-horizons.org/cgi-bin/mailman/listinfo/uh-dev
+
 **Bug Tracker:**
 
 https://github.com/unknown-horizons/unknown-horizons/issues
