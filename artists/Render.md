@@ -58,6 +58,7 @@ A sample blender file with standard settings can be found here: [default_scene_2
 (https://github.com/unknown-horizons/gfx/blob/master/orakeldel/default_scene_259-BLENDER-v259.blend)
 at orakeldel's gfx.
 It contains all important settings (light, camera, shadow). For rendering you can use this [script](https://github.com/unknown-horizons/gfx/blob/master/render.py) to export the properly rendered files in UH's directory structure. [This script](https://github.com/unknown-horizons/gfx/blob/master/render_unit.py) can be used for rendering units.
+Please read the comments in the script. At some places there must variables be set. For example you can define wheter you want to render a frame based or layer based animation or no animation at all (just a single graphic).
 
 
 
