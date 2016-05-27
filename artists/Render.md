@@ -34,7 +34,7 @@ If you are new to blender you should try to make your live a little bit easier,
 especially if you have a lot of objects else go to the step
 
 
-## Rendering:
+## Modeling:
 
   * try to give objects, material, textures and all you use a useful name (like wood, bottle, ...)
   * try to join objects to reduce complexity
@@ -57,8 +57,9 @@ especially if you have a lot of objects else go to the step
 A sample blender file with standard settings can be found here: [default_scene_259.blend]
 (https://github.com/unknown-horizons/gfx/blob/master/orakeldel/default_scene_259-BLENDER-v259.blend)
 at orakeldel's gfx.
-It contains all important settings (light, camera, shadow) and a script
+It contains all important settings (light, camera, shadow) and a [script](https://github.com/unknown-horizons/gfx)
 to export the properly rendered files in UH's directory structure.
+
 
 Append these settings to your own blend file.
 
