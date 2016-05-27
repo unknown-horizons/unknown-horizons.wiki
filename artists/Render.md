@@ -62,18 +62,6 @@ This [script](https://github.com/unknown-horizons/gfx/blob/master/render.py) you
 Please read the comments in the script. At some places there must variables be set. For example you can define wheter you want to render a frame based or layer based animation or no animation at all (just a single graphic).
 
 
-
-Append these settings to your own blend file.
-
-  * Depending on the mesh size the setup has to be adjusted in size (which is handled by a parent empty)
-  * The light energy needs to be slightly increased
-  * The camera needs some shift on the y-axis.
-  * The simplest way to render all rotations is to rotate the appended Empty at 90° for each rendering (`F12`)
-  * Set *Anti-aliasing* > *Pixel filter* to **Catmull-rom**.
-
-Note: the adjustments are quite individual from scene to scene to get good render results!
-
-
 ## Rotation and orientation
 
 See [[Tile size]] for a description of building size and orientation.
@@ -84,7 +72,7 @@ TODO: **@ dauerflucher:** we can insert the "tile size" (like 1x1 = 64x32px)
 in the default scene by adding just the correct resolution as camera preset.
 
 
-## render fire/smoke
+## Render fire/smoke
 
 TODO: **@ all artists:** we should provide a little how-to and a sample file
 (like signal fire) for the smoke rendering. It would be very nice if anyone
