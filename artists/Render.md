@@ -101,8 +101,10 @@ like public domain or CC-BY-SA 3.0
 
 ## Animation
 
-There are two options for doing animations: frame-based and layer-based.
-**Frame-based animation** meens that the object(s) are in one layer and animated by using keyframes. Each frame results in one render image.
+There are two options for doing animations: frame-based and layer-based.  
+
+**Frame-based animation** meens that the object(s) are in one layer and animated by using keyframes. Each frame results in one render image.  
+
 **Layer-based animation** means that the object(s) are distributed in several layers. Each layer will result in one rendered image.
 
 Information on Action sets used in UH can be found in [[Action sets]].
