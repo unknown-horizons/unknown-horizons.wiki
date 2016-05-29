@@ -42,7 +42,7 @@ especially if you have a lot of objects else go to the step
   * try to use the "Array modifier" and "Mirror" instead of copying objects
   * you can reuse a lot of stuff out other blender files via "append" in the main menu
 
-## Most used commands
+### Most used commands
 
    command  | what happens
  -----------|----------------------------
