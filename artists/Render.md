@@ -59,7 +59,7 @@ A sample blender file with standard settings can be found here: [default_scene_2
 at orakeldel's gfx. It contains all important settings like light, camera and shadow. The lamps and the camera are parented to an empty ("Empty") which is controlled by a python script.
 
 This [script](https://github.com/unknown-horizons/gfx/blob/master/render.py) you can use for rendering to export the properly rendered files in UH's directory structure. [This slightly changed script](https://github.com/unknown-horizons/gfx/blob/master/render_unit.py) can be used for rendering units.
-Please read the comments in the script. At some places there must variables be set. For example you can define wheter you want to render a frame based or layer based animation or no animation at all (just a single graphic).
+Please read the comments in the script. At some places there must variables be set. For example you can define wheter you want to render a frame based or layer based animation or no animation at all (just a single graphic). See the  "Parameters to edit:" section in the script.
 
 
 ## Rotation and orientation
