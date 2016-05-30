@@ -47,7 +47,8 @@
 ; Combat/Battle
 *[[Combat]]
 *[[Health System]]
-; [[Units]] 
+; [[Units]]
+*[[Upgrading]]
 *[[Building units]]
 *[[Navigating units]]
 *[[Speed of units]]
