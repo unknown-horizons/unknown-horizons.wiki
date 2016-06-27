@@ -86,3 +86,7 @@ Check out our page full of information for [[Artists]]!
 Please join our [IRC channel](#ircchannel) to discuss any further work.
 In case you already have a piece of music finished for Unknown Horizons
 feel free to post it on our forums.
+
+## Starter Tasks:
+
+https://github.com/unknown-horizons/unknown-horizons/labels/starter
