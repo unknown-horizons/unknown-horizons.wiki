@@ -92,6 +92,7 @@ Useful textures can be found here:
  ---------------------------|--------------------------|----------------
  http://opengameart.org     | different FLOSS licenses | everything on here is ready to be used in UH
  http://www.burningwell.org | CC0 (public domain)      | everything on here is ready to be used in UH
+ https://openclipart.org    | CC0 (public domain)      | download as svg or png files
 
 Please edit this table if you found something useful.
 
