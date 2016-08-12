@@ -74,9 +74,29 @@ in the default scene by adding just the correct resolution as camera preset.
 
 ## Render fire/smoke
 
-TODO: **@ all artists:** we should provide a little how-to and a sample file
-(like signal fire) for the smoke rendering. It would be very nice if anyone
-can write an howto for the new particle system in blender.
+### 1 Create Smoke and/or fire
+Blender has some nice "quick effects" like "Quick" Smoke": Go to Object > Quick Effects > Quick Smoke
+And you get a fire/smoke animation which you can adapt. 
+See for example this video tutorial: https://www.youtube.com/watch?v=jkgrpgTh-tw
+
+### 2 Render the animation
+Now you have to render the animation with the [script](https://github.com/unknown-horizons/gfx/blob/master/render.py). To run sthe script hold the mouse cursor over the text editor and press Alt+P.
+For example for this fire animation (still with the old particle system) 30 frames where rendered, beginning from frame 40:
+![Screenshot](https://postimg.org/image/6qj377oqd/)
+
+### Loop the animation
+When you look at the animation, you see a cut when it starts again. So the animation has to be looped:
+* Open a new blendfile (Str+N)
+* Choose the screen layout "Video Editing"
+* Add all images of a directory, e.g. "45": Add > Image
+* Split the whole strip in the middle into 2 pieces:
+![Split image strip](https://postimg.org/image/e0m4chg97/)
+* Swap the 2 strips and let them overlap each other
+* Select both strips and add a "Gamma Cross" effect strip: Add > Effect Strip... > Gamma Cross:
+![Blend the strips](https://postimg.org/image/j0z08qcvf/)
+* In the "Default" screen layout set the resolution, frame range and output directory where the rendered images should be saved
+* Click on the "Animation" button to render
+* Repeat all steps for all other rotations (e.g. in the directories "135", "225", ...)
 
 
 ## Textures
