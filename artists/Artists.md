@@ -36,11 +36,11 @@ We are still very happy to implement it however because usually having more cont
 
 ### Selection of important tickets
 
-  * Animate fire of Main square and tents: [ticket #523]
   * Variations of inhabitants housings [ticket #1468](https://github.com/unknown-horizons/unknown-horizons/issues/1468)
 
 ### Future
   * Scout unit: [ticket #1084]
+  * Bear graphics [ticket #1236](https://github.com/unknown-horizons/unknown-horizons/issues/1236)
 
 
 [Download Blender]: http://www.blender.org/download/get-blender/
