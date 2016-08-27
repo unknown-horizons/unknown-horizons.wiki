@@ -7,6 +7,8 @@
 * El pasivo en inglés "The file has been saved" se traduce mejor
   en castellano con una forma impersonal "Se ha guardado el fichero"
   y no con el pasivo "El fichero ha sido guardado".
+* Los elementos del juego (como la Plaza Principal o la Granja) se escriben
+  en mayúscula.
 
 ### Véase también
 
