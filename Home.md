@@ -1,9 +1,9 @@
 ### Installation
-[[Linux]]
+* [[Linux]]
 
-[[MacOS]]
+* [[MacOS]]
 
-[[Windows]]
+* [[Windows]]
 
 * Questions? Read the **[[FAQ]]**!  
 
