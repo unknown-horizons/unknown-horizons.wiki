@@ -1,3 +1,10 @@
+### Installation
+[[Linux]]
+
+[[MacOS]]
+
+[[Windows]]
+
 * Questions? Read the **[[FAQ]]**!  
 
 ### Get Involved!
