@@ -3,7 +3,7 @@
 Guide for installing fife and fifechan from source could be found here:
 
 [Building Guide](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifengine_on_mac)
-The MacOS fife/fifechan guide it not final yet.
+**The MacOS fife/fifechan guide it not final yet.**
 ### Installing Unknown-Horizons from source
 
 * First step get git version (master branch):
