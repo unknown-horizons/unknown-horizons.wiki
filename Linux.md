@@ -2,7 +2,7 @@
 
 Guide for installing fife and fifechan from source could be found here:
 
-https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifengine_on_linux
+[Building Guide](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifengine_on_linux)
 
 ### Installing Unknown-Horizons from source
 
