@@ -1,4 +1,4 @@
-### Thanks for your helpfulness, we don't need money right now to improve the game. But you can add a bounty if you want via [BountySource](https://www.bountysource.com/teams/unknown-horizons).
+### Thanks for your helpfulness, we don't need money right now to improve the game.
 
 Donations we received and what we used the money for.
 Conversion fees are listed where applicable.
