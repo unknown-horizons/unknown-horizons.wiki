@@ -34,9 +34,6 @@ Something without assigned milestone is stuff we want, but don't urgently need a
 
 We are still very happy to implement it however because usually having more content is great!
 
-### Selection of important tickets
-
-  * Variations of inhabitants housings [ticket #1468](https://github.com/unknown-horizons/unknown-horizons/issues/1468)
 
 ### Future
   * Scout unit: [ticket #1084]
