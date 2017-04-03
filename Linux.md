@@ -6,7 +6,7 @@ Guide for installing fife and fifechan from source could be found here:
 
 ### Installing Unknown-Horizons from source
 
-* First step get git version (master branch):
+* First step get git version:
 
 `git clone git://github.com/unknown-horizons/unknown-horizons.git `
 
