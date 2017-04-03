@@ -8,7 +8,7 @@ Guide for installing fife and fifechan from source could be found here:
 
 * First step get git version (master branch):
 
-`git clone --depth 1 git://github.com/unknown-horizons/unknown-horizons.git `
+`git clone git://github.com/unknown-horizons/unknown-horizons.git `
 
 * Second step build the translations:
 
