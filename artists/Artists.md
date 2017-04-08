@@ -9,7 +9,7 @@ Unknown Horizons.
     (http://www.unknown-horizons.org/irc/)
     (no installation required) or your IRC client of choice.
   * Discuss your contributions in our forums: [**Contributions** section of our forums]
-    (http://forum.unknown-horizons.org/viewforum.php?f=38)
+    (https://forum.unknown-horizons.org/viewforum.php?f=7)
 
 ## Basic Information
 
