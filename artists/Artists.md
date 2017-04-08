@@ -27,7 +27,7 @@ Specifications are listed in the tickets linked with the list items.
 ### Upcoming release
 Generally, please check at the issue tracker directly, the report is found here
 and in the sidebar of all artist-related pages:
-[Github Graphics Report] (../issues?labels=graphics&state=open)
+[Github Graphics Report](https://github.com/unknown-horizons/unknown-horizons/issues?q=is%3Aopen+is%3Aissue+label%3AA-graphics)
 
 There, you'll find all information up to date.
 Something without assigned milestone is stuff we want, but don't urgently need at the moment.
