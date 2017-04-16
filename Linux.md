@@ -2,7 +2,7 @@
 Some distributions already have Unknown-Horizons in official or unofficial repositories. This includes:
 
 * Arch Linux &mdash; Arch User Repository (AUR) has both a [`unknown-horizons`](https://aur.archlinux.org/packages/unknown-horizons) package and a [`unknown-horizons-git`](https://aur.archlinux.org/packages/unknown-horizons-git) package. 
-* Gentoo Linux &mdash; the [`gamerlay`](https://gitweb.gentoo.org/proj/gamerlay.git/) overlay has a [`games-rpg/unknown-horizons`](https://gitweb.gentoo.org/proj/gamerlay.git/tree/games-strategy/unknown-horizons) package. 
+* Gentoo Linux &mdash; the [`gamerlay`](https://gitweb.gentoo.org/proj/gamerlay.git/) overlay has a [`games-strategy/unknown-horizons`](https://gitweb.gentoo.org/proj/gamerlay.git/tree/games-strategy/unknown-horizons) package. 
 
 ### Installing fife and fifechan from source
 
