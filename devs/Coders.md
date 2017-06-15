@@ -1,6 +1,6 @@
 ### Open positions 
 We don't have formal positions, but it's usually very beneficial to have someone driving the development in a certain area.
-Some very important fields are described [on our homepage] (http://www.unknown-horizons.org/get-involved/open-positions/).
+Some very important fields are described [on our homepage](http://www.unknown-horizons.org/get-involved/open-positions/).
 
 ### Getting Started 
 Before getting started with working on Unknown Horizons you probably want to get a short overview of the code.
@@ -15,7 +15,7 @@ Starting there, just follow the instruction comments.
 
 ### Starter tickets
 Many projects maintain lists of "easy tasks" as suitable for starters.
-We do the same and tag [some of our issues with `starter`] (https://github.com/unknown-horizons/unknown-horizons/issues?labels=starter).
+We do the same and tag [some of our issues with `starter`](https://github.com/unknown-horizons/unknown-horizons/issues?labels=starter).
 What does that mean for you?
 
 Some of them might be rather self-contained, thus not requiring much knowledge of other UH code.
@@ -36,4 +36,4 @@ Check out our [[Github]] How-to if you are unsure about this account!
 Information on tests can be found on its own page: [[Tests]]
 
 ### Further Questions 
-If you have any further questions (which you will have), join us on IRC and we will be happy to answer all of your questions. **#unknown-horizons** at `irc.freenode.net` or use the [IRC applet on our homepage] (http://www.unknown-horizons.org/irc/).
+If you have any further questions (which you will have), join us on IRC and we will be happy to answer all of your questions. **#unknown-horizons** at `irc.freenode.net` or use the [IRC applet on our homepage](http://www.unknown-horizons.org/irc/).
