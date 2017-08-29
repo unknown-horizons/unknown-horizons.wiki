@@ -3,6 +3,8 @@
 Donations we received and what we used the money for.
 Conversion fees are listed where applicable.
 
+Our donations are currently handled by Thomas Kowaliczek (LinuxDonald).
+
     | Date       | Reference                             | Cur | Amount
 ----|------------|---------------------------------------|-----|----------
 In  | 2009-07-24 | Donation via PayPal                   | USD |    43.23
