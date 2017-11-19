@@ -15,7 +15,7 @@ Starting there, just follow the instruction comments.
 
 ### Starter tickets
 Many projects maintain lists of "easy tasks" as suitable for starters.
-We do the same and tag [some of our issues with `starter`](https://github.com/unknown-horizons/unknown-horizons/issues?labels=starter).
+We do the same and tag [some of our issues with `D-starter`](https://github.com/unknown-horizons/unknown-horizons/issues?labels=D-starter).
 What does that mean for you?
 
 Some of them might be rather self-contained, thus not requiring much knowledge of other UH code.
