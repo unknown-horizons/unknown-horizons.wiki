@@ -10,7 +10,7 @@ To upload changes to the repository, you have to register at
 [GitHub] (https://github.com/) and upload your ssh key there,
 after that your account needs to be added to the authorized users.
 
-That will be done by another team member, so just ask us in the [[IRC]] channel.
+That will be done by another team member, so just ask us in the [IRC channel](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4).
 Check this [list of admins](Admins#github) for folks that can help you.
 
 #### Our graphics repository
@@ -139,6 +139,5 @@ To open already existing animations you have to use blender 2.54 or earlier!
 
 ## Do you need help? Further questions?
 
-It's generally a good idea to join our [[IRC]] channel if there are any open questions.
-In case you do not have IRC clients (e.g. hexchat) at hands, we also provide a [web applet]
-(http://www.unknown-horizons.org/irc/).
+It's generally a good idea to join our IRC channel (#unknown-horizons on freenode) if there are any open questions.
+In case you do not have IRC clients (e.g. hexchat) at hands, you can use the [webchat](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4).
