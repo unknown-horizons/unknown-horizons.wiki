@@ -16,7 +16,7 @@ We use [Github Issues](https://github.com/unknown-horizons/unknown-horizons/issu
 
 The basic development idea is to create "issues"/"tickets" the developers can accept and resolve. Bugs are also tracked and reported as issues: [Report new issue on Github](https://github.com/unknown-horizons/unknown-horizons/issues/new)
 
-You can find our rough project roadmap [here on Github](https://github.com/unknown-horizons/unknown-horizons/issues/milestones).
+You can find our rough project roadmap [here on Github](https://github.com/unknown-horizons/unknown-horizons/milestones).
 
 ## Epydoc Code API
 We provide an [Epydoc Code API](http://epydoc.unknown-horizons.org/) of the Unknown Horizons code.
