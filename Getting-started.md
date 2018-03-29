@@ -22,7 +22,7 @@ You can find our rough project roadmap [here on Github](https://github.com/unkno
 We provide an [Epydoc Code API](http://epydoc.unknown-horizons.org/) of the Unknown Horizons code.
 
 ## <a name="ircchannel"/> IRC channel
-You might often like to know what the other developers think about a certain idea and in this case "live communication" is often easier and faster than e.g. posting in the forums. We operate a [public IRC channel](http://www.unknown-horizons.org/irc/) (#unknown-horizons @ freenode) where the developers meet. 
+You might often like to know what the other developers think about a certain idea and in this case "live communication" is often easier and faster than e.g. posting in the forums. We operate a [public IRC channel](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4) (#unknown-horizons @ freenode) where the developers meet. 
 
 You're quite likely to meet one or even a whole bunch of the developers in the channel in the evening hours (GMT).
 So if you're interested in _Unknown Horizons_ and have questions about the project,
@@ -42,7 +42,7 @@ Please use the uh-dev Mailing List
 You'd like to get involved by actively contributing to the development? Well, that's an awesome idea! :-)
 
 ## IRC activity
-The best way to get involved is to visit our [IRC channel](http://www.unknown-horizons.org/irc/). You don't need special applications, we provide a web applet to join it!
+The best way to get involved is to visit our [IRC channel](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4). You don't need special applications, you can use the webchat!
 Although you could also get in contact with the developers by posting in our forums, IRC communication works faster - you can directly ask upcoming questions and we can often answer them almost immediately.
 
 You will get a feeling for the personal chemistry between the developers.
