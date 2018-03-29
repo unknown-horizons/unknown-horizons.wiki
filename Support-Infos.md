@@ -14,7 +14,8 @@ https://github.com/unknown-horizons/unknown-horizons/issues
 
 **IRC Channel:**
 
-Server: freenode - Channel: #unknown-horizons
+Server: freenode - Channel: #unknown-horizons  
+Webchat link (no installation required): https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4
 
 ## **German Support and Infos:**
 
