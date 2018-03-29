@@ -5,8 +5,7 @@ Unknown Horizons.
 ## Talk with other developers
 
   * Our main place of discussion is our IRC chat channel **#unknown-horizons**
-    on *irc.freenode.net*. Get there by using [our web-applet]
-    (http://www.unknown-horizons.org/irc/)
+    on *irc.freenode.net*. Get there by using [webchat](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4)
     (no installation required) or your IRC client of choice.
   * Discuss your contributions in our forums: [**Contributions** section of our forums]
     (https://forum.unknown-horizons.org/viewforum.php?f=7)
