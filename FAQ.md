@@ -1,5 +1,5 @@
 # My game crashes!
-_**Check our [[Problem database]]**_ and our [github issues](https://github.com/unknown-horizons/unknown-horizons/issues)for whether you find something similar.
+_**Check our [[Problem database]]**_ and our [github issues](https://github.com/unknown-horizons/unknown-horizons/issues) for whether you find something similar.
 If not, [raise a github issue](https://github.com/unknown-horizons/unknown-horizons/issues) or ask us on IRC and provide the traceback: http://bpaste.net/+pytb
 
 # Settings
