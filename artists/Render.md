@@ -1,13 +1,12 @@
 ## Set up infrastructure
 
-The simplest way to start with blender is to browse in [our gfx repository]
-(https://github.com/unknown-horizons/gfx) and take a building.
+The simplest way to start with blender is to browse in [our gfx repository](https://github.com/unknown-horizons/gfx) and take a building.
 You can reuse a lot of artwork and create a shiny new one.
 To copy the gfx repository to your computer or to upload something you should install git,
-if you use windows you can use [tortoisegit] (http://code.google.com/p/tortoisegit/).
+if you use windows you can use [tortoisegit](http://code.google.com/p/tortoisegit/).
 
 To upload changes to the repository, you have to register at
-[GitHub] (https://github.com/) and upload your ssh key there,
+[GitHub](https://github.com/) and upload your ssh key there,
 after that your account needs to be added to the authorized users.
 
 That will be done by another team member, so just ask us in the [IRC channel](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4).
@@ -24,11 +23,9 @@ You find information on how to use git in the [[Git]] cheatsheet and in our [[Gi
 
 ## Getting Started with Modeling (Blender)
 
-Blender can be downloaded [here]
-(http://www.blender.org/download/get-blender/).
+Blender can be downloaded here: [blender download](https://www.blender.org/download/get-blender/).
 
-You can find a lot of useful video tutorials [here]
-(http://www.blendercookie.com/getting-started-with-blender/).
+You can find a lot of useful video tutorials here: http://www.blendercookie.com/getting-started-with-blender/
 
 If you are new to blender you should try to make your live a little bit easier,
 especially if you have a lot of objects else go to the step
@@ -54,8 +51,7 @@ especially if you have a lot of objects else go to the step
 
 ## Rendering
 
-A sample blender file with standard settings can be found here: [default_scene_259.blend]
-(https://github.com/unknown-horizons/gfx/blob/master/orakeldel/default_scene_259-BLENDER-v259.blend)
+A sample blender file with standard settings can be found here: [default_scene_259.blend](https://github.com/unknown-horizons/gfx/blob/master/orakeldel/default_scene_259-BLENDER-v259.blend)
 at orakeldel's gfx. It contains all important settings like light, camera and shadow. The lamps and the camera are parented to an empty ("Empty") which is controlled by a python script.
 
 This [script](https://github.com/unknown-horizons/gfx/blob/master/render.py) you can use for rendering to export the properly rendered files in UH's directory structure. [This slightly changed script](https://github.com/unknown-horizons/gfx/blob/master/render_unit.py) can be used for rendering units.
