@@ -11,6 +11,22 @@ Guide for installing fife and fifechan from source could be found here:
 
 [Building Guide](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifengine_on_linux)
 
+### Short Version:
+For dependencies please look here:
+[Dependencies](http://docs.fifengine.net/developer-manual/en/#_using_packaged_dependencies)
+
+* Fifechan:
+
+`git clone https://github.com/fifengine/fifechan.git && cd fifechan`
+
+`mkdir _build; cd _build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..`
+
+* Fifengine:
+
+`git clone https://github.com/fifengine/fifengine.git && cd fifengine`
+
+`mkdir _build; cd _build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..`
+
 ### Installing Unknown-Horizons from source
 
 * First step get git version:
