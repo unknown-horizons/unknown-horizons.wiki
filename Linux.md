@@ -25,18 +25,18 @@ For dependencies please look here:
 
 * Fifengine:
 
-    git clone https://github.com/fifengine/fifengine.git
-    cd fifengine
-    mkdir _build
-    cd _build
-    cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
-    make
-    sudo make install
+      git clone https://github.com/fifengine/fifengine.git
+      cd fifengine
+      mkdir _build
+      cd _build
+      cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
+      make
+      sudo make install
 
-If you get problems with cegui missing, you should add the `-Dcegui=OFF` flag to cmake.
-The cmake line would then be:
+  If you get problems with cegui missing, you should add the `-Dcegui=OFF` flag to cmake.
+  The cmake line would then be:
 
-    cmake -Dcegui=OFF -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
+      cmake -Dcegui=OFF -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
 
 ### Installing Unknown-Horizons from source
 
