@@ -17,15 +17,26 @@ For dependencies please look here:
 
 * Fifechan:
 
-`git clone https://github.com/fifengine/fifechan.git && cd fifechan`
-
-`mkdir _build; cd _build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..`
+    git clone https://github.com/fifengine/fifechan.git
+    cd fifechan
+    mkdir _build
+    cd _build
+    cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
 
 * Fifengine:
 
-`git clone https://github.com/fifengine/fifengine.git && cd fifengine`
+    git clone https://github.com/fifengine/fifengine.git
+    cd fifengine
+    mkdir _build
+    cd _build
+    cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
+    make
+    sudo make install
 
-`mkdir _build; cd _build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..`
+If you get problems with cegui missing, you should add the `-Dcegui=OFF` flag to cmake.
+The cmake line would then be:
+
+    cmake -Dcegui=OFF -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
 
 ### Installing Unknown-Horizons from source
 
