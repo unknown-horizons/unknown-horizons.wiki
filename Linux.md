@@ -5,7 +5,12 @@ Some distributions already have Unknown-Horizons in official or unofficial repos
 * Gentoo Linux &mdash; the [`gamerlay`](https://gitweb.gentoo.org/proj/gamerlay.git/) overlay has a [`games-strategy/unknown-horizons`](https://gitweb.gentoo.org/proj/gamerlay.git/tree/games-strategy/unknown-horizons) package. 
 * Ubuntu Linux &mdash; The universe repository has a [`unknown-horizons`](https://launchpad.net/ubuntu/+source/unknown-horizons) package.
 
-## Installing fife and fifechan from source
+## Install from source
+
+Unknown Horizons depends on the Fife game engine, and the Fifechan gui library.
+When installing unknown horizons from source you usually need to install these from source too.
+
+### Installing fife and fifechan from source
 
 Guide for installing fife and fifechan from source could be found here:
 
