@@ -17,11 +17,11 @@ For dependencies please look here:
 
 * Fifechan:
 
-    git clone https://github.com/fifengine/fifechan.git
-    cd fifechan
-    mkdir _build
-    cd _build
-    cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
+      git clone https://github.com/fifengine/fifechan.git
+      cd fifechan
+      mkdir _build
+      cd _build
+      cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
 
 * Fifengine:
 
