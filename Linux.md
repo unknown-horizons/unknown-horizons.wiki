@@ -16,7 +16,7 @@ Guide for installing fife and fifechan from source could be found here:
 
 [Building Guide](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifengine_on_linux)
 
-### Short Version:
+#### Short Version:
 For dependencies please look here:
 [Dependencies](http://docs.fifengine.net/developer-manual/en/#_using_packaged_dependencies)
 
