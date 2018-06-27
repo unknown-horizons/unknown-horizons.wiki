@@ -53,6 +53,10 @@ For dependencies please look here:
 
 `cd unknown-horizons && ./setup.py build_i18n`
 
+* Third step create a default settings file
+
+`mkdir ~/.config/unknown-horizons/ && cp content/settings-template.xml ~/.config/unknown-horizons/settings.xml`
+
 * Now you can run Unknown-Horizons with:
 
 `./run_uh.py`
