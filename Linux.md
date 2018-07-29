@@ -32,8 +32,8 @@ For dependencies please look here:
 
       git clone https://github.com/fifengine/fifengine.git
       cd fifengine
-      mkdir ../_build 
-      cd ../_build
+      mkdir _build 
+      cd _build
       cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
       make
       sudo make install
