@@ -1,6 +1,5 @@
 ### Open positions 
 We don't have formal positions, but it's usually very beneficial to have someone driving the development in a certain area.
-Some very important fields are described [on our homepage](http://www.unknown-horizons.org/get-involved/open-positions/).
 
 ### Getting Started 
 Before getting started with working on Unknown Horizons you probably want to get a short overview of the code.
