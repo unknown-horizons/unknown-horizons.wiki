@@ -11,7 +11,6 @@ We handle some things differently though:
 
 When dealing with strings, please use [PEP-3101](http://www.python.org/dev/peps/pep-3101/)
 preferred `'{foo}'.format(foo=foo)` syntax instead of the binary `'%s' % foo` operator.
-[Nice examples on {foo}.format usage](http://svn.python.org/view/sandbox/trunk/pep3101/doctests/basic_examples.txt?revision=54966&view=markup)
 
 ### Commit messages
 GitHub has a [blog post](https://github.com/blog/926-shiny-new-commit-styles) about commit message guidelines, linking to [this very helpful resource](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
