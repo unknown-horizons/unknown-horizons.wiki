@@ -5,17 +5,20 @@ If not, [raise a github issue](https://github.com/unknown-horizons/unknown-horiz
 # Settings
 The settings file for Unknown Horizons is located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\settings.xml`
-* Linux/Mac: `~/.unknown-horizons/settings.xml`
+* Linux/Mac up to 2017.2: `~/.unknown-horizons/settings.xml`
+* Linux/Mac after 2017.2: `$XDG_CONFIG_HOME/unknown-horizons/settings.xml` or if this is not defined: `~/.config/unknown-horizons/settings.xml`
 
 ## Logs
 The log files for Unknown Horizons are located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\log`
-* Linux/Mac:  `~/.unknown-horizons/log`
+* Linux/Mac up to 2017.2:  `~/.unknown-horizons/log/`
+* Linux/Mac after 2017.2: `$XDG_DATA_HOME/unknown-horizons/log/` or if this is not defined: `~/.local/share/unknown-horizons/log/`
 
 ## Savegames
 The savegame files for Unknown Horizons are located here:
 * Windows: `%HomePath%\Documents\My Games\unknown-horizons\save`
-* Linux/Mac: `~/.unknown-horizons/save`
+* Linux/Mac up to 2017.2:  `~/.unknown-horizons/save/`
+* Linux/Mac after 2017.2: `$XDG_DATA_HOME/unknown-horizons/save/` or if this is not defined: `~/.local/share/unknown-horizons/save/`
 
 On Mac, by default you will not be able to see this directory as it is hidden (due to the '.' before unknown-horizons).
 * If you need to change this you can use `defaults write com.apple.Finder AppleShowAllFiles TRUE`
