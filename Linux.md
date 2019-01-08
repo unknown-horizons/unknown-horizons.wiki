@@ -43,6 +43,10 @@ For dependencies please look here:
 
       cmake -Dcegui=OFF -DCMAKE_INSTALL_PREFIX:PATH=/usr -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
 
+### Installing pyenet
+
+See [[Installing-PyEnet]]. Only necessary for multiplayer.
+
 ### Installing Unknown-Horizons from source
 
 * First step get git version:
