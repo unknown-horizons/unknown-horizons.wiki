@@ -1,4 +1,4 @@
-PyEnet is the python wrapper for the Enet library.
+[PyEnet](https://github.com/aresch/pyenet) is the python wrapper for the Enet library.
 Unknown-Horizons requires this in order to play multiplayer.
 For singleplayer this is not required.
 
