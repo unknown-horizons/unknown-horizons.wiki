@@ -15,8 +15,8 @@ Several linux package managers have a python-enet package:
 
 See also the README in [github.com/aresch/pyenet](https://github.com/aresch/pyenet) for instructions.
 
-Clone or download the pyenet source from [github.com/aresch/pyenet](https://github.com/aresch/pyenet).
-Download the latest version of the Enet source from [enet.bespin.org/Downloads.html](http://enet.bespin.org/Downloads.html)
-Copy the Enet source folder into the pyenet source folder and rename it to `enet`.
-Run `python3 setup.py build`
-Run `sudo python3 setup.py install` or `python3 setup.py install --user`
+- Clone or download the pyenet source from [github.com/aresch/pyenet](https://github.com/aresch/pyenet).
+- Download the latest version of the Enet source from [enet.bespin.org/Downloads.html](http://enet.bespin.org/Downloads.html)
+- Copy the Enet source folder into the pyenet source folder and rename it to `enet`.
+- Run `python3 setup.py build`
+- Run `sudo python3 setup.py install` or `python3 setup.py install --user`
