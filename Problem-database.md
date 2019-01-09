@@ -13,6 +13,10 @@ Edit the `drivers=` line in the config file (usually found in `/etc/openal`) and
 
 ## Multiplayer/Networking
 
+#### I get an error that pyenet is not installed
+
+See [[Installing-PyEnet]]
+
 #### I can't join a LAN multiplayer game
 * Currently, a master server is used to set up games.
   Your router might not support 2 players joining from the same network. 
