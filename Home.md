@@ -21,4 +21,4 @@ Hacking the code     | Updating Graphics   | Improving Translations
 
 * [[GSoC]]
 
-**[[Support/Infos]]**
+### [[Support/Infos]]
