@@ -7,6 +7,8 @@
 
 * Questions? Read the **[[FAQ]]**!  
 
+### [[Support/Infos]]
+
 ### Get Involved!
 [[Getting started]]
 
@@ -20,5 +22,3 @@ Hacking the code     | Updating Graphics   | Improving Translations
 * [[Documentation]]
 
 * [[GSoC]]
-
-### [[Support/Infos]]
