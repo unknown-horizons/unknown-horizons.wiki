@@ -1,4 +1,5 @@
 ## Distribution packages
+[Distribution Packages Status]
 Some distributions already have Unknown-Horizons in official or unofficial repositories. This includes:
 
 * Arch Linux &mdash; Arch User Repository (AUR) has both a [`unknown-horizons`](https://aur.archlinux.org/packages/unknown-horizons) package and a [`unknown-horizons-git`](https://aur.archlinux.org/packages/unknown-horizons-git) package. 
