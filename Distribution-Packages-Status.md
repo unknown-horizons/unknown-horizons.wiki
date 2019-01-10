@@ -1,0 +1,1 @@
+[![Packaging status](https://repology.org/badge/vertical-allrepos/unknown-horizons.svg)](https://repology.org/metapackage/unknown-horizons)
