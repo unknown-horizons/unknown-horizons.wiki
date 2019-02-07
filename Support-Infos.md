@@ -1,5 +1,9 @@
 # **English Support and infos:**
 
+**Bug Tracker:**
+
+https://github.com/unknown-horizons/unknown-horizons/issues
+
 **IRC Channel:**
 
 Server: freenode - Channel: #unknown-horizons  
@@ -10,10 +14,6 @@ Keep in mind that it takes us a few hours to a few days to see/answer your messa
 **Discord:**
 
 https://discord.gg/f4QTQYb
-
-**Bug Tracker:**
-
-https://github.com/unknown-horizons/unknown-horizons/issues
 
 **Forum:**
 
