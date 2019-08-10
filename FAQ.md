@@ -4,7 +4,7 @@ If not, [raise a github issue](https://github.com/unknown-horizons/unknown-horiz
 
 # Settings
 The settings file for Unknown Horizons is located here:
-* Windows: `%HomePath%\Documents\My Games\unknown-horizons\settings.xml`
+* Windows: `%XDG_CONFIG_HOME%\unknown-horizons\settings.xml` or if this is not defined: `%HomePath%\Documents\My Games\unknown-horizons\settings.xml`
 * Linux/Mac up to 2017.2: `~/.unknown-horizons/settings.xml`
 * Linux/Mac after 2017.2: `$XDG_CONFIG_HOME/unknown-horizons/settings.xml` or if this is not defined: `~/.config/unknown-horizons/settings.xml`
 
