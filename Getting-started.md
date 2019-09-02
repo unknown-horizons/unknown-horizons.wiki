@@ -42,8 +42,8 @@ Please use the uh-dev Mailing List
 You'd like to get involved by actively contributing to the development? Well, that's an awesome idea! :-)
 
 ## IRC activity
-The best way to get involved is to visit our [IRC channel](https://webchat.freenode.net?randomnick=1&channels=%23unknown-horizons&prompt=1&uio=d4). You don't need special applications, you can use the webchat!
-Although you could also get in contact with the developers by posting in our forums, IRC communication works faster - you can directly ask upcoming questions and we can often answer them almost immediately.
+The best way to get involved is to visit our [Discord Server](https://discord.gg/VX6m2ZX)
+Although you could also get in contact with the developers by posting in our forums, Discord communication works faster - you can directly ask upcoming questions and we can often answer them almost immediately.
 
 You will get a feeling for the personal chemistry between the developers.
 That might not sound important but if you intend to spend a lot of your time on a project that can't pay its developers, you surely like to enjoy the stay at least.
