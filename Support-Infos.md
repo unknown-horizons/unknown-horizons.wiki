@@ -21,7 +21,7 @@ https://discord.gg/VX6m2ZX
 
 **Forum:**
 
-http://forum.unknown-horizons.org/
+https://forum.freegamedev.net/viewforum.php?f=100
 
 **Mailing list:**
 
