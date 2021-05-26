@@ -4,7 +4,7 @@
 
 https://github.com/unknown-horizons/unknown-horizons/issues
 
-**Bug Tracker Godot Engine Version:**
+**Bug Tracker Godot Engine Version active development:**
 
 https://github.com/unknown-horizons/godot-port/issues
 
