@@ -35,4 +35,4 @@ Check out our [[Github]] How-to if you are unsure about this account!
 Information on tests can be found on its own page: [[Tests]]
 
 ### Further Questions 
-If you have any further questions (which you will have), join us on IRC and we will be happy to answer all of your questions. **#unknown-horizons** at `irc.freenode.net` or use the [IRC web interface](https://webchat.freenode.net/?channels=unknown-horizons).
+If you have any further questions (which you will have), join us on IRC and we will be happy to answer all of your questions. **#unknown-horizons** at `irc.libera.chat` or use the [IRC web interface](https://web.libera.chat/#unknown-horizons).
