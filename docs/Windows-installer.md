@@ -6,14 +6,14 @@ Obvious Requisites:
 
 Needed Downloads
 ----------------
-1. Download [python 2.7 32Bit] (http://www.python.org/download/)
+1. Download [python 2.7 32Bit](https://linkify.me/EBLXGvk)
    - Add python to your path
-2. Get [pyyaml for python 2.7] (http://pyyaml.org/wiki/PyYAML) = `pip pyyaml`
-3. Get [pil for python 2.7] (http://www.pythonware.com/products/pil/) = alternative is `pip pillow`
-4. [NSIS installer] (http://nsis.sourceforge.net/Download)
-   - [NSIS unzip plugin] (http://nsis.sourceforge.net/Nsisunz_plug-in)
+2. Get [pyyaml for python 2.7](http://pyyaml.org/wiki/PyYAML) = `pip pyyaml`
+3. Get [pil for python 2.7](http://www.pythonware.com/products/pil/) = alternative is `pip pillow`
+4. [NSIS installer](https://linkify.me/xLxgiax)
+   - [NSIS unzip plugin](http://nsis.sourceforge.net/Nsisunz_plug-in)
    - Add nsis to your path (e.g. `C:\Program Files (x86)\NSIS`)
-5. Download [Gettext] (http://gnuwin32.sourceforge.net/packages/gettext.htm)
+5. Download [Gettext](http://gnuwin32.sourceforge.net/packages/gettext.htm)
    - Add gettext to your path (e.g. `C:\Program Files (x86)\GnuWin32\bin`)
 
 Download/install fife
